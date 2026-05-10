@@ -4,7 +4,7 @@ title: AI agents
 slug: agents
 created: 2026-05-10
 updated: 2026-05-10
-sources: [trustworthy-agents, project-deal, automated-alignment-researchers, anthropic-institute-agenda, teaching-claude-why, long-running-claude]
+sources: [trustworthy-agents, project-deal, automated-alignment-researchers, anthropic-institute-agenda, teaching-claude-why, long-running-claude, measuring-agent-autonomy]
 tags: [agents, governance, architecture, policy]
 ---
 
@@ -38,6 +38,20 @@ Anthropic's stated principles for engineering trustworthy agents ([trustworthy-a
 ### Calibration in practice
 
 On complex tasks, [Claude](../entities/claude.md) checks in with the user **twice as frequently** as on simple ones, while user interruption rates remain stable across complexity — i.e., the model adjusts its self-checking to task difficulty rather than relying on user pushback to flag uncertainty. Anthropic offers this as evidence that calibration training is doing real work ([trustworthy-agents](../sources/trustworthy-agents.md)).
+
+[Measuring AI agent autonomy in practice](../sources/measuring-agent-autonomy.md) is the methodological backing of that claim from full Claude Code session telemetry: clarification-question rate **more than doubles** from minimal-complexity to complex tasks, and on the highest-complexity tasks **agent-initiated stops exceed human interruptions ~2:1**. Most-common Claude-initiated stops break down to proposing approaches (35%), gathering diagnostic information (21%), and requesting credentials (12%). Human-involvement rate moves the other way with complexity (**87% simple → 67% complex**) — users delegate exactly the work they trust the agent to handle ([measuring-agent-autonomy](../sources/measuring-agent-autonomy.md)).
+
+### Empirical measurement of deployed agents
+
+[Measuring AI agent autonomy in practice](../sources/measuring-agent-autonomy.md) is the wiki's first ingested **empirical** measurement of agent deployments rather than an experiment or framework, drawing on **~998,481 public-API tool calls** plus full [Claude](../entities/claude.md) Code session telemetry under [Clio](../sources/claude-personal-guidance.md)-style privacy infrastructure. Headline findings:
+
+- **Autonomy is rising smoothly.** 99.9th-percentile Claude Code turn duration nearly doubles from <25 min (Oct 2025) to >45 min (Jan 2026); growth is smooth rather than tied to model releases — interpreted as capability overhang rather than a release-driven step change ([measuring-agent-autonomy](../sources/measuring-agent-autonomy.md)).
+- **Trust-based oversight evolution.** Auto-approval rates rise from ~20% (users with <50 sessions) to **40%+** (~750 sessions); interrupt rates rise the other way (5% → 9%). Authors read this as a shift from approving individual actions to monitoring a stream and intervening selectively — the same reframing [Trustworthy agents](../sources/trustworthy-agents.md)' Plan Mode anticipates at the UX level ([measuring-agent-autonomy](../sources/measuring-agent-autonomy.md)).
+- **Risk profile.** **80%** of public-API tool calls employ safeguards, **73%** maintain human oversight, **0.8%** are irreversible. Highest-autonomy clusters are concentrated and narrow (system monitoring 8.0/10, cryptocurrency trading 7.7, meeting reminders 7.6) ([measuring-agent-autonomy](../sources/measuring-agent-autonomy.md)).
+- **Concentrated domain usage.** Software engineering accounts for **~47%** of API tool calls; all other named domains <5% each ([measuring-agent-autonomy](../sources/measuring-agent-autonomy.md)).
+- **Internal validation.** Anthropic-internal users' success rate on difficult tasks doubled Aug–Dec 2025; mean interventions per session fell **5.4 → 3.3** ([measuring-agent-autonomy](../sources/measuring-agent-autonomy.md)).
+
+The same source's policy recommendations explicitly argue against mandating per-action approval and in favor of monitoring/intervention capacity — the empirical complement to the ecosystem moves in [Trustworthy agents](../sources/trustworthy-agents.md).
 
 ### Empirical demonstrations across the wiki
 
@@ -74,6 +88,7 @@ On complex tasks, [Claude](../entities/claude.md) checks in with the user **twic
 - [Focus areas for The Anthropic Institute](../sources/anthropic-institute-agenda.md) — autonomous agent governance as a named TAI research pillar.
 - [Teaching Claude why](../sources/teaching-claude-why.md) — model-layer alignment training; agentic-misalignment honeypot results.
 - [Long-running Claude for scientific computing](../sources/long-running-claude.md) — multi-day specialization; worked four-layer instance for scientific computing.
+- [Measuring AI agent autonomy in practice](../sources/measuring-agent-autonomy.md) — first empirical measurement of agent deployments in production: ~998,481 public-API tool calls and full Claude Code session telemetry; 99.9th-percentile turn duration <25 min → >45 min in 4 months; auto-approval 20% → 40%+ with experience; 80% safeguards / 73% human oversight / 0.8% irreversible; software engineering ~47% of API tool calls.
 
 ## Related
 

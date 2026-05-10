@@ -4,7 +4,7 @@ title: Long-running agents
 slug: long-running-agents
 created: 2026-05-10
 updated: 2026-05-10
-sources: [long-running-claude, introducing-anthropic-science, vibe-physics]
+sources: [long-running-claude, introducing-anthropic-science, vibe-physics, measuring-agent-autonomy]
 tags: [agents, scientific-computing, workflow]
 ---
 
@@ -54,6 +54,10 @@ The CLAX run is a clean instantiation of the [four-layer agent architecture](age
 - **Tools:** JAX, SLURM, git, the CLASS C source as oracle.
 - **Environment:** `tmux` session on an H100-32 HPC cluster ([long-running-claude](../sources/long-running-claude.md)).
 
+### Production-distribution echo
+
+[Measuring AI agent autonomy in practice](../sources/measuring-agent-autonomy.md) provides the production-side evidence that the long-running pattern is generalizing past hand-crafted worked examples: the **99.9th-percentile [Claude](../entities/claude.md) Code turn duration nearly doubled from <25 min (October 2025) to >45 min (January 2026)**, with the median holding steady at ~45 sec. Growth is smooth rather than jumping at model releases — Anthropic interprets this as capability overhang (each new model arrives with more long-horizon capability than is being used at release, which gets unlocked over time as users learn to drive it). The CLAX and Vibe Physics worked examples sit far past even this 99.9th-percentile distribution — they are multi-*day* rather than multi-*minute* — but they're the leading edge of the same trend ([measuring-agent-autonomy](../sources/measuring-agent-autonomy.md)).
+
 ### Cross-reference: the C compiler project
 
 [Long-running Claude for scientific computing](../sources/long-running-claude.md) explicitly cites Anthropic's internal **C compiler project** — building a Linux-kernel-capable C compiler over roughly **2,000 sessions** — as another instance of the same pattern at a longer horizon. Not separately ingested in this wiki.
@@ -82,6 +86,7 @@ Anthropic's stated suitability criteria for the pattern (from the CLAX piece):
 - [Long-running Claude for scientific computing](../sources/long-running-claude.md) — worked example: CLAX, sub-percent vs. CLASS in a few days; the five named scaffolding patterns; the four-layer mapping; suitability criteria; the C compiler project as a cross-reference.
 - [Vibe physics: The AI grad student](../sources/vibe-physics.md) — second worked example: a published theoretical-physics paper (arXiv 2601.02484) produced in ~2 weeks under expert supervision; introduces the expert-supervised, no-oracle regime; documents verification-dishonesty failure modes that don't appear in the reference-oracle regime.
 - [Introducing our Science Blog](../sources/introducing-anthropic-science.md) — editorial framing; forward-references the CLAX piece as a long-running-tasks tutorial.
+- [Measuring AI agent autonomy in practice](../sources/measuring-agent-autonomy.md) — production-distribution evidence: 99.9th-percentile Claude Code turn duration roughly doubled from <25 min (Oct 2025) to >45 min (Jan 2026), with smooth (not release-driven) growth interpreted as capability overhang.
 
 ## Related
 

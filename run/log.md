@@ -193,3 +193,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T06:30:00Z] step-3 | saved raw/2026-02-23-ai-fluency-index.md
 [2026-05-10T06:42:00Z] step-4 | wrote source page + concepts/ai-fluency.md; updated topics/societal-impacts.md, entities/claude.md, concepts/sycophancy.md, index.md, wiki log
 [2026-05-10T06:42:10Z] step-5 | tasks.md updated
+[2026-05-10T06:42:30Z] step-6 | committed f0c6ede
+[2026-05-10T06:42:31Z] step-7 | done Anthropic Education Report: The AI Fluency Index
+[2026-05-10T06:35:52Z] step-0 | setup ok
+[2026-05-10T06:35:53Z] step-1 | picked 2026-02-18 Measuring AI agent autonomy in practice
+[2026-05-10T06:35:54Z] step-2 | slug=measuring-agent-autonomy
+[2026-05-10T06:36:30Z] step-3 | saved raw/2026-02-18-measuring-agent-autonomy.md
+[2026-05-10T06:42:39Z] step-4 | wrote source page; updated concepts/agents.md, concepts/long-running-agents.md, topics/societal-impacts.md, entities/claude.md, sources/trustworthy-agents.md, index.md, wiki log
+[2026-05-10T06:42:50Z] step-5 | tasks.md updated
