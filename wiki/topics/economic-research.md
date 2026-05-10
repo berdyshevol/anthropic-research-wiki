@@ -4,7 +4,7 @@ title: Economic Research
 slug: economic-research
 created: 2026-05-10
 updated: 2026-05-10
-sources: [economic-index-survey-announcement, 81k-economics, how-australia-uses-claude]
+sources: [economic-index-survey-announcement, 81k-economics, how-australia-uses-claude, economic-index-march-2026-report]
 tags: [economic-research]
 ---
 
@@ -27,7 +27,7 @@ The first published analysis using the new survey instrument is [What 81,000 peo
 - **Career stage matters.** Early-career workers report higher displacement concern and lower personal-benefit capture (60% vs. 80% for senior professionals) ([81k-economics](../sources/81k-economics.md)).
 - **Productivity-vs-threat relationship is U-shaped on speedup.** Workers reporting *slowdowns* (often creative professionals) feared both personal friction and field-wide displacement, alongside the rest of the distribution where threat perception rises with speedup ([81k-economics](../sources/81k-economics.md)).
 
-Earlier Anthropic Economic Index reports going back to February 2025 are also pending ingest, and the Massenkoff and McCrory (2026) labor-market-impacts paper that defines [observed exposure](../concepts/observed-exposure.md) is also pending.
+Earlier Anthropic Economic Index reports going back to February 2025 are still pending ingest, and the Massenkoff and McCrory (2026) labor-market-impacts paper that defines [observed exposure](../concepts/observed-exposure.md) is also pending.
 
 ### A second AEI measurement stream: country briefs from Claude.ai conversation samples
 
@@ -41,8 +41,20 @@ Empirical anchors from the Australia brief:
 
 The two streams (survey-derived and conversation-derived) together cover the same underlying population but with different measurement properties: survey responses carry self-report and selection bias; conversation samples carry classifier and platform-mix bias. They are designed to be read together.
 
+The companion conversation-derived report on the same Feb 2026 sample is [Anthropic Economic Index report: Learning curves](../sources/economic-index-march-2026-report.md), which slices the dataset *temporally* (Feb 2026 vs. Nov 2025) and by *user attribute* (tenure, model selection) rather than geographically. Its empirical anchors:
+
+- **Usage is diversifying.** Top-10-task share of Claude.ai traffic fell from **24% → 19%** between November 2025 and February 2026; personal use rose from **35% → 42%**; and average task value (hourly-wage equivalent) declined from **$49.30 → $47.90** as the platform absorbed more lower-wage personal work ([economic-index-march-2026-report](../sources/economic-index-march-2026-report.md)).
+- **Coding migrated off Claude.ai onto first-party API workflows** over the same period — a platform-mix shift, not a coding-volume drop ([economic-index-march-2026-report](../sources/economic-index-march-2026-report.md)).
+- **Users route by capability.** On Claude.ai, **Opus is used 4pp more than average for coding tasks and 7pp less than average for tutoring** — the first ingested AEI evidence that users actively pick models by task rather than defaulting to Sonnet ([economic-index-march-2026-report](../sources/economic-index-march-2026-report.md)).
+- **First behavioral [learning-curves](../concepts/learning-curves.md) signal.** Users with **≥6 months tenure** show a **10% higher conversation success rate** than newer users; the gap survives fixed-effect controls for specific tasks and country, which the authors interpret as learning-by-doing — caveated by selection, survivorship, and cohort confounds the panel cannot yet separate ([economic-index-march-2026-report](../sources/economic-index-march-2026-report.md)).
+- **US sub-national convergence; cross-country slight concentration.** Per-person usage in the **top five US states fell from 30% → 24%**; top-20-country share rose **45% → 48%** ([economic-index-march-2026-report](../sources/economic-index-march-2026-report.md)).
+- **Skill-biased technological change is flagged as a distributional concern**: "early adopters with high-skill tasks have more successful interactions with Claude than later, less technical adopters" ([economic-index-march-2026-report](../sources/economic-index-march-2026-report.md)).
+
+The Australia brief and Learning Curves report together set the conversation-derived stream's two measurement axes — geographic dispersion (AUI) and temporal/user-attribute dynamics (learning curves, model selection, task diversification) — against the same underlying Feb 2026 1M-conversation sample.
+
 ## Sources contributing to this topic
 
+- [Anthropic Economic Index report: Learning curves](../sources/economic-index-march-2026-report.md) — 2026-03-24 — second ingested conversation-derived AEI report; introduces tenure-success correlation (≥6mo users +10pp success), model-selection-by-task evidence (Opus +4pp coding / −7pp tutoring), and a Nov 2025 → Feb 2026 diversification trend (top-10 task share 24% → 19%; personal use 35% → 42%).
 - [How Australia Uses Claude: Findings from the Anthropic Economic Index](../sources/how-australia-uses-claude.md) — 2026-03-31 — first ingested AEI country brief; introduces the Anthropic AI Usage Index and shows that within-country adoption tracks workforce composition rather than aggregate state income.
 - [What 81,000 people told us about the economics of AI](../sources/81k-economics.md) — 2026-04-22 — first published analysis using Anthropic Economic Index Survey data; 80,508 respondents on productivity, displacement concern, and observed-exposure cross-cuts.
 - [Announcing the Anthropic Economic Index Survey](../sources/economic-index-survey-announcement.md) — 2026-04-22 — launch of the monthly first-hand survey instrument administered via Anthropic Interviewer.
@@ -50,6 +62,7 @@ The two streams (survey-derived and conversation-derived) together cover the sam
 ## Related concepts
 
 - [Anthropic AI Usage Index](../concepts/anthropic-ai-usage-index.md) — per-capita Claude.ai usage relative to working-age population; canonical AEI cross-country/region adoption metric.
+- [Learning curves](../concepts/learning-curves.md) — tenure-success correlation in conversation-derived AEI data; behavioral counterpart to observed exposure.
 - [Observed exposure](../concepts/observed-exposure.md) — % of a worker's job tasks for which Claude is used; primary independent variable in the 81k-economics analysis.
 
 ## Related entities

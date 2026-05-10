@@ -4,6 +4,10 @@ Append-only chronological log of wiki maintenance. Most recent entries on top.
 
 Format: `## [YYYY-MM-DD] op | Title` followed by one or more bullet lines.
 
+## [2026-05-10] ingest | Anthropic Economic Index report: Learning curves
+- Created: sources/economic-index-march-2026-report.md, concepts/learning-curves.md
+- Updated: topics/economic-research.md (companion-report paragraph in conversation-derived section, source list, related concepts), entities/anthropic-economic-index.md (Components rewrite to two-reports list with Learning Curves under Conversation-derived stream, new Published Findings paragraph, new source, learning-curves in Related), entities/claude.md (four new "Behavior in real usage" bullets — diversification + model-selection-by-task + tenure-success + US sub-national convergence — new source, learning-curves in Related), sources/how-australia-uses-claude.md (Connections: companion-same-dataset paragraph, forward-reference resolution), sources/81k-economics.md (Connections: Learning Curves and Australia brief now linked rather than pending), index.md (new source, new learning-curves concept, refreshed Economic Research topic + AEI entity one-liners)
+
 ## [2026-05-10] ingest | How Australia Uses Claude: Findings from the Anthropic Economic Index
 - Created: sources/how-australia-uses-claude.md, concepts/anthropic-ai-usage-index.md
 - Updated: topics/economic-research.md (new "Country briefs from Claude.ai conversation samples" section, source list, related concepts), entities/anthropic-economic-index.md (two-streams Components rewrite, Australia brief findings, new source, AUI in Related), entities/claude.md (per-capita-adoption bullet under "Behavior in real usage", new source, AUI in Related), sources/economic-index-survey-announcement.md (Connections: forward-link to Australia brief and AUI concept), index.md (new source, new AUI concept, refreshed Economic Research topic + AEI entity one-liners)

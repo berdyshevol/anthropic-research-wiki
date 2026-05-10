@@ -27,7 +27,7 @@ The agent (see [process_link.md](process_link.md)) picks the topmost `[ ]` entry
 - [x] 2026-04-09 | Policy | Trustworthy agents in practice | https://www.anthropic.com/research/trustworthy-agents
 - [x] 2026-04-02 | Interpretability | Emotion concepts and their function in a large language model | https://www.anthropic.com/research/emotion-concepts-function
 - [x] 2026-03-31 | Economic Research | How Australia Uses Claude: Findings from the Anthropic Economic Index | https://www.anthropic.com/research/how-australia-uses-claude
-- [ ] 2026-03-24 | Economic Research | Anthropic Economic Index report: Learning curves | https://www.anthropic.com/research/economic-index-march-2026-report
+- [x] 2026-03-24 | Economic Research | Anthropic Economic Index report: Learning curves | https://www.anthropic.com/research/economic-index-march-2026-report
 - [ ] 2026-03-23 | Science | Introducing our Science Blog | https://www.anthropic.com/research/introducing-anthropic-science
 - [ ] 2026-03-23 | Science | Long-running Claude for scientific computing | https://www.anthropic.com/research/long-running-Claude
 - [ ] 2026-03-23 | Science | Vibe physics: The AI grad student | https://www.anthropic.com/research/vibe-physics

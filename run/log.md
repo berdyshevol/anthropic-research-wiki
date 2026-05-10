@@ -105,3 +105,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T05:12:44Z] step-3 | saved raw/2026-03-31-how-australia-uses-claude.md
 [2026-05-10T05:18:11Z] step-4 | wrote source page + 1 concept (anthropic-ai-usage-index); updated topics/economic-research.md, entities/anthropic-economic-index.md, entities/claude.md, sources/economic-index-survey-announcement.md, index.md, wiki log
 [2026-05-10T05:18:27Z] step-5 | tasks.md updated
+[2026-05-10T05:18:42Z] step-6 | committed fa4084c
+[2026-05-10T05:18:43Z] step-7 | done How Australia Uses Claude: Findings from the Anthropic Economic Index
+[2026-05-10T05:19:23Z] step-0 | setup ok
+[2026-05-10T05:19:24Z] step-1 | picked 2026-03-24 Anthropic Economic Index report: Learning curves
+[2026-05-10T05:19:25Z] step-2 | slug=economic-index-march-2026-report
+[2026-05-10T05:20:02Z] step-3 | saved raw/2026-03-24-economic-index-march-2026-report.md
+[2026-05-10T05:25:56Z] step-4 | wrote source page + 1 concept (learning-curves); updated topics/economic-research.md, entities/anthropic-economic-index.md, entities/claude.md, sources/how-australia-uses-claude.md, sources/81k-economics.md, index.md, wiki log
+[2026-05-10T05:26:07Z] step-5 | tasks.md updated
