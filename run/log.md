@@ -145,3 +145,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T05:46:50Z] step-3 | raw exists, skipping
 [2026-05-10T05:53:07Z] step-4 | wrote source page + 2 concepts (light-and-shade, cognitive-atrophy); updated topics/societal-impacts.md, entities/anthropic-interviewer.md, entities/claude.md, concepts/sycophancy.md, index.md, wiki log
 [2026-05-10T05:53:15Z] step-5 | tasks.md updated
+[2026-05-10T05:53:30Z] step-6 | committed 2f03e3f
+[2026-05-10T05:53:31Z] step-7 | done What 81,000 People Want from AI
+[2026-05-10T05:54:13Z] step-0 | setup ok
+[2026-05-10T05:54:14Z] step-1 | picked 2026-03-13 A "diff" tool for AI: Finding behavioral differences in new models
+[2026-05-10T05:54:15Z] step-2 | slug=diff-tool
+[2026-05-10T05:55:30Z] step-3 | saved raw/2026-03-13-diff-tool.md
+[2026-05-10T05:59:32Z] step-4 | wrote source page + 1 concept (model-diffing); updated topics/interpretability.md, entities/anthropic-fellow-program.md, concepts/natural-language-autoencoders.md, concepts/emotion-vectors.md, index.md, wiki log
+[2026-05-10T05:59:43Z] step-5 | tasks.md updated

@@ -51,4 +51,6 @@ NLAs are framed as one method within a broader class of human-readable activatio
 ## Related
 
 - Topic: [Interpretability](../topics/interpretability.md)
+- Concept: [Emotion vectors](emotion-vectors.md) — sibling named-direction interpretability method
+- Concept: [Model diffing](model-diffing.md) — cross-model sibling that names directions exclusive to one model in a pair
 - Entity: [Claude](../entities/claude.md)

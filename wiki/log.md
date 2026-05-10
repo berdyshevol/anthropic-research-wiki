@@ -4,6 +4,10 @@ Append-only chronological log of wiki maintenance. Most recent entries on top.
 
 Format: `## [YYYY-MM-DD] op | Title` followed by one or more bullet lines.
 
+## [2026-05-10] ingest | A "diff" tool for AI: Finding behavioral differences in new models
+- Created: sources/diff-tool.md, concepts/model-diffing.md
+- Updated: topics/interpretability.md (frontmatter sources, three-method narrative with new DFC paragraph and steering-as-validation cross-method note, new sources entry, new related concept and entity), entities/anthropic-fellow-program.md (frontmatter sources, third "What we know" bullet for the DFC work, new source listing, model-diffing/Interpretability in Related), concepts/natural-language-autoencoders.md (Related now lists sibling concepts emotion-vectors and model-diffing), concepts/emotion-vectors.md (Related now lists sibling concept model-diffing with steering-as-validation note), index.md (new source in reverse-chron, new model-diffing concept alphabetically, refreshed Interpretability topic one-liner)
+
 ## [2026-05-10] ingest | What 81,000 People Want from AI
 - Created: sources/81k-interviews.md, concepts/light-and-shade.md, concepts/cognitive-atrophy.md
 - Updated: topics/societal-impacts.md (frontmatter sources, three-method framing in opening, three-source narrative with Light-and-Shade section, sycophancy convergence note, new sources entry, related concepts/entities), entities/anthropic-interviewer.md (frontmatter sources, "largest-scale qualitative" bullet, predates-AEI-Survey note, new source listing, two new related concepts), entities/claude.md (frontmatter sources, new "What 80,508 users say they want and fear" bullet under Behavior in real usage, new source listing, two new related concepts), concepts/sycophancy.md (frontmatter sources, new 10.8%-user-named bullet, new source listing, two new related concepts and Anthropic Interviewer entity), index.md (new source in reverse-chron, two new concepts, refreshed Societal Impacts topic one-liner)

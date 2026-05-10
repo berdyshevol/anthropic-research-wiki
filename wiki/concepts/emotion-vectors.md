@@ -62,4 +62,5 @@ Activation steering is the experimental lever used to establish causality: at in
 - Concept: [Reward hacking](reward-hacking.md)
 - Concept: [Agentic misalignment](agentic-misalignment.md)
 - Concept: [Natural language autoencoders](natural-language-autoencoders.md) — sibling activation-explanation method
+- Concept: [Model diffing](model-diffing.md) — cross-model named-direction method that uses the same steering-as-validation primitive
 - Entity: [Claude](../entities/claude.md)
