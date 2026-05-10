@@ -546,3 +546,12 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T12:25:30Z] step-3 | saved raw/2025-03-27-anthropic-economic-index-insights-from-claude-sonnet-3-7.md
 [2026-05-10T12:35:00Z] step-4 | wrote source page; updated entities/anthropic-economic-index.md (re-anchored earliest), topics/economic-research.md, topics/societal-impacts.md, entities/claude.md, sources/impact-software-development.md (demoted earliest claim), index.md, wiki log
 [2026-05-10T12:35:30Z] step-5 | tasks.md updated
+[2026-05-10T12:36:00Z] step-6 | committed 8e9ffc2
+[2026-05-10T12:36:01Z] step-7 | done Anthropic Economic Index: Insights from Claude 3.7 Sonnet
+
+[2026-05-10T12:37:00Z] step-0 | setup ok
+[2026-05-10T12:37:01Z] step-1 | picked 2025-03-27 Tracing the thoughts of a large language model
+[2026-05-10T12:37:02Z] step-2 | slug=tracing-thoughts-language-model
+[2026-05-10T12:38:30Z] step-3 | saved raw/2025-03-27-tracing-thoughts-language-model.md
+[2026-05-10T12:48:00Z] step-4 | wrote source page; re-grounded concepts/circuit-tracing.md as foundational source; updated topics/interpretability.md, concepts/chain-of-thought-faithfulness.md, sources/reasoning-models-dont-say-think.md, sources/open-source-circuit-tracing.md, entities/claude.md, index.md, wiki log
+[2026-05-10T12:48:30Z] step-5 | tasks.md updated

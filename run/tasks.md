@@ -78,7 +78,7 @@ The agent (see [process_link.md](process_link.md)) picks the topmost `[ ]` entry
 - [x] 2025-04-08 | Announcements | Anthropic Education Report: How university students use Claude | https://www.anthropic.com/news/anthropic-education-report-how-university-students-use-claude
 - [x] 2025-04-03 | Alignment | Reasoning models don't always say what they think | https://www.anthropic.com/research/reasoning-models-dont-say-think
 - [x] 2025-03-27 | Societal Impacts | Anthropic Economic Index: Insights from Claude 3.7 Sonnet | https://www.anthropic.com/news/anthropic-economic-index-insights-from-claude-sonnet-3-7
-- [ ] 2025-03-27 | Interpretability | Tracing the thoughts of a large language model | https://www.anthropic.com/research/tracing-thoughts-language-model
+- [x] 2025-03-27 | Interpretability | Tracing the thoughts of a large language model | https://www.anthropic.com/research/tracing-thoughts-language-model
 - [ ] 2025-03-13 | Alignment | Auditing language models for hidden objectives | https://www.anthropic.com/research/auditing-hidden-objectives
 - [ ] 2025-02-25 | Alignment | Forecasting rare language model behaviors | https://www.anthropic.com/research/forecasting-rare-behaviors
 - [ ] 2025-02-24 | Announcements | Claude's extended thinking | https://www.anthropic.com/research/visible-extended-thinking
