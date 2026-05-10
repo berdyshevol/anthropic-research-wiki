@@ -324,3 +324,12 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T08:47:17Z] step-3 | saved raw/2025-11-24-prompt-injection-defenses.md
 [2026-05-10T08:53:58Z] step-4 | wrote source page + entities/claude-for-chrome.md; updated concepts/prompt-injection.md, concepts/agents.md, concepts/constitutional-classifiers.md, entities/claude.md, topics/policy.md, index.md, wiki log
 [2026-05-10T08:54:11Z] step-5 | tasks.md updated
+[2026-05-10T08:54:39Z] step-6 | committed 9593206
+[2026-05-10T08:54:40Z] step-7 | done Mitigating the risk of prompt injections in browser use
+
+[2026-05-10T08:55:35Z] step-0 | setup ok
+[2026-05-10T08:55:50Z] step-1 | picked 2025-11-21 From shortcuts to sabotage: natural emergent misalignment from reward hacking
+[2026-05-10T08:55:53Z] step-2 | slug=emergent-misalignment-reward-hacking
+[2026-05-10T08:57:30Z] step-3 | saved raw/2025-11-21-emergent-misalignment-reward-hacking.md
+[2026-05-10T09:08:50Z] step-4 | wrote source page + concepts/inoculation-prompting.md; updated concepts/reward-hacking.md, concepts/persona-selection-model.md, concepts/agentic-misalignment.md, topics/alignment.md, entities/claude.md, index.md, wiki log
+[2026-05-10T09:04:15Z] step-5 | tasks.md updated
