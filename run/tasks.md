@@ -1,0 +1,142 @@
+# Tasks: Anthropic Research Articles
+
+Source index: https://www.anthropic.com/research
+
+Status markers:
+- `[ ]` not yet processed
+- `[x]` fully ingested into wiki and committed
+
+Format: `- [STATUS] YYYY-MM-DD | Category | Title | URL`
+
+URLs were resolved once from https://www.anthropic.com/sitemap.xml. If a URL is `???`, the agent must look it up (see process_link.md) and update this line.
+
+The agent (see [process_link.md](process_link.md)) picks the topmost `[ ]` entry, fetches the URL, integrates it into the wiki, and flips the box.
+
+---
+
+- [ ] 2026-05-08 | Alignment | Teaching Claude why | https://www.anthropic.com/research/teaching-claude-why
+- [ ] 2026-05-07 | Interpretability | Natural Language Autoencoders: Turning Claude's thoughts into text | https://www.anthropic.com/research/natural-language-autoencoders
+- [ ] 2026-05-07 | Alignment | Donating our open-source alignment tool | https://www.anthropic.com/research/donating-open-source-petri
+- [ ] 2026-05-07 | Policy | Focus areas for The Anthropic Institute | https://www.anthropic.com/research/anthropic-institute-agenda
+- [ ] 2026-04-30 | Societal Impacts | How people ask Claude for personal guidance | https://www.anthropic.com/research/claude-personal-guidance
+- [ ] 2026-04-29 | Science | Evaluating Claude's bioinformatics research capabilities with BioMysteryBench | https://www.anthropic.com/research/Evaluating-Claude-For-Bioinformatics-With-BioMysteryBench
+- [ ] 2026-04-24 | Research | Project Deal | https://www.anthropic.com/features/project-deal
+- [ ] 2026-04-22 | Economic Research | Announcing the Anthropic Economic Index Survey | https://www.anthropic.com/research/economic-index-survey-announcement
+- [ ] 2026-04-22 | Economic Research | What 81,000 people told us about the economics of AI | https://www.anthropic.com/research/81k-economics
+- [ ] 2026-04-14 | Alignment | Automated Alignment Researchers: Using large language models to scale scalable oversight | https://www.anthropic.com/research/automated-alignment-researchers
+- [ ] 2026-04-09 | Policy | Trustworthy agents in practice | https://www.anthropic.com/research/trustworthy-agents
+- [ ] 2026-04-02 | Interpretability | Emotion concepts and their function in a large language model | https://www.anthropic.com/research/emotion-concepts-function
+- [ ] 2026-03-31 | Economic Research | How Australia Uses Claude: Findings from the Anthropic Economic Index | https://www.anthropic.com/research/how-australia-uses-claude
+- [ ] 2026-03-24 | Economic Research | Anthropic Economic Index report: Learning curves | https://www.anthropic.com/research/economic-index-march-2026-report
+- [ ] 2026-03-23 | Science | Introducing our Science Blog | https://www.anthropic.com/research/introducing-anthropic-science
+- [ ] 2026-03-23 | Science | Long-running Claude for scientific computing | https://www.anthropic.com/research/long-running-Claude
+- [ ] 2026-03-23 | Science | Vibe physics: The AI grad student | https://www.anthropic.com/research/vibe-physics
+- [ ] 2026-03-18 | Societal Impacts | What 81,000 people want from AI | https://www.anthropic.com/features/81k-interviews
+- [ ] 2026-03-13 | Interpretability | A "diff" tool for AI: Finding behavioral differences in new models | https://www.anthropic.com/research/diff-tool
+- [ ] 2026-03-06 | Policy | Partnering with Mozilla to improve Firefox's security | https://www.anthropic.com/news/mozilla-firefox-security
+- [ ] 2026-03-05 | Economic Research | Labor market impacts of AI: A new measure and early evidence | https://www.anthropic.com/research/labor-market-impacts
+- [ ] 2026-02-25 | Alignment | An update on our model deprecation commitments for Claude Opus 3 | https://www.anthropic.com/research/deprecation-updates-opus-3
+- [ ] 2026-02-23 | Alignment | The persona selection model | https://www.anthropic.com/research/persona-selection-model
+- [ ] 2026-02-23 | Announcements | Anthropic Education Report: The AI Fluency Index | https://www.anthropic.com/research/AI-fluency-index
+- [ ] 2026-02-18 | Societal Impacts | Measuring AI agent autonomy in practice | https://www.anthropic.com/research/measuring-agent-autonomy
+- [ ] 2026-02-16 | Economic Research | India Country Brief: The Anthropic Economic Index | https://www.anthropic.com/research/india-brief-economic-index
+- [ ] 2026-01-29 | Alignment | How AI assistance impacts the formation of coding skills | https://www.anthropic.com/research/AI-assistance-coding-skills
+- [ ] 2026-01-28 | Alignment | Disempowerment patterns in real-world AI usage | https://www.anthropic.com/research/disempowerment-patterns
+- [ ] 2026-01-22 | Announcements | Claude's new constitution | https://www.anthropic.com/news/claude-new-constitution
+- [ ] 2026-01-19 | Interpretability | The assistant axis: situating and stabilizing the character of large language models | https://www.anthropic.com/research/assistant-axis
+- [ ] 2026-01-15 | Economic Research | Anthropic Economic Index: New building blocks for understanding AI use | https://www.anthropic.com/research/anthropic-economic-index-january-2026-report
+- [ ] 2026-01-15 | Economic Research | Anthropic Economic Index report: Economic primitives | https://www.anthropic.com/research/economic-index-primitives
+- [ ] 2026-01-09 | Alignment | Next-generation Constitutional Classifiers: More efficient protection against universal jailbreaks | https://www.anthropic.com/research/next-generation-constitutional-classifiers
+- [ ] 2025-12-19 | Alignment | Introducing Bloom: an open source tool for automated behavioral evaluations | https://www.anthropic.com/research/bloom
+- [ ] 2025-12-18 | Policy | Project Vend: Phase two | https://www.anthropic.com/research/project-vend-2
+- [ ] 2025-12-04 | Societal Impacts | Introducing Anthropic Interviewer: What 1,250 professionals told us about working with AI | https://www.anthropic.com/research/anthropic-interviewer
+- [ ] 2025-12-02 | Societal Impacts | How AI is transforming work at Anthropic | https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic
+- [ ] 2025-11-25 | Economic Research | Estimating AI productivity gains from Claude conversations | https://www.anthropic.com/research/estimating-productivity-gains
+- [ ] 2025-11-24 | Product | Mitigating the risk of prompt injections in browser use | https://www.anthropic.com/research/prompt-injection-defenses
+- [ ] 2025-11-21 | Alignment | From shortcuts to sabotage: natural emergent misalignment from reward hacking | https://www.anthropic.com/research/emergent-misalignment-reward-hacking
+- [ ] 2025-11-12 | Policy | Project Fetch: Can Claude train a robot dog? | https://www.anthropic.com/research/project-fetch-robot-dog
+- [ ] 2025-11-04 | Alignment | Commitments on model deprecation and preservation | https://www.anthropic.com/research/deprecation-commitments
+- [ ] 2025-10-29 | Interpretability | Signs of introspection in large language models | https://www.anthropic.com/research/introspection
+- [ ] 2025-10-14 | Policy | Preparing for AI's economic impact: exploring policy responses | https://www.anthropic.com/research/economic-policy-responses
+- [ ] 2025-10-09 | Alignment | A small number of samples can poison LLMs of any size | https://www.anthropic.com/research/small-samples-poison
+- [ ] 2025-10-06 | Alignment | Petri: An open-source auditing tool to accelerate AI safety research | https://www.anthropic.com/research/petri-open-source-auditing
+- [ ] 2025-10-03 | Policy | Building AI for cyber defenders | https://www.anthropic.com/research/building-ai-cyber-defenders
+- [ ] 2025-09-15 | Economic Research | Anthropic Economic Index report: Uneven geographic and enterprise AI adoption | https://www.anthropic.com/research/economic-index-geography
+- [ ] 2025-09-15 | Economic Research | Anthropic Economic Index: Tracking AI's role in the US and global economy | https://www.anthropic.com/research/anthropic-economic-index-september-2025-report
+- [ ] 2025-08-27 | Societal Impacts | Anthropic Education Report: How educators use Claude | https://www.anthropic.com/news/anthropic-education-report-how-educators-use-claude
+- [ ] 2025-08-15 | Alignment | Claude Opus 4 and 4.1 can now end a rare subset of conversations | https://www.anthropic.com/research/end-subset-conversations
+- [ ] 2025-08-01 | Interpretability | Persona vectors: Monitoring and controlling character traits in language models | https://www.anthropic.com/research/persona-vectors
+- [ ] 2025-06-27 | Societal Impacts | How people use Claude for support, advice, and companionship | https://www.anthropic.com/news/how-people-use-claude-for-support-advice-and-companionship
+- [ ] 2025-06-27 | Frontier Red Team | Project Vend: Can Claude run a small shop? (And why does that matter?) | https://www.anthropic.com/research/project-vend-1
+- [ ] 2025-06-20 | Alignment | Agentic Misalignment: How LLMs could be insider threats | https://www.anthropic.com/research/agentic-misalignment
+- [ ] 2025-06-18 | Announcements | Confidential Inference via Trusted Virtual Machines | https://www.anthropic.com/research/confidential-inference-trusted-vms
+- [ ] 2025-06-16 | Alignment | SHADE-Arena: Evaluating sabotage and monitoring in LLM agents | https://www.anthropic.com/research/shade-arena-sabotage-monitoring
+- [ ] 2025-05-29 | Interpretability | Open-sourcing circuit tracing tools | https://www.anthropic.com/research/open-source-circuit-tracing
+- [ ] 2025-04-28 | Societal Impacts | Anthropic Economic Index: AI's impact on software development | https://www.anthropic.com/research/impact-software-development
+- [ ] 2025-04-24 | Alignment | Exploring model welfare | https://www.anthropic.com/research/exploring-model-welfare
+- [ ] 2025-04-21 | Societal Impacts | Values in the wild: Discovering and analyzing values in real-world language model interactions | https://www.anthropic.com/research/values-wild
+- [ ] 2025-04-08 | Announcements | Anthropic Education Report: How university students use Claude | https://www.anthropic.com/news/anthropic-education-report-how-university-students-use-claude
+- [ ] 2025-04-03 | Alignment | Reasoning models don't always say what they think | https://www.anthropic.com/research/reasoning-models-dont-say-think
+- [ ] 2025-03-27 | Societal Impacts | Anthropic Economic Index: Insights from Claude 3.7 Sonnet | https://www.anthropic.com/news/anthropic-economic-index-insights-from-claude-sonnet-3-7
+- [ ] 2025-03-27 | Interpretability | Tracing the thoughts of a large language model | https://www.anthropic.com/research/tracing-thoughts-language-model
+- [ ] 2025-03-13 | Alignment | Auditing language models for hidden objectives | https://www.anthropic.com/research/auditing-hidden-objectives
+- [ ] 2025-02-25 | Alignment | Forecasting rare language model behaviors | https://www.anthropic.com/research/forecasting-rare-behaviors
+- [ ] 2025-02-24 | Announcements | Claude's extended thinking | https://www.anthropic.com/research/visible-extended-thinking
+- [ ] 2025-02-20 | Interpretability | Insights on Crosscoder Model Diffing | https://www.anthropic.com/research/crosscoder-model-diffing
+- [ ] 2025-02-10 | Societal Impacts | The Anthropic Economic Index | https://www.anthropic.com/research/the-anthropic-economic-index
+- [ ] 2025-02-03 | Alignment | Constitutional Classifiers: Defending against universal jailbreaks | https://www.anthropic.com/research/constitutional-classifiers
+- [ ] 2024-12-19 | Product | Building effective agents | https://www.anthropic.com/research/building-effective-agents
+- [ ] 2024-12-18 | Alignment | Alignment faking in large language models | https://www.anthropic.com/research/alignment-faking
+- [ ] 2024-12-12 | Societal Impacts | Clio: A system for privacy-preserving insights into real-world AI use | https://www.anthropic.com/research/clio
+- [ ] 2024-11-19 | Evaluations | A statistical approach to model evaluations | https://www.anthropic.com/research/statistical-approach-to-model-evals
+- [ ] 2024-10-30 | Product | Raising the bar on SWE-bench Verified with Claude 3.5 Sonnet | https://www.anthropic.com/research/swe-bench-sonnet
+- [ ] 2024-10-25 | Societal Impacts | Evaluating feature steering: A case study in mitigating social biases | https://www.anthropic.com/research/evaluating-feature-steering
+- [ ] 2024-10-22 | Announcements | Developing a computer use model | https://www.anthropic.com/news/developing-computer-use
+- [ ] 2024-10-18 | Alignment | Sabotage evaluations for frontier models | https://www.anthropic.com/research/sabotage-evaluations
+- [ ] 2024-10-16 | Interpretability | Using dictionary learning features as classifiers | https://www.anthropic.com/research/features-as-classifiers
+- [ ] 2024-10-01 | Interpretability | Circuits Updates – September 2024 | https://www.anthropic.com/research/circuits-updates-sept-2024
+- [ ] 2024-09-06 | Interpretability | Circuits Updates – August 2024 | https://www.anthropic.com/research/circuits-updates-august-2024
+- [ ] 2024-07-31 | Interpretability | Circuits Updates – July 2024 | https://www.anthropic.com/research/circuits-updates-july-2024
+- [ ] 2024-06-28 | Interpretability | Circuits Updates – June 2024 | https://www.anthropic.com/research/circuits-updates-june-2024
+- [ ] 2024-06-17 | Alignment | Sycophancy to subterfuge: Investigating reward tampering in language models | https://www.anthropic.com/research/reward-tampering
+- [ ] 2024-06-13 | Interpretability | The engineering challenges of scaling interpretability | https://www.anthropic.com/research/engineering-challenges-interpretability
+- [ ] 2024-06-08 | Alignment | Claude's Character | https://www.anthropic.com/research/claude-character
+- [ ] 2024-06-06 | Policy | Testing and mitigating elections-related risks | https://www.anthropic.com/news/testing-and-mitigating-elections-related-risks
+- [ ] 2024-05-21 | Interpretability | Mapping the Mind of a Large Language Model | https://www.anthropic.com/research/mapping-mind-language-model
+- [ ] 2024-04-26 | Interpretability | Circuits Updates – April 2024 | https://www.anthropic.com/research/circuits-updates-april-2024
+- [ ] 2024-04-23 | Alignment | Simple probes can catch sleeper agents | https://www.anthropic.com/research/probes-catch-sleeper-agents
+- [ ] 2024-04-09 | Societal Impacts | Measuring the Persuasiveness of Language Models | https://www.anthropic.com/research/measuring-model-persuasiveness
+- [ ] 2024-04-02 | Alignment | Many-shot jailbreaking | https://www.anthropic.com/research/many-shot-jailbreaking
+- [ ] 2024-03-08 | Interpretability | Reflections on Qualitative Research | ???
+- [ ] 2024-01-14 | Alignment | Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training | https://www.anthropic.com/research/sleeper-agents-training-deceptive-llms-that-persist-through-safety-training
+- [ ] 2023-12-07 | Societal Impacts | Evaluating and Mitigating Discrimination in Language Model Decisions | https://www.anthropic.com/research/evaluating-and-mitigating-discrimination-in-language-model-decisions
+- [ ] 2023-10-24 | Alignment | Specific versus General Principles for Constitutional AI | https://www.anthropic.com/research/specific-versus-general-principles-for-constitutional-ai
+- [ ] 2023-10-23 | Alignment | Towards Understanding Sycophancy in Language Models | https://www.anthropic.com/research/towards-understanding-sycophancy-in-language-models
+- [ ] 2023-10-17 | Policy | Collective Constitutional AI: Aligning a Language Model with Public Input | https://www.anthropic.com/research/collective-constitutional-ai-aligning-a-language-model-with-public-input
+- [ ] 2023-10-05 | Interpretability | Decomposing Language Models Into Understandable Components | https://www.anthropic.com/research/decomposing-language-models-into-understandable-components
+- [ ] 2023-10-05 | Interpretability | Towards Monosemanticity: Decomposing Language Models With Dictionary Learning | https://www.anthropic.com/research/towards-monosemanticity-decomposing-language-models-with-dictionary-learning
+- [ ] 2023-10-04 | Policy | Challenges in evaluating AI systems | https://www.anthropic.com/research/evaluating-ai-systems
+- [ ] 2023-08-08 | Alignment | Tracing Model Outputs to the Training Data | https://www.anthropic.com/research/influence-functions
+- [ ] 2023-08-08 | Alignment | Studying Large Language Model Generalization with Influence Functions | https://www.anthropic.com/research/studying-large-language-model-generalization-with-influence-functions
+- [ ] 2023-07-18 | Alignment | Measuring Faithfulness in Chain-of-Thought Reasoning | https://www.anthropic.com/research/measuring-faithfulness-in-chain-of-thought-reasoning
+- [ ] 2023-07-18 | Alignment | Question Decomposition Improves the Faithfulness of Model-Generated Reasoning | https://www.anthropic.com/research/question-decomposition-improves-the-faithfulness-of-model-generated-reasoning
+- [ ] 2023-06-29 | Societal Impacts | Towards Measuring the Representation of Subjective Global Opinions in Language Models | https://www.anthropic.com/research/towards-measuring-the-representation-of-subjective-global-opinions-in-language-models
+- [ ] 2023-05-24 | Interpretability | Circuits Updates — May 2023 | https://www.anthropic.com/research/circuits-updates-may-2023
+- [ ] 2023-05-24 | Interpretability | Interpretability Dreams | https://www.anthropic.com/research/interpretability-dreams
+- [ ] 2023-05-04 | Interpretability | Distributed Representations: Composition & Superposition | https://www.anthropic.com/research/distributed-representations-composition-superposition
+- [ ] 2023-03-16 | Interpretability | Privileged Bases in the Transformer Residual Stream | https://www.anthropic.com/research/privileged-bases-in-the-transformer-residual-stream
+- [ ] 2023-02-15 | Societal Impacts | The Capacity for Moral Self-Correction in Large Language Models | https://www.anthropic.com/research/the-capacity-for-moral-self-correction-in-large-language-models
+- [ ] 2023-01-05 | Interpretability | Superposition, Memorization, and Double Descent | https://www.anthropic.com/research/superposition-memorization-and-double-descent
+- [ ] 2022-12-19 | Alignment | Discovering Language Model Behaviors with Model-Written Evaluations | https://www.anthropic.com/research/discovering-language-model-behaviors-with-model-written-evaluations
+- [ ] 2022-12-15 | Alignment | Constitutional AI: Harmlessness from AI Feedback | https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback
+- [ ] 2022-11-04 | Alignment | Measuring Progress on Scalable Oversight for Large Language Models | https://www.anthropic.com/research/measuring-progress-on-scalable-oversight-for-large-language-models
+- [ ] 2022-09-14 | Interpretability | Toy Models of Superposition | https://www.anthropic.com/research/toy-models-of-superposition
+- [ ] 2022-08-22 | Societal Impacts | Red Teaming Language Models to Reduce Harms: Methods, Scaling Behaviors, and Lessons Learned | https://www.anthropic.com/research/red-teaming-language-models-to-reduce-harms-methods-scaling-behaviors-and-lessons-learned
+- [ ] 2022-07-11 | Alignment | Language Models (Mostly) Know What They Know | https://www.anthropic.com/research/language-models-mostly-know-what-they-know
+- [ ] 2022-06-17 | Interpretability | Softmax Linear Units | https://www.anthropic.com/research/softmax-linear-units
+- [ ] 2022-05-21 | Interpretability | Scaling Laws and Interpretability of Learning from Repeated Data | https://www.anthropic.com/research/scaling-laws-and-interpretability-of-learning-from-repeated-data
+- [ ] 2022-04-12 | Alignment | Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback | https://www.anthropic.com/research/training-a-helpful-and-harmless-assistant-with-reinforcement-learning-from-human-feedback
+- [ ] 2022-03-08 | Interpretability | In-context Learning and Induction Heads | https://www.anthropic.com/research/in-context-learning-and-induction-heads
+- [ ] 2022-02-15 | Societal Impacts | Predictability and Surprise in Large Generative Models | https://www.anthropic.com/research/predictability-and-surprise-in-large-generative-models
+- [ ] 2021-12-22 | Interpretability | A Mathematical Framework for Transformer Circuits | https://www.anthropic.com/research/a-mathematical-framework-for-transformer-circuits
+- [ ] 2021-12-01 | Alignment | A General Language Assistant as a Laboratory for Alignment | https://www.anthropic.com/research/a-general-language-assistant-as-a-laboratory-for-alignment
