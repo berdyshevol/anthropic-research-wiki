@@ -48,6 +48,12 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T04:25:11Z] step-2 | slug=claude-personal-guidance
 [2026-05-10T04:25:12Z] step-3 | raw exists, skipping
 [2026-05-10T04:30:00Z] step-4 | wrote source page + topic + concept; updated entities/claude.md, index.md, wiki log
+[2026-05-10T22:43:05Z] step-0 | setup ok
+[2026-05-10T22:43:10Z] step-1 | picked 2022-08-22 Red Teaming Language Models to Reduce Harms: Methods, Scaling Behaviors, and Lessons Learned
+[2026-05-10T22:43:11Z] step-2 | slug=red-teaming-language-models-to-reduce-harms-methods-scaling-behaviors-and-lessons-learned
+[2026-05-10T22:44:30Z] step-3 | saved raw/2022-08-22-red-teaming-language-models-to-reduce-harms-methods-scaling-behaviors-and-lessons-learned.md
+[2026-05-10T22:55:00Z] step-4 | wrote source page + concept page; updated topics/societal-impacts.md, index.md, wiki log
+[2026-05-10T22:55:30Z] step-5 | tasks.md updated
 [2026-05-10T04:30:05Z] step-5 | tasks.md updated
 [2026-05-10T04:30:30Z] step-6 | committed 3abb9d3
 [2026-05-10T04:30:31Z] step-7 | done How people ask Claude for personal guidance
@@ -989,3 +995,5 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T22:36:00Z] step-3 | saved raw/2022-09-14-toy-models-of-superposition.md
 [2026-05-10T22:45:00Z] step-4 | wrote source page; updated concepts/superposition.md, concepts/double-descent.md, sources/superposition-memorization-and-double-descent.md, topics/interpretability.md, index.md, wiki log
 [2026-05-10T22:45:30Z] step-5 | tasks.md updated
+[2026-05-10T22:46:00Z] step-6 | committed 6ded49c
+[2026-05-10T22:46:00Z] step-7 | done Toy Models of Superposition
