@@ -591,3 +591,12 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T13:32:00Z] step-3 | saved raw/2025-02-20-crosscoder-model-diffing.md
 [2026-05-10T13:48:00Z] step-4 | wrote source page; updated concepts/model-diffing.md (earliest source), topics/interpretability.md (earliest interpretability source overall), sources/diff-tool.md, index.md, wiki log
 [2026-05-10T13:48:30Z] step-5 | tasks.md updated
+[2026-05-10T13:49:00Z] step-6 | committed d34a78c
+[2026-05-10T13:49:01Z] step-7 | done Insights on Crosscoder Model Diffing
+
+[2026-05-10T13:33:14Z] step-0 | setup ok
+[2026-05-10T13:33:15Z] step-1 | picked 2025-02-10 The Anthropic Economic Index
+[2026-05-10T13:33:16Z] step-2 | slug=the-anthropic-economic-index
+[2026-05-10T13:35:00Z] step-3 | saved raw/2025-02-10-the-anthropic-economic-index.md
+[2026-05-10T13:55:00Z] step-4 | wrote source page; re-anchored entities/anthropic-economic-index.md, topics/economic-research.md, topics/societal-impacts.md as earliest ingested AEI source; updated sources/anthropic-economic-index-insights-from-claude-sonnet-3-7.md, sources/economic-index-geography.md, entities/claude.md, index.md, wiki log
+[2026-05-10T13:55:30Z] step-5 | tasks.md updated
