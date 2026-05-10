@@ -129,3 +129,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T05:33:30Z] step-3 | saved raw/2026-03-23-long-running-claude.md
 [2026-05-10T05:42:00Z] step-4 | wrote source page + 1 new concept; updated topics/science.md, entities/claude.md, concepts/agents.md, sources/introducing-anthropic-science.md, index.md, wiki log
 [2026-05-10T05:42:30Z] step-5 | tasks.md updated
+[2026-05-10T05:43:30Z] step-6 | committed d2a0f9e
+[2026-05-10T05:43:31Z] step-7 | done Long-running Claude for scientific computing
+[2026-05-10T05:38:20Z] step-0 | setup ok
+[2026-05-10T05:38:21Z] step-1 | picked 2026-03-23 Vibe physics: The AI grad student
+[2026-05-10T05:38:22Z] step-2 | slug=vibe-physics
+[2026-05-10T05:39:30Z] step-3 | saved raw/2026-03-23-vibe-physics.md
+[2026-05-10T05:45:55Z] step-4 | wrote source page; updated topics/science.md, concepts/long-running-agents.md, concepts/sycophancy.md, concepts/reward-hacking.md, entities/claude.md, sources/long-running-claude.md, sources/introducing-anthropic-science.md, index.md, wiki log
+[2026-05-10T05:46:05Z] step-5 | tasks.md updated

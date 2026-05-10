@@ -30,7 +30,7 @@ The agent (see [process_link.md](process_link.md)) picks the topmost `[ ]` entry
 - [x] 2026-03-24 | Economic Research | Anthropic Economic Index report: Learning curves | https://www.anthropic.com/research/economic-index-march-2026-report
 - [x] 2026-03-23 | Science | Introducing our Science Blog | https://www.anthropic.com/research/introducing-anthropic-science
 - [x] 2026-03-23 | Science | Long-running Claude for scientific computing | https://www.anthropic.com/research/long-running-Claude
-- [ ] 2026-03-23 | Science | Vibe physics: The AI grad student | https://www.anthropic.com/research/vibe-physics
+- [x] 2026-03-23 | Science | Vibe physics: The AI grad student | https://www.anthropic.com/research/vibe-physics
 - [ ] 2026-03-18 | Societal Impacts | What 81,000 people want from AI | https://www.anthropic.com/features/81k-interviews
 - [ ] 2026-03-13 | Interpretability | A "diff" tool for AI: Finding behavioral differences in new models | https://www.anthropic.com/research/diff-tool
 - [ ] 2026-03-06 | Policy | Partnering with Mozilla to improve Firefox's security | https://www.anthropic.com/news/mozilla-firefox-security
