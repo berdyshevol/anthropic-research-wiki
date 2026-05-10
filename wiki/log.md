@@ -4,6 +4,10 @@ Append-only chronological log of wiki maintenance. Most recent entries on top.
 
 Format: `## [YYYY-MM-DD] op | Title` followed by one or more bullet lines.
 
+## [2026-01-09] ingest | Next-generation Constitutional Classifiers: More efficient protection against universal jailbreaks
+- Created: sources/next-generation-constitutional-classifiers.md, concepts/constitutional-classifiers.md
+- Updated: topics/alignment.md (frontmatter sources, new "Runtime safeguards against universal jailbreaks" section between Tooling-and-Sources and Sources, new sources-list entry, Constitutional Classifiers added to Related concepts), entities/claude.md (frontmatter sources, new "Runtime safeguards: Constitutional Classifiers++" bullet under Behavior in real usage, new source listing, Constitutional Classifiers added to Related), index.md (new source in reverse-chron at 2026-01-09 below the 2026-01-15 entries, new Constitutional Classifiers concept alphabetically between Cognitive atrophy and Disempowerment patterns, refreshed Alignment topic one-liner)
+
 ## [2026-01-15] ingest | Anthropic Economic Index report: Economic primitives (alias)
 - Created: sources/economic-index-primitives.md (slug-canonical alias for the same January 15, 2026 release as `anthropic-economic-index-january-2026-report`; defers to that page for content)
 - Updated: sources/anthropic-economic-index-january-2026-report.md (frontmatter sources adds economic-index-primitives, ingest-note and Connections companion-task-entry bullet now confirm the alias was created), index.md (new source listing for the alias right after the canonical entry at 2026-01-15)

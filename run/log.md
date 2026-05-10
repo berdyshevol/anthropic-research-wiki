@@ -28,6 +28,12 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T04:19:06Z] step-6 | committed 25eff3d
 [2026-05-10T04:19:07Z] step-7 | done Donating our open-source alignment tool
 [2026-05-10T04:21:22Z] step-0 | setup ok
+[2026-05-10T07:51:32Z] step-0 | setup ok
+[2026-05-10T07:51:33Z] step-1 | picked 2026-01-09 Next-generation Constitutional Classifiers: More efficient protection against universal jailbreaks
+[2026-05-10T07:51:34Z] step-2 | slug=next-generation-constitutional-classifiers
+[2026-05-10T07:52:30Z] step-3 | saved raw/2026-01-09-next-generation-constitutional-classifiers.md
+[2026-05-10T07:57:18Z] step-4 | wrote source page + concept page; updated topics/alignment.md, entities/claude.md, index.md, wiki log
+[2026-05-10T07:57:30Z] step-5 | tasks.md updated
 [2026-05-10T04:21:23Z] step-1 | picked 2026-05-07 Focus areas for The Anthropic Institute
 [2026-05-10T04:21:24Z] step-2 | slug=anthropic-institute-agenda
 [2026-05-10T04:21:25Z] step-3 | raw exists, skipping
@@ -262,3 +268,5 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T07:50:00Z] step-3 | saved raw/2026-01-15-economic-index-primitives.md
 [2026-05-10T07:54:00Z] step-4 | wrote alias source page; updated sources/anthropic-economic-index-january-2026-report.md, index.md, wiki log (no concept/entity/topic edits — full synthesis already integrated under canonical slug on prior task)
 [2026-05-10T07:54:30Z] step-5 | tasks.md updated
+[2026-05-10T07:55:00Z] step-6 | committed f657cb5
+[2026-05-10T07:55:01Z] step-7 | done Anthropic Economic Index report: Economic primitives

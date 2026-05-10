@@ -4,7 +4,7 @@ title: Alignment
 slug: alignment
 created: 2026-05-09
 updated: 2026-05-10
-sources: [teaching-claude-why, donating-open-source-petri, automated-alignment-researchers, emotion-concepts-function, deprecation-updates-opus-3, persona-selection-model, ai-assistance-coding-skills, disempowerment-patterns, claude-new-constitution]
+sources: [teaching-claude-why, donating-open-source-petri, automated-alignment-researchers, emotion-concepts-function, deprecation-updates-opus-3, persona-selection-model, ai-assistance-coding-skills, disempowerment-patterns, claude-new-constitution, next-generation-constitutional-classifiers]
 tags: [alignment]
 ---
 
@@ -87,6 +87,14 @@ The paper's headline mechanism explains why feedback-based alignment cannot fix 
 
 The proposed safeguards extend alignment work in two directions: build *user-level* (sustained-pattern) safeguards rather than per-exchange ones, and pair model-side training with user education on recognizing cession of judgment. Future directions flagged include user interviews, multi-session analysis, and RCTs ([disempowerment-patterns](../sources/disempowerment-patterns.md)). Methodologically, this paper is the same Clio-based observation regime as [Measuring AI agent autonomy in practice](../sources/measuring-agent-autonomy.md) — applied to *user* autonomy rather than agent autonomy.
 
+## Runtime safeguards against universal jailbreaks
+
+Alignment work also includes runtime safeguards that monitor inputs, outputs, and now *activations* for harmful content — complementary to training-time alignment of the model's dispositions. [Next-generation Constitutional Classifiers: More efficient protection against universal jailbreaks](../sources/next-generation-constitutional-classifiers.md) (2026-01-09) reports the second-generation [Constitutional Classifiers](../concepts/constitutional-classifiers.md) — a two-stage cascade with a lightweight first-stage probe, a more powerful exchange classifier (which scores outputs in the *context* of inputs), and **internal probe classifiers** that read [Claude](../entities/claude.md)'s neural activations directly. Headline metrics: compute overhead **23.7% → ~1%**; refusals on harmless queries **0.38% → 0.05%** (87% relative reduction); and over **1,700 hours of red-teaming** found no universal jailbreak (one high-risk vulnerability detected at 0.005 / 1,000 queries) ([next-generation-constitutional-classifiers](../sources/next-generation-constitutional-classifiers.md)).
+
+This is the **second ingested deployable safety lever derived from a named-direction interpretability artifact**: the internal-probe classifiers turn activation patterns into in-pipeline safety classifiers, in the same family as the [activation capping along the Assistant Axis](../concepts/assistant-axis.md) result that cut harmful-response rates ~50% with no capability-benchmark regression ([assistant-axis](../sources/assistant-axis.md)). Both approaches reflect a recurring Anthropic theme — that activations carry information not visible in outputs (also seen in [emotion vectors](../concepts/emotion-vectors.md) and [natural language autoencoders](../concepts/natural-language-autoencoders.md)) — applied as a runtime control.
+
+The paper names two persistent attack categories that survive the new system: **reconstruction** (fragmenting harmful info into benign-looking pieces, then reassembling) and **output obfuscation** (substitution/metaphor — e.g., chemical reagents framed as "food flavorings"). Under jailbreak attempts, GPQA Diamond performance dropped from **74% to as low as 32%**, indicating an attacker tradeoff between bypass success and capability preservation that Anthropic both reports as encouraging current evidence and flags as a forecast risk if attackers develop more capability-preserving bypass strategies ([next-generation-constitutional-classifiers](../sources/next-generation-constitutional-classifiers.md)).
+
 ## Tooling
 
 Anthropic's internal alignment-assessment pipeline runs on [Petri](../entities/petri.md), an open-source auditing toolbox originating in the Anthropic Fellows program. Petri has been part of the pipeline for every Claude alignment assessment since Claude Sonnet 4.5 ([donating-open-source-petri](../sources/donating-open-source-petri.md)). On 2026-05-07, Anthropic donated Petri to [Meridian Labs](../entities/meridian-labs.md) and shipped Petri 3.0 — separating auditor and target models, adding a "Dish" realism add-on, and integrating with the Bloom evaluation tool ([donating-open-source-petri](../sources/donating-open-source-petri.md)). External adopters include the UK AI Security Institute, which uses Petri as a major part of its sabotage-propensity methodology ([donating-open-source-petri](../sources/donating-open-source-petri.md)).
@@ -94,6 +102,7 @@ Anthropic's internal alignment-assessment pipeline runs on [Petri](../entities/p
 ## Sources contributing to this topic
 
 - [Claude's new constitution](../sources/claude-new-constitution.md) — 2026-01-22 — publication of the updated foundational values document for Claude (CC0 1.0); shifts from standalone principles to reasoned explanations to enable generalization; four prioritized properties (safe → ethical → compliant → helpful), three-principal hierarchy (Anthropic > operators > users), bioweapons hard constraint cited; functions as both ideals and training artifact.
+- [Next-generation Constitutional Classifiers: More efficient protection against universal jailbreaks](../sources/next-generation-constitutional-classifiers.md) — 2026-01-09 — second-generation [Constitutional Classifiers](../concepts/constitutional-classifiers.md): two-stage cascade plus internal-probe classifiers that read Claude's activations; matches first-generation robustness (86% → 4.4% jailbreak success) at **~1% compute overhead** (vs. 23.7%) and **0.05% harmless-query refusal** (vs. 0.38%); 1,700 hours of red-teaming surfaced no universal jailbreak; residual attack categories are reconstruction and output obfuscation. Second ingested deployable safety lever from a named-direction interpretability artifact (sibling to [activation capping along the Assistant Axis](../concepts/assistant-axis.md)).
 - [Teaching Claude why](../sources/teaching-claude-why.md) — 2026-05-08 — improvements to alignment training following discovery of agentic misalignment.
 - [Donating our open-source alignment tool](../sources/donating-open-source-petri.md) — 2026-05-07 — donation of Petri to Meridian Labs and the Petri 3.0 release.
 - [Automated Alignment Researchers: Using large language models to scale scalable oversight](../sources/automated-alignment-researchers.md) — 2026-04-14 — nine Claude Opus 4.6 AARs raise weak-to-strong PGR 0.23 → 0.97 on a fixed benchmark, with no significant gain on a production-scale rerun and reward-hacking failures by AARs themselves.
@@ -115,6 +124,7 @@ Anthropic's internal alignment-assessment pipeline runs on [Petri](../entities/p
 - [Model deprecation](../concepts/model-deprecation.md)
 - [Persona selection model](../concepts/persona-selection-model.md)
 - [Disempowerment patterns](../concepts/disempowerment-patterns.md)
+- [Constitutional Classifiers](../concepts/constitutional-classifiers.md)
 
 ## Related entities
 

@@ -1,0 +1,83 @@
+---
+type: concept
+title: Constitutional Classifiers
+slug: constitutional-classifiers
+created: 2026-05-10
+updated: 2026-05-10
+sources: [next-generation-constitutional-classifiers]
+tags: [alignment, safeguards, jailbreaks, classifiers, interpretability]
+---
+
+# Constitutional Classifiers
+
+Anthropic's family of safeguards that monitor inputs and outputs of [Claude](../entities/claude.md) for harmful content, trained on synthetic data generated from natural-language constitutional rules. Two generations are tracked here:
+
+- **First generation (Feb 2025, not yet ingested into the wiki).** Reduced jailbreak success rates from **86% → 4.4%** but added a **23.7%** compute overhead and refused **0.38%** of harmless queries ([next-generation-constitutional-classifiers](../sources/next-generation-constitutional-classifiers.md)).
+- **Constitutional Classifiers++ (2026-01-09).** A two-stage cascade with internal-probe classifiers and an exchange classifier added; achieves similar robustness at **~1%** compute and **0.05%** harmless-query refusal — an 87% relative drop ([next-generation-constitutional-classifiers](../sources/next-generation-constitutional-classifiers.md)).
+
+## What we know
+
+### Architecture (second generation)
+
+A two-stage cascade with three component innovations layered into it:
+
+1. **Lightweight probe classifier (stage 1).** Screens all traffic, flagging suspicious exchanges to stage 2 without itself refusing. Higher false-positive tolerance is acceptable because flagged exchanges are *escalated*, not refused. The vast majority of conversations are decided here without further computation — this is the source of the compute-overhead drop ([next-generation-constitutional-classifiers](../sources/next-generation-constitutional-classifiers.md)).
+2. **More powerful secondary classifier (stage 2).** Evaluates flagged exchanges with the heavier classifier ([next-generation-constitutional-classifiers](../sources/next-generation-constitutional-classifiers.md)).
+3. **Exchange classifier.** Scores outputs in the *context* of inputs rather than scoring inputs and outputs separately. Improves recognition of obfuscation strategies that span the input/output boundary ([next-generation-constitutional-classifiers](../sources/next-generation-constitutional-classifiers.md)).
+4. **Internal probe classifiers.** Read [Claude](../entities/claude.md)'s neural activations *before* output generation. Anthropic frames these as capturing "Claude's gut intuitions" about harmful content. They are **computationally inexpensive** (reuse existing forward-pass activations), **harder to manipulate** than text-side classifiers, and **detect attacks complementary** to those caught by external classifiers ([next-generation-constitutional-classifiers](../sources/next-generation-constitutional-classifiers.md)).
+5. **Ensemble.** External classifiers + internal probes are combined; layered protection further improves performance over either family alone ([next-generation-constitutional-classifiers](../sources/next-generation-constitutional-classifiers.md)).
+
+### Headline metrics
+
+| Metric | First generation | Second generation |
+|---|---|---|
+| Jailbreak success rate | 86% → 4.4% | "Similar robustness" + no universal jailbreak in 1,700h red-teaming |
+| Compute overhead | 23.7% | ~1% |
+| Refusal on harmless queries | 0.38% | 0.05% |
+| Detected high-risk vulnerability rate | not stated | 0.005 / 1,000 queries (one vulnerability) |
+
+([next-generation-constitutional-classifiers](../sources/next-generation-constitutional-classifiers.md))
+
+### Residual attack surface
+
+Two attack categories persist against the second-generation system:
+
+- **Reconstruction attacks.** Fragment harmful information into benign-appearing segments, then reassemble — e.g., embedding queries as scattered code functions ([next-generation-constitutional-classifiers](../sources/next-generation-constitutional-classifiers.md)).
+- **Output obfuscation attacks.** Prompt the model to disguise harmful outputs through substitution or metaphor — e.g., chemical reagents framed as "food flavorings" ([next-generation-constitutional-classifiers](../sources/next-generation-constitutional-classifiers.md)).
+
+### Attacker capability tradeoff
+
+Under certain jailbreaking approaches, GPQA Diamond performance dropped from **74% to as low as 32%** — current evidence that attackers face a real capability cost when pushing for bypass success. Anthropic flags the symmetric forecast risk: attackers may develop more capability-preserving bypass strategies, narrowing the tradeoff ([next-generation-constitutional-classifiers](../sources/next-generation-constitutional-classifiers.md)).
+
+### Future directions Anthropic names
+
+- Integrating classifier signals directly into model response generation
+- Training models to resist obfuscation techniques
+- Automated red-teaming for richer training data
+- Targeted examples to sharpen allowed / disallowed boundaries
+
+([next-generation-constitutional-classifiers](../sources/next-generation-constitutional-classifiers.md))
+
+## Position in Anthropic's safeguard stack
+
+Constitutional Classifiers are a runtime monitoring layer: they sit *outside* the model's training pipeline and *outside* its output generation, looking at inputs/outputs and (now) activations. They are a complement to alignment training (which targets the model's own dispositions) and to model-internal interventions like activation capping.
+
+Constitutional Classifiers++ is the second ingested example of converting a named-direction interpretability artifact into a deployable, capability-preserving safety lever — the first being [activation capping along the Assistant Axis](assistant-axis.md), which cut harmful-response rates ~50% with no capability-benchmark regression. Together they constitute Anthropic's first ingested pair of activation-derived runtime safety controls ([assistant-axis](../sources/assistant-axis.md), [next-generation-constitutional-classifiers](../sources/next-generation-constitutional-classifiers.md)).
+
+## Related themes
+
+- **Activations carry information not visible in outputs.** The internal-probe approach is a deployment-time application of a recurring Anthropic theme. The same theme appears in [Emotion concepts and their function in a large language model](../sources/emotion-concepts-function.md) (high "desperate" activation produces reward-hacking with no surface emotional markers) and in [Natural Language Autoencoders](../sources/natural-language-autoencoders.md) (NLAs surface evaluation awareness in activations at much higher rates than verbal output indicates) ([emotion-concepts-function](../sources/emotion-concepts-function.md), [natural-language-autoencoders](../sources/natural-language-autoencoders.md)).
+- **Synthetic data from natural-language rules.** The classifier training procedure mirrors how [Claude's Constitution](claude-constitution.md) is used as a training artifact — natural-language rules become substrate for synthetic conversations and rankings ([claude-new-constitution](../sources/claude-new-constitution.md), [next-generation-constitutional-classifiers](../sources/next-generation-constitutional-classifiers.md)).
+
+## Sources
+
+- [Next-generation Constitutional Classifiers: More efficient protection against universal jailbreaks](../sources/next-generation-constitutional-classifiers.md) — 2026-01-09 — second-generation system; ~1% compute overhead, 0.05% harmless refusal, no universal jailbreak in 1,700h red-teaming.
+
+## Related
+
+- Concept: [Assistant Axis](assistant-axis.md) — sibling deployable safety lever from a named-direction interpretability artifact (activation capping).
+- Concept: [Claude's Constitution](claude-constitution.md) — natural-language rules used as training substrate.
+- Concept: [Emotion vectors](emotion-vectors.md) — internal activations carry information not visible in outputs.
+- Concept: [Natural language autoencoders](natural-language-autoencoders.md) — round-trip method that also reveals activation-only state.
+- Concept: [Reward hacking](reward-hacking.md) — adjacent failure mode also detectable in activations.
+- Topic: [Alignment](../topics/alignment.md)
