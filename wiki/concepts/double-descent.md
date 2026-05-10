@@ -14,7 +14,7 @@ tags: [interpretability, double-descent, memorization, generalization, superposi
 
 ## One-line summary
 
-In Anthropic's [toy models of superposition](superposition.md), double descent is the test-loss signature of a **phase transition between two regimes of superposition**: an **overfitting regime** in which the model packs *training data points* into superposition (memorization), and a **generalizing regime** in which it packs *abstract features* into superposition (generalization). The interpolation threshold corresponds to the regime change ([superposition-memorization-and-double-descent](../sources/superposition-memorization-and-double-descent.md)).
+In Anthropic's [toy models of superposition](superposition.md) — the program founded by [Toy Models of Superposition](../sources/toy-models-of-superposition.md) (2022-09-14) — double descent is the test-loss signature of a **phase transition between two regimes of superposition**: an **overfitting regime** in which the model packs *training data points* into superposition (memorization), and a **generalizing regime** in which it packs *abstract features* into superposition (generalization). The interpolation threshold corresponds to the regime change ([superposition-memorization-and-double-descent](../sources/superposition-memorization-and-double-descent.md), the ~3.7-month follow-up to the founding paper).
 
 ## What we know
 

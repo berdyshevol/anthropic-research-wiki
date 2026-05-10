@@ -980,3 +980,12 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T22:26:21Z] step-3 | saved raw/2022-11-04-measuring-progress-on-scalable-oversight-for-large-language-models.md
 [2026-05-10T22:31:57Z] step-4 | wrote source page; updated concepts/scalable-oversight.md, topics/alignment.md, index.md, wiki log
 [2026-05-10T22:32:10Z] step-5 | tasks.md updated
+[2026-05-10T22:32:22Z] step-6 | committed 597dbb3
+[2026-05-10T22:32:22Z] step-7 | done Measuring Progress on Scalable Oversight for Large Language Models
+
+[2026-05-10T22:33:00Z] step-0 | setup ok
+[2026-05-10T22:33:00Z] step-1 | picked 2022-09-14 Toy Models of Superposition
+[2026-05-10T22:33:00Z] step-2 | slug=toy-models-of-superposition
+[2026-05-10T22:36:00Z] step-3 | saved raw/2022-09-14-toy-models-of-superposition.md
+[2026-05-10T22:45:00Z] step-4 | wrote source page; updated concepts/superposition.md, concepts/double-descent.md, sources/superposition-memorization-and-double-descent.md, topics/interpretability.md, index.md, wiki log
+[2026-05-10T22:45:30Z] step-5 | tasks.md updated

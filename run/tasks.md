@@ -130,7 +130,7 @@ The agent (see [process_link.md](process_link.md)) picks the topmost `[ ]` entry
 - [x] 2022-12-19 | Alignment | Discovering Language Model Behaviors with Model-Written Evaluations | https://www.anthropic.com/research/discovering-language-model-behaviors-with-model-written-evaluations
 - [x] 2022-12-15 | Alignment | Constitutional AI: Harmlessness from AI Feedback | https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback
 - [x] 2022-11-04 | Alignment | Measuring Progress on Scalable Oversight for Large Language Models | https://www.anthropic.com/research/measuring-progress-on-scalable-oversight-for-large-language-models
-- [ ] 2022-09-14 | Interpretability | Toy Models of Superposition | https://www.anthropic.com/research/toy-models-of-superposition
+- [x] 2022-09-14 | Interpretability | Toy Models of Superposition | https://www.anthropic.com/research/toy-models-of-superposition
 - [ ] 2022-08-22 | Societal Impacts | Red Teaming Language Models to Reduce Harms: Methods, Scaling Behaviors, and Lessons Learned | https://www.anthropic.com/research/red-teaming-language-models-to-reduce-harms-methods-scaling-behaviors-and-lessons-learned
 - [ ] 2022-07-11 | Alignment | Language Models (Mostly) Know What They Know | https://www.anthropic.com/research/language-models-mostly-know-what-they-know
 - [ ] 2022-06-17 | Interpretability | Softmax Linear Units | https://www.anthropic.com/research/softmax-linear-units
