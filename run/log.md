@@ -537,3 +537,12 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T12:13:30Z] step-3 | saved raw/2025-04-03-reasoning-models-dont-say-think.md
 [2026-05-10T12:23:00Z] step-4 | wrote source page + concepts/chain-of-thought-faithfulness.md; updated topics/alignment.md, concepts/reward-hacking.md, concepts/agentic-misalignment.md, concepts/shade-arena.md, entities/claude.md, index.md, wiki log
 [2026-05-10T12:23:30Z] step-5 | tasks.md updated
+[2026-05-10T12:24:00Z] step-6 | committed e2b5058
+[2026-05-10T12:24:01Z] step-7 | done Reasoning models don't always say what they think
+
+[2026-05-10T12:22:19Z] step-0 | setup ok
+[2026-05-10T12:22:20Z] step-1 | picked 2025-03-27 Anthropic Economic Index: Insights from Claude 3.7 Sonnet
+[2026-05-10T12:22:21Z] step-2 | slug=anthropic-economic-index-insights-from-claude-sonnet-3-7
+[2026-05-10T12:25:30Z] step-3 | saved raw/2025-03-27-anthropic-economic-index-insights-from-claude-sonnet-3-7.md
+[2026-05-10T12:35:00Z] step-4 | wrote source page; updated entities/anthropic-economic-index.md (re-anchored earliest), topics/economic-research.md, topics/societal-impacts.md, entities/claude.md, sources/impact-software-development.md (demoted earliest claim), index.md, wiki log
+[2026-05-10T12:35:30Z] step-5 | tasks.md updated
