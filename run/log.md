@@ -1024,3 +1024,12 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T23:14:00Z] step-3 | saved raw/2022-05-21-scaling-laws-and-interpretability-of-learning-from-repeated-data.md
 [2026-05-10T23:30:00Z] step-4 | wrote source page; updated concepts/double-descent.md, topics/interpretability.md, sources/softmax-linear-units.md, sources/superposition-memorization-and-double-descent.md, index.md, wiki log
 [2026-05-10T23:30:30Z] step-5 | tasks.md updated
+[2026-05-10T23:31:00Z] step-6 | committed c7c0c73
+[2026-05-10T23:31:00Z] step-7 | done Scaling Laws and Interpretability of Learning from Repeated Data
+
+[2026-05-10T23:20:23Z] step-0 | setup ok
+[2026-05-10T23:20:30Z] step-1 | picked 2022-04-12 Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback
+[2026-05-10T23:20:35Z] step-2 | slug=training-a-helpful-and-harmless-assistant-with-reinforcement-learning-from-human-feedback
+[2026-05-10T23:21:30Z] step-3 | saved raw/2022-04-12-training-a-helpful-and-harmless-assistant-with-reinforcement-learning-from-human-feedback.md
+[2026-05-10T23:29:15Z] step-4 | wrote source page + new concepts/rlhf.md; updated topics/alignment.md, sources/red-teaming-..., sources/constitutional-ai-..., index.md, wiki log
+[2026-05-10T23:29:30Z] step-5 | tasks.md updated

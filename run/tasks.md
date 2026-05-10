@@ -135,7 +135,7 @@ The agent (see [process_link.md](process_link.md)) picks the topmost `[ ]` entry
 - [x] 2022-07-11 | Alignment | Language Models (Mostly) Know What They Know | https://www.anthropic.com/research/language-models-mostly-know-what-they-know
 - [x] 2022-06-17 | Interpretability | Softmax Linear Units | https://www.anthropic.com/research/softmax-linear-units
 - [x] 2022-05-21 | Interpretability | Scaling Laws and Interpretability of Learning from Repeated Data | https://www.anthropic.com/research/scaling-laws-and-interpretability-of-learning-from-repeated-data
-- [ ] 2022-04-12 | Alignment | Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback | https://www.anthropic.com/research/training-a-helpful-and-harmless-assistant-with-reinforcement-learning-from-human-feedback
+- [x] 2022-04-12 | Alignment | Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback | https://www.anthropic.com/research/training-a-helpful-and-harmless-assistant-with-reinforcement-learning-from-human-feedback
 - [ ] 2022-03-08 | Interpretability | In-context Learning and Induction Heads | https://www.anthropic.com/research/in-context-learning-and-induction-heads
 - [ ] 2022-02-15 | Societal Impacts | Predictability and Surprise in Large Generative Models | https://www.anthropic.com/research/predictability-and-surprise-in-large-generative-models
 - [ ] 2021-12-22 | Interpretability | A Mathematical Framework for Transformer Circuits | https://www.anthropic.com/research/a-mathematical-framework-for-transformer-circuits
