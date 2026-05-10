@@ -4,7 +4,7 @@ title: The Anthropic Institute
 slug: the-anthropic-institute
 created: 2026-05-10
 updated: 2026-05-10
-sources: [anthropic-institute-agenda, project-deal, economic-index-survey-announcement, mozilla-firefox-security]
+sources: [anthropic-institute-agenda, project-deal, economic-index-survey-announcement, mozilla-firefox-security, economic-policy-responses]
 tags: [organization, anthropic, policy, research-institute]
 ---
 
@@ -39,12 +39,17 @@ Named in the agenda as TAI-related ([anthropic-institute-agenda](../sources/anth
 - **[Frontier Red Team](frontier-red-team.md)** — drives the threat-assessment research agenda; first ingested concrete output is the [Mozilla–Firefox vulnerability collaboration](../sources/mozilla-firefox-security.md).
 - **Project Glasswing** — cyber threat analysis initiative.
 
+### Pre-TAI scaffolding — the Economic Futures Program
+
+Predating TAI's May 2026 consolidation, Anthropic ran an **Economic Futures Program** — a $10M commitment to research and convening on AI's economic effects — together with an **Economic Advisory Council** of external economists and policy experts and a series of **Economic Futures Symposia** (Washington DC, September 2025; London, November 2025). Members and Symposia participants named in the wiki include Tyler Cowen and Ioana Marinescu (Economic Advisory Council), Anton Korinek (Council member; co-author of the compute/token tax proposal with Lee Lockwood), and John Horton (Council member; VAT advocate) ([economic-policy-responses](../sources/economic-policy-responses.md)). The program is the outward-facing-policy precursor to what is later housed under TAI's **Economic Diffusion** pillar — the first ingested concrete output is the policy catalog [Preparing for AI's economic impact: exploring policy responses](../sources/economic-policy-responses.md) (2025-10-14), with nine policy proposals across three scenario severity tiers ([economic-policy-responses](../sources/economic-policy-responses.md)).
+
 ## Sources
 
 - [Focus areas for The Anthropic Institute](../sources/anthropic-institute-agenda.md)
 - [Project Deal](../sources/project-deal.md)
 - [Announcing the Anthropic Economic Index Survey](../sources/economic-index-survey-announcement.md)
 - [Partnering with Mozilla to improve Firefox's security](../sources/mozilla-firefox-security.md)
+- [Preparing for AI's economic impact: exploring policy responses](../sources/economic-policy-responses.md) — pre-TAI Economic Futures Program / Economic Advisory Council / Economic Futures Symposia scaffolding; nine policy proposals across three severity tiers.
 
 ## Related
 

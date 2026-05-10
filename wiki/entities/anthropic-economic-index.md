@@ -4,7 +4,7 @@ title: Anthropic Economic Index
 slug: anthropic-economic-index
 created: 2026-05-10
 updated: 2026-05-10
-sources: [economic-index-survey-announcement, anthropic-institute-agenda, 81k-economics, how-australia-uses-claude, economic-index-march-2026-report, labor-market-impacts, india-brief-economic-index, anthropic-economic-index-january-2026-report, estimating-productivity-gains]
+sources: [economic-index-survey-announcement, anthropic-institute-agenda, 81k-economics, how-australia-uses-claude, economic-index-march-2026-report, labor-market-impacts, india-brief-economic-index, anthropic-economic-index-january-2026-report, estimating-productivity-gains, economic-policy-responses]
 tags: [program, economic-research, anthropic]
 ---
 
@@ -48,6 +48,7 @@ The AEI program runs **two complementary measurement streams**:
 ### Institutional placement
 
 - Named in [The Anthropic Institute](the-anthropic-institute.md)'s published agenda as the headline tool for the Economic Diffusion pillar ([anthropic-institute-agenda](../sources/anthropic-institute-agenda.md)).
+- **Pre-TAI scaffolding — Economic Futures Program.** Before the May 2026 TAI consolidation, AEI measurement was paired with a parallel outward-facing policy effort under the **Economic Futures Program** ($10M commitment), the **Economic Advisory Council** (external economists and policy experts), and the **Economic Futures Symposia** (DC September 2025; London November 2025). The first ingested outward-facing-policy output of that scaffolding is [Preparing for AI's economic impact: exploring policy responses](../sources/economic-policy-responses.md) (2025-10-14), which catalogs nine policy proposals as direct responses to AEI-measured phenomena (displacement concern, augmentation/automation balance, productivity gains, geographic dispersion). The piece's behavioral premise — that users increasingly **delegate complete tasks** to [Claude](claude.md) rather than collaborate on partial ones — is asserted from AEI data; consistent with the augmentation/automation rebalancing in [anthropic-economic-index-january-2026-report](../sources/anthropic-economic-index-january-2026-report.md) and the long-horizon trends in [measuring-agent-autonomy](../sources/measuring-agent-autonomy.md) ([economic-policy-responses](../sources/economic-policy-responses.md)).
 
 ## Sources
 
@@ -60,6 +61,7 @@ The AEI program runs **two complementary measurement streams**:
 - [Focus areas for The Anthropic Institute](../sources/anthropic-institute-agenda.md)
 - [Anthropic Economic Index: New building blocks for understanding AI use](../sources/anthropic-economic-index-january-2026-report.md)
 - [Estimating AI productivity gains from Claude conversations](../sources/estimating-productivity-gains.md)
+- [Preparing for AI's economic impact: exploring policy responses](../sources/economic-policy-responses.md) — pre-TAI Economic Futures Program / Economic Advisory Council / Economic Futures Symposia scaffolding; outward-facing-policy counterpart to AEI measurement.
 
 ## Related
 

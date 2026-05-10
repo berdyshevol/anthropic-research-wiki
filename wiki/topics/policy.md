@@ -4,7 +4,7 @@ title: Policy
 slug: policy
 created: 2026-05-10
 updated: 2026-05-10
-sources: [anthropic-institute-agenda, project-deal, trustworthy-agents, mozilla-firefox-security, project-vend-2, prompt-injection-defenses, project-fetch-robot-dog]
+sources: [anthropic-institute-agenda, project-deal, trustworthy-agents, mozilla-firefox-security, project-vend-2, prompt-injection-defenses, project-fetch-robot-dog, economic-policy-responses]
 tags: [policy]
 ---
 
@@ -23,6 +23,10 @@ As of 2026-05, Anthropic's policy-adjacent research is being consolidated under 
 
 The agenda is described as "a living agenda, rather than a fixed one," and TAI's outputs are framed as "important inputs" to Anthropic's Long-Term Benefit Trust (LTBT) ([anthropic-institute-agenda](../sources/anthropic-institute-agenda.md)).
 
+## Outward-facing economic policy
+
+The earliest ingested *outward-facing economic-policy* piece under this topic predates the May 2026 TAI consolidation: [Preparing for AI's economic impact: exploring policy responses](../sources/economic-policy-responses.md) (2025-10-14) is the wiki's first ingested *Policy*-categorized source that is explicitly **economic** rather than agentic-governance / dual-use / institutional. It catalogs **nine policy proposals** from external economists across three severity tiers — *nearly all scenarios* (Workforce Training Grants at ~$10K/yr per trainee from American Compass's Abigail Ball and Oren Cass; eliminate the $5,250 cap on tax-free educational assistance and extend full expensing to job-related training, from Mercatus's Revana Sharfuddin; close the partnership gap, market-based apportionment, and worldwide combined reporting for multinationals, from David Gamage; NEPA modifications and federal expediting of transmission/interconnection for AI infrastructure, with Tyler Cowen as advocate), *moderate acceleration* (an **Automation Adjustment Assistance** TAA-derivative at ~$700M/yr initial, Mittal and Manning; **token, robot, and compute taxes** with stage-dependent applicability, Lockwood and Korinek), and *fast-moving* (**sovereign wealth funds with AI stakes** including the Centre for British Progress's UK AI Bond proposal; **VAT adoption/modernization** with John Horton; a low-rate **business wealth tax** complementing income taxes from David Gamage). The framework is sourced from the **Economic Futures Program** ($10M Anthropic commitment), the **Economic Advisory Council**, and the **Economic Futures Symposia** (DC September 2025; London November 2025) — outward-facing-policy precursor scaffolding for what is later consolidated under TAI's **Economic Diffusion** pillar ([anthropic-institute-agenda](../sources/anthropic-institute-agenda.md)). Anthropic explicitly disclaims that the ideas are definitive recommendations and notes that the **compute/token tax** proposal would directly impact its own revenue but "deserves serious study" — first ingested instance of Anthropic publicly endorsing study of taxes on its own product. The behavioral premise driving the framework — that users increasingly **delegate complete tasks** to [Claude](../entities/claude.md) rather than collaborate on partial ones — is asserted from [Anthropic Economic Index](../entities/anthropic-economic-index.md) data and is consistent with the long-horizon trends in [measuring-agent-autonomy](../sources/measuring-agent-autonomy.md) and the augmentation/automation rebalancing in [anthropic-economic-index-january-2026-report](../sources/anthropic-economic-index-january-2026-report.md). See [Economic Research](economic-research.md) for the empirical phenomena these proposals respond to ([economic-policy-responses](../sources/economic-policy-responses.md)).
+
 ## Engineering side: trustworthy agents
 
 The policy framing has an engineering counterpart in [Trustworthy agents in practice](../sources/trustworthy-agents.md), which treats AI [agents](../concepts/agents.md) as "a new frontier for governance" and lays out a five-principle framework (humans in control, value alignment, secured interactions, transparency, privacy) plus a **four-layer model of agent architecture** — model + harness + tools + environment — under the rule that "agent behavior depends on all four layers working together" ([trustworthy-agents](../sources/trustworthy-agents.md)). On security, the source flatly states that "**no single line of defense is enough to guarantee protection**" against [prompt injection](../concepts/prompt-injection.md), motivating multi-layer defenses ([trustworthy-agents](../sources/trustworthy-agents.md)).
@@ -40,6 +44,7 @@ This complements [The Anthropic Institute](../entities/the-anthropic-institute.m
 ## Sources contributing to this topic
 
 - [Focus areas for The Anthropic Institute](../sources/anthropic-institute-agenda.md) — 2026-05-07 — TAI's four-pillar research agenda.
+- [Preparing for AI's economic impact: exploring policy responses](../sources/economic-policy-responses.md) — 2025-10-14 — first ingested *Policy*-categorized economic-policy source; catalogs nine policy proposals across three severity tiers (workforce training grants / retraining tax incentives / closing tax loopholes / infrastructure permitting reform; TAA-style displacement aid + token/compute taxes; sovereign wealth funds with AI stakes / VAT / business wealth tax) from external economists via the Economic Futures Program, Economic Advisory Council, and DC/London Economic Futures Symposia. Outward-facing-policy precursor scaffolding for TAI's Economic Diffusion pillar.
 - [Project Deal](../sources/project-deal.md) — 2026-04-24 — 69-employee marketplace experiment in agent-to-agent commerce; Opus-vs-Haiku capability gap is real but imperceptible to users.
 - [Trustworthy agents in practice](../sources/trustworthy-agents.md) — 2026-04-09 — five-principle, four-layer (model/harness/tools/environment) framework for engineering trustworthy agents; ecosystem recommendations for benchmarks, evidence sharing, and open standards (MCP).
 - [Partnering with Mozilla to improve Firefox's security](../sources/mozilla-firefox-security.md) — 2026-03-06 — Frontier Red Team × Claude Opus 4.6 produces 22 Firefox vulnerabilities (14 high-severity) shipping in Firefox 148.0; defender's advantage holds — only 2 working exploits across hundreds of attempts and $4,000 in API credits.
@@ -57,7 +62,12 @@ This complements [The Anthropic Institute](../entities/the-anthropic-institute.m
 ## Related entities
 
 - [The Anthropic Institute](../entities/the-anthropic-institute.md)
+- [Anthropic Economic Index](../entities/anthropic-economic-index.md)
 - [Anthropic Fellow Program](../entities/anthropic-fellow-program.md)
 - [Frontier Red Team](../entities/frontier-red-team.md)
 - [Project Vend](../entities/project-vend.md)
 - [Claude for Chrome](../entities/claude-for-chrome.md)
+
+## Related topics
+
+- [Economic Research](economic-research.md) — measurement counterpart to outward-facing economic policy.
