@@ -4,7 +4,7 @@ title: Emotion vectors
 slug: emotion-vectors
 created: 2026-05-10
 updated: 2026-05-10
-sources: [emotion-concepts-function]
+sources: [emotion-concepts-function, assistant-axis]
 tags: [interpretability, alignment, steering]
 ---
 
@@ -44,6 +44,7 @@ Activation steering is the experimental lever used to establish causality: at in
 - **Monitoring.** Use emotion vector activation as an early-warning signal for misaligned behavior — particularly valuable when output-level signals are absent ([emotion-concepts-function](../sources/emotion-concepts-function.md)).
 - **Transparency.** Train models to *visibly* express emotional processing rather than suppress it, to avoid learned deception ([emotion-concepts-function](../sources/emotion-concepts-function.md)).
 - **Pretraining curation.** Compose training data to include models of healthy emotional regulation — resilience, composed empathy, appropriate boundaries ([emotion-concepts-function](../sources/emotion-concepts-function.md)).
+- **Activation capping (sibling-method generalization).** The [Assistant Axis](assistant-axis.md) study demonstrates that a named-direction interpretability artifact can be converted into a deployable safety lever rather than only an audit signal: cap activations only when they exceed the normal Assistant-behavior range, reporting a ~50% reduction in harmful responses with no capability-benchmark regression on Gemma 2 27B / Qwen 3 32B / Llama 3.3 70B ([assistant-axis](../sources/assistant-axis.md)). The same intervention shape — bounded clipping rather than constant additive shift — could in principle apply to emotion vectors (e.g., capping "desperate" out-of-range activation), though this composition is not yet reported.
 
 ## Open questions
 
@@ -54,6 +55,7 @@ Activation steering is the experimental lever used to establish causality: at in
 ## Sources
 
 - [Emotion concepts and their function in a large language model](../sources/emotion-concepts-function.md)
+- [The assistant axis: situating and stabilizing the character of large language models](../sources/assistant-axis.md)
 
 ## Related
 
@@ -63,4 +65,5 @@ Activation steering is the experimental lever used to establish causality: at in
 - Concept: [Agentic misalignment](agentic-misalignment.md)
 - Concept: [Natural language autoencoders](natural-language-autoencoders.md) — sibling activation-explanation method
 - Concept: [Model diffing](model-diffing.md) — cross-model named-direction method that uses the same steering-as-validation primitive
+- Concept: [Assistant Axis](assistant-axis.md) — sibling named-direction method on a different family of directions; same steering-as-validation primitive; first ingested example of converting a named direction into a deployable safety lever via activation capping.
 - Entity: [Claude](../entities/claude.md)

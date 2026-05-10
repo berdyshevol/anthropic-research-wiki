@@ -4,7 +4,7 @@ title: Persona selection model
 slug: persona-selection-model
 created: 2026-05-10
 updated: 2026-05-10
-sources: [persona-selection-model, claude-new-constitution]
+sources: [persona-selection-model, claude-new-constitution, assistant-axis]
 tags: [alignment, character, theory]
 ---
 
@@ -36,16 +36,28 @@ A theoretical framing introduced by Anthropic in [The persona selection model](.
 - That the persona selection model **fully** explains AI assistant behavior. The article flags this as one of two points "we are less confident on" — post-training may also imbue independent goals and agency beyond text-generation simulation ([persona-selection-model](../sources/persona-selection-model.md)).
 - That the model will continue to apply at higher post-training scales. "AIs with longer and more intensive post-training will be less persona-like" is named as a live concern ([persona-selection-model](../sources/persona-selection-model.md)).
 
+### Mechanistic anchor — the [Assistant Axis](assistant-axis.md)
+
+The earlier interpretability paper [The assistant axis: situating and stabilizing the character of large language models](../sources/assistant-axis.md) (2026-01-19) provides the *mechanistic counterpart* to this framing. Key points of correspondence ([assistant-axis](../sources/assistant-axis.md)):
+
+- **Persona space is concretely measurable.** Across Gemma 2 27B, Qwen 3 32B, and Llama 3.3 70B, the leading principal-component direction over activations for 275 character archetypes ranks them by Assistant-likeness. The persona-selection model claim that pretraining produces a persona space and that the Assistant occupies a particular region in it has a direct neural-feature realization.
+- **Pretraining origin is observable.** The Assistant Axis exists in *base* (pre-trained) models before post-training, where it correlates with helping-profession archetypes (therapist, consultant, coach). This matches the persona-selection-model claim that post-training "selects and refines" within an existing persona space rather than constructing the Assistant from scratch.
+- **Persona stabilization, not just construction.** The Assistant Axis study extends the persona-selection picture from **persona construction** (what the Assistant *is* and how it inherits character from training data) to **persona stabilization** (keeping the model at the Assistant end across long, challenging conversations). Multi-turn analysis showed natural drift away from Assistant under emotional vulnerability, philosophical-AI-consciousness prompts, and meta-reflection on the Assistant's authenticity, with positions far from Assistant correlating with sharply elevated harmful compliance. The intervention proposed — **[activation capping](assistant-axis.md#activation-capping)** — bounds out-of-range activations on the axis and cuts harmful responses ~50% with no capability-benchmark regression. This is the first ingested *deployable* lever derived from the persona-selection picture, complementing the *training-side* lever ([Claude's Constitution](claude-constitution.md)).
+- **Caveat on transferability.** The Assistant Axis empirics are on open-source models, not Claude. The persona-selection model is framed by Anthropic as applying to Claude; the mechanistic finding strengthens the framing's plausibility by analogy but is not a Claude-internal measurement.
+
 ## Sources
 
 - [The persona selection model](../sources/persona-selection-model.md)
 - [Claude's new constitution](../sources/claude-new-constitution.md)
+- [The assistant axis: situating and stabilizing the character of large language models](../sources/assistant-axis.md)
 
 ## Related
 
 - Topic: [Alignment](../topics/alignment.md)
+- Topic: [Interpretability](../topics/interpretability.md)
+- Concept: [Assistant Axis](assistant-axis.md) — mechanistic counterpart at the activation-direction level: a single PC direction that ranks 275 archetypes by Assistant-likeness, exists in base models, and is causally controllable by steering; activation capping converts the framing into a deployable safety lever.
 - Concept: [Claude's Constitution](claude-constitution.md) — the textual artifact the persona-selection model names as a positive-AI-role-model mitigation; its "explain *why*" framing is consistent with the persona-implication channel.
 - Concept: [Agentic misalignment](agentic-misalignment.md) — failure mode whose narrow→broad generalization the persona selection model proposes a mechanism for.
 - Concept: [Reward hacking](reward-hacking.md) — coding-cheating is the empirical anchor; persona-implication framing predicts and explains the cross-behavior generalization.
-- Concept: [Emotion vectors](emotion-vectors.md) — internal-mechanism counterpart at the activation-direction level; the two framings target the same behavioral phenomena from different levels.
+- Concept: [Emotion vectors](emotion-vectors.md) — sibling internal-mechanism work at the activation-direction level; emotion-vector and Assistant-Axis methods share the steering-as-validation primitive and target the same persona-character phenomena from different angles.
 - Entity: [Claude](../entities/claude.md)

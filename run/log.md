@@ -235,3 +235,12 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T07:11:30Z] step-3 | saved raw/2026-01-22-claude-new-constitution.md
 [2026-05-10T07:17:04Z] step-4 | wrote source page + concepts/claude-constitution.md; updated topics/alignment.md, entities/claude.md, concepts/agentic-misalignment.md, concepts/persona-selection-model.md, sources/teaching-claude-why.md, sources/persona-selection-model.md, index.md, wiki log
 [2026-05-10T07:17:17Z] step-5 | tasks.md updated
+[2026-05-10T07:17:29Z] step-6 | committed d5c6f90
+[2026-05-10T07:17:30Z] step-7 | done Claude's new constitution
+
+[2026-05-10T07:18:25Z] step-0 | setup ok
+[2026-05-10T07:18:30Z] step-1 | picked 2026-01-19 The assistant axis: situating and stabilizing the character of large language models
+[2026-05-10T07:18:31Z] step-2 | slug=assistant-axis
+[2026-05-10T07:19:30Z] step-3 | saved raw/2026-01-19-assistant-axis.md
+[2026-05-10T07:25:00Z] step-4 | wrote source page + concepts/assistant-axis.md; updated topics/interpretability.md, concepts/persona-selection-model.md, concepts/emotion-vectors.md, entities/anthropic-fellow-program.md, sources/persona-selection-model.md, index.md, wiki log
+[2026-05-10T07:25:10Z] step-5 | tasks.md updated

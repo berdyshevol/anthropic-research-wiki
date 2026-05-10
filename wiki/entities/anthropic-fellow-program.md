@@ -4,7 +4,7 @@ title: Anthropic Fellow Program
 slug: anthropic-fellow-program
 created: 2026-05-10
 updated: 2026-05-10
-sources: [anthropic-institute-agenda, donating-open-source-petri, diff-tool, ai-assistance-coding-skills]
+sources: [anthropic-institute-agenda, donating-open-source-petri, diff-tool, ai-assistance-coding-skills, assistant-axis]
 tags: [project, anthropic, fellowship, research-program]
 ---
 
@@ -19,6 +19,7 @@ A four-month funded research program offering mentorship to outside researchers,
 - The alignment-testing toolbox [Petri](petri.md) originated in this program before being absorbed into Anthropic's internal alignment-assessment pipeline and later donated to [Meridian Labs](meridian-labs.md) ([donating-open-source-petri](../sources/donating-open-source-petri.md)).
 - Produced the **Dedicated Feature Crosscoder (DFC)** [model-diffing](../concepts/model-diffing.md) work jointly with Anthropic Alignment Science (Thomas Jiralerspong, Fellows Program; Trenton Bricken, Alignment Science), an [interpretability](../topics/interpretability.md) method for surfacing model-exclusive switch-features in cross-architecture comparisons of open-source models ([diff-tool](../sources/diff-tool.md)). Fellows Program output now spans alignment tooling (Petri), governance (the Institute's agenda), and interpretability (DFC).
 - **Supported [How AI assistance impacts the formation of coding skills](../sources/ai-assistance-coding-skills.md)** (Shen and Tamkin, 2026-01-29) — the program's first ingested *human-skill / oversight* contribution: an RCT (n=52, junior engineers learning Trio) showing AI-assisted users score 17pp lower on a comprehension quiz than no-AI controls, with the largest gap on debugging questions. Acknowledged via Ethan Perez, Miranda Zhang, and Henry Sleight in the program's Safety Fellows track ([ai-assistance-coding-skills](../sources/ai-assistance-coding-skills.md)). Adds an [alignment](../topics/alignment.md) skill-preservation/oversight strand to the program's output.
+- **Co-author of [The assistant axis: situating and stabilizing the character of large language models](../sources/assistant-axis.md)** (2026-01-19) — collaboration with the **MATS program** and **Neuronpedia** (which hosts the interactive Research Demo). Identifies the [Assistant Axis](../concepts/assistant-axis.md) as the leading PC of activations across 275 character archetypes in Gemma 2 27B / Qwen 3 32B / Llama 3.3 70B, validates causality by activation steering, characterizes multi-turn persona drift, and introduces **activation capping** as a low-cost intervention that cuts harmful responses ~50% without capability regression. The second ingested Fellows-program [interpretability](../topics/interpretability.md) contribution (after the DFC), and the first to convert a named-direction artifact into a deployable safety lever rather than only an audit signal ([assistant-axis](../sources/assistant-axis.md)).
 
 ## Sources
 
@@ -26,12 +27,14 @@ A four-month funded research program offering mentorship to outside researchers,
 - [Donating our open-source alignment tool](../sources/donating-open-source-petri.md)
 - [A "diff" tool for AI: Finding behavioral differences in new models](../sources/diff-tool.md)
 - [How AI assistance impacts the formation of coding skills](../sources/ai-assistance-coding-skills.md)
+- [The assistant axis: situating and stabilizing the character of large language models](../sources/assistant-axis.md)
 
 ## Related
 
 - Organization: [The Anthropic Institute](the-anthropic-institute.md)
 - Tool: [Petri](petri.md)
 - Concept: [Model diffing](../concepts/model-diffing.md)
+- Concept: [Assistant Axis](../concepts/assistant-axis.md)
 - Topic: [Policy](../topics/policy.md)
 - Topic: [Interpretability](../topics/interpretability.md)
 - Topic: [Alignment](../topics/alignment.md)
