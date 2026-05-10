@@ -14,7 +14,7 @@ The agent (see [process_link.md](process_link.md)) picks the topmost `[ ]` entry
 
 ---
 
-- [ ] 2026-05-08 | Alignment | Teaching Claude why | https://www.anthropic.com/research/teaching-claude-why
+- [x] 2026-05-08 | Alignment | Teaching Claude why | https://www.anthropic.com/research/teaching-claude-why
 - [ ] 2026-05-07 | Interpretability | Natural Language Autoencoders: Turning Claude's thoughts into text | https://www.anthropic.com/research/natural-language-autoencoders
 - [ ] 2026-05-07 | Alignment | Donating our open-source alignment tool | https://www.anthropic.com/research/donating-open-source-petri
 - [ ] 2026-05-07 | Policy | Focus areas for The Anthropic Institute | https://www.anthropic.com/research/anthropic-institute-agenda
