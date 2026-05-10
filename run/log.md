@@ -510,3 +510,12 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T11:45:16Z] step-3 | saved raw/2025-04-24-exploring-model-welfare.md
 [2026-05-10T11:49:07Z] step-4 | wrote source page; re-grounded concepts/model-welfare.md as foundational source; updated topics/alignment.md, index.md, wiki log
 [2026-05-10T11:49:20Z] step-5 | tasks.md updated
+[2026-05-10T11:49:29Z] step-6 | committed 886973e
+[2026-05-10T11:49:30Z] step-7 | done Exploring model welfare
+
+[2026-05-10T11:50:12Z] step-0 | setup ok
+[2026-05-10T11:50:13Z] step-1 | picked 2025-04-21 Values in the wild: Discovering and analyzing values in real-world language model interactions
+[2026-05-10T11:50:14Z] step-2 | slug=values-wild
+[2026-05-10T11:51:40Z] step-3 | saved raw/2025-04-21-values-wild.md
+[2026-05-10T11:58:20Z] step-4 | wrote source page + concepts/values-in-the-wild.md; updated topics/societal-impacts.md, entities/claude.md, concepts/sycophancy.md, sources/claude-personal-guidance.md, sources/how-people-use-claude-for-support-advice-and-companionship.md, index.md, wiki log
+[2026-05-10T11:58:34Z] step-5 | tasks.md updated
