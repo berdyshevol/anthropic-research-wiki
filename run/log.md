@@ -474,3 +474,12 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T11:12:10Z] step-3 | saved raw/2025-06-18-confidential-inference-trusted-vms.md
 [2026-05-10T11:18:07Z] step-4 | wrote source page + concepts/confidential-inference.md; updated topics/policy.md, entities/claude.md, index.md, wiki log
 [2026-05-10T11:18:21Z] step-5 | tasks.md updated
+[2026-05-10T11:18:34Z] step-6 | committed 828c22d
+[2026-05-10T11:18:35Z] step-7 | done Confidential Inference via Trusted Virtual Machines
+
+[2026-05-10T11:19:12Z] step-0 | setup ok
+[2026-05-10T11:19:13Z] step-1 | picked 2025-06-16 SHADE-Arena: Evaluating sabotage and monitoring in LLM agents
+[2026-05-10T11:19:14Z] step-2 | slug=shade-arena-sabotage-monitoring
+[2026-05-10T11:21:00Z] step-3 | saved raw/2025-06-16-shade-arena-sabotage-monitoring.md
+[2026-05-10T11:27:27Z] step-4 | wrote source page + concepts/shade-arena.md; updated topics/alignment.md, concepts/agentic-misalignment.md, concepts/agents.md, entities/claude.md, index.md, wiki log
+[2026-05-10T11:27:44Z] step-5 | tasks.md updated
