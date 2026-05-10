@@ -4,13 +4,13 @@ title: Agent-computer interface (ACI)
 slug: agent-computer-interface
 created: 2026-05-10
 updated: 2026-05-10
-sources: [building-effective-agents]
+sources: [building-effective-agents, swe-bench-sonnet]
 tags: [agents, tools, design, mcp]
 ---
 
 # Agent-computer interface (ACI)
 
-The design discipline for the **interface between an LLM-driven [agent](agents.md) and the tools it uses** — what the tool definitions look like, what arguments they accept, what their docstrings say, what their failure modes feel like to the model. Coined and developed in [Building Effective Agents](../sources/building-effective-agents.md) (2024-12-19), where the team's headline is **"we spent more time optimizing tools than the overall prompt"** when building Anthropic's [SWE-bench](https://www.swebench.com/) Verified solver.
+The design discipline for the **interface between an LLM-driven [agent](agents.md) and the tools it uses** — what the tool definitions look like, what arguments they accept, what their docstrings say, what their failure modes feel like to the model. Coined and developed in [Building Effective Agents](../sources/building-effective-agents.md) (2024-12-19), where the team's headline is **"we spent more time optimizing tools than the overall prompt"** when building Anthropic's [SWE-bench](https://www.swebench.com/) Verified solver. The concrete artifacts the discipline distills come from the *empirical predecessor* [Raising the bar on SWE-bench Verified with Claude 3.5 Sonnet](../sources/swe-bench-sonnet.md) (2024-10-30, same primary author Erik Schluntz) — the two-tool scaffold (a `bash` tool plus an `str_replace_editor` edit tool), the line-number-free string-replacement editing format, and the absolute-filepath argument shape that [Building Effective Agents](../sources/building-effective-agents.md) cites by name.
 
 ## The core principle
 
@@ -36,7 +36,7 @@ From [Building Effective Agents](../sources/building-effective-agents.md):
 
 ### Poka-yoke the API
 
-Change argument shapes so mistakes become **structurally harder**, not just rarer. The canonical example from the SWE-bench solver: requiring **absolute filepaths** rather than relative paths eliminated a recurring class of model errors that documentation alone could not fix.
+Change argument shapes so mistakes become **structurally harder**, not just rarer. The canonical example from the SWE-bench solver: requiring **absolute filepaths** rather than relative paths eliminated a recurring class of model errors that documentation alone could not fix — directory confusion under the `bash` tool's persistent-state model ([swe-bench-sonnet](../sources/swe-bench-sonnet.md)).
 
 ## Why ACI is load-bearing
 
@@ -55,6 +55,7 @@ This is the design-discipline counterpart to:
 
 ## Sources
 
+- [Raising the bar on SWE-bench Verified with Claude 3.5 Sonnet](../sources/swe-bench-sonnet.md) (2024-10-30) — empirical predecessor; two-tool scaffold (`bash` + `str_replace_editor`), absolute-filepath argument shape, string-replacement editing format chosen for reliability after experimentation; 49% SWE-bench Verified vs. 45% prior SOTA on the same scaffold updated only by the new model.
 - [Building Effective Agents](../sources/building-effective-agents.md) (2024-12-19) — coined the ACI framing; "we spent more time optimizing tools than the overall prompt"; absolute-filepath / poka-yoke example.
 
 ## Related

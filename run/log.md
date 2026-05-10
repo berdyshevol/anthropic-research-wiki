@@ -644,3 +644,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T14:34:30Z] step-3 | saved raw/2024-11-19-statistical-approach-to-model-evals.md
 [2026-05-10T14:55:00Z] step-4 | wrote source page; created topics/evaluations.md, concepts/eval-methodology.md; updated index.md (re-anchored as wiki earliest-overall; new Evaluations topic + new source entry + new eval-methodology concept), topics/alignment.md (3 places), topics/societal-impacts.md (3 places), entities/claude.md, sources/clio.md, sources/emergent-misalignment-reward-hacking.md, wiki/log.md
 [2026-05-10T14:55:30Z] step-5 | tasks.md updated
+[2026-05-10T14:56:30Z] step-6 | committed bc3a729
+[2026-05-10T14:56:31Z] step-7 | done A statistical approach to model evaluations
+[2026-05-10T14:43:45Z] step-0 | setup ok
+[2026-05-10T14:43:46Z] step-1 | picked 2024-10-30 Raising the bar on SWE-bench Verified with Claude 3.5 Sonnet
+[2026-05-10T14:43:47Z] step-2 | slug=swe-bench-sonnet
+[2026-05-10T14:46:00Z] step-3 | saved raw/2024-10-30-swe-bench-sonnet.md
+[2026-05-10T14:55:30Z] step-4 | wrote source page; updated topics/product.md, concepts/agent-computer-interface.md, concepts/agents.md, sources/building-effective-agents.md, entities/claude.md, index.md, wiki log
+[2026-05-10T14:56:00Z] step-5 | tasks.md updated

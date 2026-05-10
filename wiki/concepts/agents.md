@@ -4,7 +4,7 @@ title: AI agents
 slug: agents
 created: 2026-05-10
 updated: 2026-05-10
-sources: [building-effective-agents, trustworthy-agents, project-deal, automated-alignment-researchers, anthropic-institute-agenda, teaching-claude-why, long-running-claude, measuring-agent-autonomy, project-vend-2, prompt-injection-defenses, shade-arena-sabotage-monitoring]
+sources: [building-effective-agents, trustworthy-agents, project-deal, automated-alignment-researchers, anthropic-institute-agenda, teaching-claude-why, long-running-claude, measuring-agent-autonomy, project-vend-2, prompt-injection-defenses, shade-arena-sabotage-monitoring, swe-bench-sonnet]
 tags: [agents, governance, architecture, policy]
 ---
 
@@ -108,6 +108,7 @@ The same source's policy recommendations explicitly argue against mandating per-
 
 ## Sources
 
+- [Raising the bar on SWE-bench Verified with Claude 3.5 Sonnet](../sources/swe-bench-sonnet.md) — **2024-10-30, empirical predecessor of [building-effective-agents](../sources/building-effective-agents.md)**: same primary author (Erik Schluntz), same SWE-bench solver. Two-tool scaffold (`bash` + `str_replace_editor`), absolute-filepath argument shape (the canonical poka-yoke example), 49% on SWE-bench Verified vs. 45% prior SOTA / 33% prior Sonnet / 22% Claude 3 Opus. The single-task envelope is 12–100+ turns at >100k tokens — the operational backbone of the latency-and-cost caveat the practitioner essay generalizes ~7 weeks later.
 - [Building Effective Agents](../sources/building-effective-agents.md) — **2024-12-19, foundational source**: workflow ↔ agent distinction, augmented-LLM building block, five workflow patterns, agent-computer interface (ACI) discipline, three core design principles. Predates every other ingested agent source by ~16 months.
 - [Trustworthy agents in practice](../sources/trustworthy-agents.md) — framework, four-layer architecture, five principles, ecosystem recommendations.
 - [Project Deal](../sources/project-deal.md) — empirical demonstration of agent-to-agent commerce; perception gap.
