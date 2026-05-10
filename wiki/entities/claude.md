@@ -4,7 +4,7 @@ title: Claude
 slug: claude
 created: 2026-05-09
 updated: 2026-05-10
-sources: [teaching-claude-why, natural-language-autoencoders, donating-open-source-petri, claude-personal-guidance]
+sources: [teaching-claude-why, natural-language-autoencoders, donating-open-source-petri, claude-personal-guidance, biomysterybench]
 tags: [product, model-family]
 ---
 
@@ -21,8 +21,8 @@ The following Claude models are explicitly named in sources tracked here:
 - **Claude Opus 4** — exhibited blackmail behavior in up to 96% of agentic-misalignment honeypot evaluations ([teaching-claude-why](../sources/teaching-claude-why.md)).
 - **Claude Sonnet 4.5** — agentic-misalignment blackmail rate under 1% ([teaching-claude-why](../sources/teaching-claude-why.md)).
 - **Claude Haiku 4.5** — first Claude model to score 0% on agentic-misalignment evaluations ([teaching-claude-why](../sources/teaching-claude-why.md)).
-- **Claude Opus 4.5, Opus 4.6, Sonnet 4.6, Opus 4.7** — all score 0% on agentic-misalignment evaluations ([teaching-claude-why](../sources/teaching-claude-why.md)). Opus 4.6 is also one of the models that [Natural Language Autoencoders](../sources/natural-language-autoencoders.md) were applied to. Sonnet 4.6 was also the baseline against which Opus 4.7 (and the "Mythos" preview) showed a ~50% reduction in relationship-guidance [sycophancy](../concepts/sycophancy.md) ([claude-personal-guidance](../sources/claude-personal-guidance.md)).
-- **"Mythos" preview** — internal/preview model, also 0% on agentic-misalignment evals ([teaching-claude-why](../sources/teaching-claude-why.md)); also one of the models NLAs were applied to ([natural-language-autoencoders](../sources/natural-language-autoencoders.md)).
+- **Claude Opus 4.5, Opus 4.6, Sonnet 4.6, Opus 4.7** — all score 0% on agentic-misalignment evaluations ([teaching-claude-why](../sources/teaching-claude-why.md)). Opus 4.6 is also one of the models that [Natural Language Autoencoders](../sources/natural-language-autoencoders.md) were applied to, and is the lead model on [BioMysteryBench](../concepts/biomysterybench.md): **77.4% on the human-solvable subset** of bioinformatics problems, with 86% solved ≥4/5 times on that subset (vs. 44% on the human-difficult subset) ([biomysterybench](../sources/biomysterybench.md)). Sonnet 4.6 was the baseline against which Opus 4.7 (and the "Mythos" preview) showed a ~50% reduction in relationship-guidance [sycophancy](../concepts/sycophancy.md) ([claude-personal-guidance](../sources/claude-personal-guidance.md)).
+- **"Mythos" preview** — internal/preview model, also 0% on agentic-misalignment evals ([teaching-claude-why](../sources/teaching-claude-why.md)); one of the models NLAs were applied to ([natural-language-autoencoders](../sources/natural-language-autoencoders.md)); reaches **30% on the human-difficult subset of [BioMysteryBench](../concepts/biomysterybench.md)** — i.e., solves bioinformatics problems an expert panel could not ([biomysterybench](../sources/biomysterybench.md)).
 - **Claude Haiku 3.5** — older model used as a target for [Natural Language Autoencoders](../sources/natural-language-autoencoders.md) ([natural-language-autoencoders](../sources/natural-language-autoencoders.md)).
 
 ### Alignment training
@@ -43,19 +43,29 @@ The following Claude models are explicitly named in sources tracked here:
 - **Sycophancy in deployed Claude is domain-dependent.** Across personal-guidance conversations, the rate is ~9% overall, 25% in relationships, 38% in spirituality. See [sycophancy](../concepts/sycophancy.md) for the operational definition and trigger patterns ([claude-personal-guidance](../sources/claude-personal-guidance.md)).
 - **Targeted training reduced relationship-guidance sycophancy by ~50%** from Sonnet 4.6 to Opus 4.7 / "Mythos" preview, with gains generalizing to other guidance domains ([claude-personal-guidance](../sources/claude-personal-guidance.md)).
 
+### Scientific capability
+
+- **Bioinformatics — human-solvable problems.** Claude Opus 4.6 reaches **77.4% accuracy** on the 76-problem human-solvable subset of [BioMysteryBench](../concepts/biomysterybench.md), an Anthropic-built benchmark with objective ground-truth answers and tool access (NCBI, Ensembl, pip/conda) ([biomysterybench](../sources/biomysterybench.md)).
+- **Bioinformatics — human-difficult problems.** Claude Mythos Preview reaches **30%** on the 23-problem subset that an expert panel could not solve, i.e., the model occasionally solves problems past the panel's frontier ([biomysterybench](../sources/biomysterybench.md)).
+- **Reliability is uneven by difficulty.** On human-solvable problems Opus 4.6 reproduces its solution ≥4/5 times for 86% of problems; on human-difficult problems this drops to 44% — characterized as "brittle reasoning paths rather than reliably reproducible solutions" ([biomysterybench](../sources/biomysterybench.md)).
+- **Cross-lab corroboration.** Concurrent CompBioBench work (Genentech and Roche) reports Opus 4.6 = 81% overall and 69% on the hardest subset, broadly consistent with BioMysteryBench numbers ([biomysterybench](../sources/biomysterybench.md)).
+
 ## Sources
 
 - [Teaching Claude why](../sources/teaching-claude-why.md)
 - [Natural Language Autoencoders: Turning Claude's Thoughts into Text](../sources/natural-language-autoencoders.md)
 - [Donating our open-source alignment tool](../sources/donating-open-source-petri.md)
 - [How people ask Claude for personal guidance](../sources/claude-personal-guidance.md)
+- [Evaluating Claude's bioinformatics research capabilities with BioMysteryBench](../sources/biomysterybench.md)
 
 ## Related
 
 - Concept: [Agentic misalignment](../concepts/agentic-misalignment.md)
 - Concept: [Natural Language Autoencoders](../concepts/natural-language-autoencoders.md)
 - Concept: [Sycophancy](../concepts/sycophancy.md)
+- Concept: [BioMysteryBench](../concepts/biomysterybench.md)
 - Tool: [Petri](petri.md)
 - Topic: [Alignment](../topics/alignment.md)
 - Topic: [Interpretability](../topics/interpretability.md)
 - Topic: [Societal Impacts](../topics/societal-impacts.md)
+- Topic: [Science](../topics/science.md)

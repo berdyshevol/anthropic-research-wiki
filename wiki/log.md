@@ -4,6 +4,10 @@ Append-only chronological log of wiki maintenance. Most recent entries on top.
 
 Format: `## [YYYY-MM-DD] op | Title` followed by one or more bullet lines.
 
+## [2026-05-10] ingest | Evaluating Claude's bioinformatics research capabilities with BioMysteryBench
+- Created: sources/biomysterybench.md, topics/science.md, concepts/biomysterybench.md
+- Updated: entities/claude.md (added Opus 4.6 = 77.4% and Mythos Preview = 30% BioMysteryBench results, new "Scientific capability" section, BioMysteryBench in Related, Science topic backlink), index.md (added Science topic, new source, BioMysteryBench concept)
+
 ## [2026-05-10] ingest | How people ask Claude for personal guidance
 - Created: sources/claude-personal-guidance.md, topics/societal-impacts.md, concepts/sycophancy.md
 - Updated: entities/claude.md (added 4th source, Sonnet 4.6 → Opus 4.7 sycophancy delta, "Behavior in real usage" section, Sycophancy + Societal Impacts in Related), index.md (added Societal Impacts topic, new source, sycophancy concept)

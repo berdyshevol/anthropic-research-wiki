@@ -41,3 +41,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T04:25:12Z] step-3 | raw exists, skipping
 [2026-05-10T04:30:00Z] step-4 | wrote source page + topic + concept; updated entities/claude.md, index.md, wiki log
 [2026-05-10T04:30:05Z] step-5 | tasks.md updated
+[2026-05-10T04:30:30Z] step-6 | committed 3abb9d3
+[2026-05-10T04:30:31Z] step-7 | done How people ask Claude for personal guidance
+[2026-05-10T04:30:25Z] step-0 | setup ok
+[2026-05-10T04:30:26Z] step-1 | picked 2026-04-29 Evaluating Claude's bioinformatics research capabilities with BioMysteryBench
+[2026-05-10T04:30:27Z] step-2 | slug=biomysterybench (matches existing raw file; URL-last-segment would be evaluating-claude-for-bioinformatics-with-biomysterybench)
+[2026-05-10T04:30:28Z] step-3 | raw exists, skipping
+[2026-05-10T04:31:30Z] step-4 | wrote source page + topic + concept; updated entities/claude.md, index.md, wiki log
+[2026-05-10T04:31:35Z] step-5 | tasks.md updated
