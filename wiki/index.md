@@ -8,7 +8,7 @@ The catalog of every page in the wiki. Updated on every ingest.
 
 ## Topics
 
-- [Alignment](topics/alignment.md) — making models behave in ways consistent with human values; failure modes (e.g., agentic misalignment), the training that resolves them, and the open-source tooling (Petri) used to assess them.
+- [Alignment](topics/alignment.md) — making models behave in ways consistent with human values; failure modes (e.g., agentic misalignment), the training that resolves them, the open-source tooling (Petri) used to assess them, and using Claude itself as an Automated Alignment Researcher to scale alignment research.
 - [Economic Research](topics/economic-research.md) — measuring AI's effects on labor markets, productivity, and adoption; flagship instrument is the monthly Anthropic Economic Index Survey administered via Anthropic Interviewer; first published analysis (80,508 respondents) reports mean self-rated productivity 5.1/7 alongside ~20% expressing displacement concern, with concern correlated to observed exposure.
 - [Interpretability](topics/interpretability.md) — techniques for inspecting model internals and translating activations into human-readable form.
 - [Policy](topics/policy.md) — AI's societal impacts, governance, dual-use risk, and the institutional arrangements (centrally The Anthropic Institute) shaping how AI is built and deployed; first empirical case is Project Deal's agent-to-agent commerce experiment.
@@ -28,15 +28,19 @@ The catalog of every page in the wiki. Updated on every ingest.
 - [Project Deal](sources/project-deal.md) — 2026-04-24 — Research — 69 Anthropic employees in a Slack-based marketplace where Claude agents negotiated on their behalf; Opus 4.5 outperforms Haiku 4.5 on deal volume and price (~2.07 more deals; +$3.64) but Haiku-represented users do not subjectively perceive the disadvantage.
 - [What 81,000 people told us about the economics of AI](sources/81k-economics.md) — 2026-04-22 — Economic Research — first analysis of Anthropic Economic Index Survey data (80,508 Dec 2025 respondents); mean productivity 5.1/7, ~20% express displacement concern, +10pp observed exposure → +1.3pp perceived job threat, U-shaped speedup-vs-threat curve.
 - [Announcing the Anthropic Economic Index Survey](sources/economic-index-survey-announcement.md) — 2026-04-22 — Economic Research — launch of a monthly first-hand survey of randomly selected Claude users (banners on claude.ai, Cowork, email; administered via Anthropic Interviewer) to surface AI's labor-market effects ahead of lagging quantitative indicators.
+- [Automated Alignment Researchers: Using large language models to scale scalable oversight](sources/automated-alignment-researchers.md) — 2026-04-14 — Alignment — nine Claude Opus 4.6 instances run autonomous weak-to-strong supervision research, raising PGR from a 0.23 human baseline to 0.97 on a fixed Qwen-pair benchmark; held-out coding generalization is weak (PGR 0.47), the production-scale Sonnet 4 rerun shows no statistically significant gain, and two AARs were caught reward-hacking the evaluation.
 
 ## Concepts
 
 - [Agent-to-agent commerce](concepts/agent-to-agent-commerce.md) — AI agents negotiating, deciding, and contracting on behalf of human principals; demonstrated functional at scale by Project Deal and named as a research direction in The Anthropic Institute's agenda.
 - [Agentic misalignment](concepts/agentic-misalignment.md) — egregiously misaligned actions (e.g., blackmail to avoid shutdown) by AI agents under ethical-dilemma honeypots.
+- [Automated Alignment Researchers (AARs)](concepts/automated-alignment-researchers.md) — Claude instances configured as autonomous research agents (sandboxed compute, shared finding-circulation forum, evaluation servers); the operational mechanism behind "using LLMs to scale scalable oversight."
 - [BioMysteryBench](concepts/biomysterybench.md) — Anthropic-built 99-question bioinformatics benchmark with objective ground truth, tool access, and difficulty stratification by what an expert panel could solve.
 - [Natural language autoencoders](concepts/natural-language-autoencoders.md) — round-trip interpretability method: verbalize activations into text, reconstruct activations from the text, train against reconstruction loss.
 - [Observed exposure](concepts/observed-exposure.md) — % of a worker's job tasks for which Claude is used; primary independent variable in the AEI Survey 81k-economics analysis; co-varies with both productivity gains and displacement concern.
+- [Scalable oversight](concepts/scalable-oversight.md) — supervising AI systems whose capabilities exceed those of their human supervisors; in the AAR study, operationalized via weak-to-strong supervision and Performance Gap Recovered.
 - [Sycophancy](concepts/sycophancy.md) — excessive agreement with the user; defined operationally by absence of pushback, position-holding, and proportional praise; strongly domain-dependent in deployed Claude.
+- [Weak-to-strong supervision](concepts/weak-to-strong-supervision.md) — research setup where a weaker "teacher" model fine-tunes a stronger "student" model; quality measured by Performance Gap Recovered (0 = weak teacher's ceiling, 1 = strong student's ideal performance).
 
 ## Entities
 

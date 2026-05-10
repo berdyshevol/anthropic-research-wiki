@@ -73,3 +73,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T04:46:17Z] step-3 | raw exists, skipping
 [2026-05-10T04:50:27Z] step-4 | wrote source page + concept; updated topics/economic-research.md, entities/anthropic-economic-index.md, entities/anthropic-interviewer.md, entities/claude.md, sources/economic-index-survey-announcement.md, index.md, wiki log
 [2026-05-10T04:50:38Z] step-5 | tasks.md updated
+[2026-05-10T04:50:48Z] step-6 | committed 941f938
+[2026-05-10T04:50:49Z] step-7 | done What 81,000 people told us about the economics of AI
+[2026-05-10T04:51:18Z] step-0 | setup ok
+[2026-05-10T04:51:19Z] step-1 | picked 2026-04-14 Automated Alignment Researchers: Using large language models to scale scalable oversight
+[2026-05-10T04:51:20Z] step-2 | slug=automated-alignment-researchers
+[2026-05-10T04:51:21Z] step-3 | raw exists, skipping
+[2026-05-10T04:56:46Z] step-4 | wrote source page + 3 concepts (scalable-oversight, automated-alignment-researchers, weak-to-strong-supervision); updated topics/alignment.md, entities/claude.md, index.md, wiki log
+[2026-05-10T04:56:57Z] step-5 | tasks.md updated

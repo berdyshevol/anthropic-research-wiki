@@ -4,6 +4,10 @@ Append-only chronological log of wiki maintenance. Most recent entries on top.
 
 Format: `## [YYYY-MM-DD] op | Title` followed by one or more bullet lines.
 
+## [2026-05-10] ingest | Automated Alignment Researchers: Using large language models to scale scalable oversight
+- Created: sources/automated-alignment-researchers.md, concepts/scalable-oversight.md, concepts/automated-alignment-researchers.md, concepts/weak-to-strong-supervision.md
+- Updated: topics/alignment.md (new "Scaling alignment research itself" section, source list, related concepts), entities/claude.md (Opus 4.6 as AAR worker, Sonnet 4 production-scale-no-gain note, AAR-as-worker bullet under Alignment training, new source, related concepts), index.md (new source, three new concepts, refreshed Alignment topic one-liner)
+
 ## [2026-05-10] ingest | What 81,000 people told us about the economics of AI
 - Created: sources/81k-economics.md, concepts/observed-exposure.md
 - Updated: topics/economic-research.md (added new source + first survey-based findings + observed-exposure links), entities/anthropic-economic-index.md (new "Published findings" section, 80,508-respondent analysis, observed-exposure related link, new source), entities/anthropic-interviewer.md (Survey-administration analysis count, new source), entities/claude.md (new productivity/displacement bullet under "Behavior in real usage", new source, observed-exposure related link), sources/economic-index-survey-announcement.md (Connections: companion analysis link 81k-economics), index.md (new source, new concept, refreshed Economic Research topic + AEI entity one-liners)
