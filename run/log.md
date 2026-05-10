@@ -137,3 +137,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T05:39:30Z] step-3 | saved raw/2026-03-23-vibe-physics.md
 [2026-05-10T05:45:55Z] step-4 | wrote source page; updated topics/science.md, concepts/long-running-agents.md, concepts/sycophancy.md, concepts/reward-hacking.md, entities/claude.md, sources/long-running-claude.md, sources/introducing-anthropic-science.md, index.md, wiki log
 [2026-05-10T05:46:05Z] step-5 | tasks.md updated
+[2026-05-10T05:46:35Z] step-6 | committed a59bac6
+[2026-05-10T05:46:36Z] step-7 | done Vibe physics: The AI grad student
+[2026-05-10T05:46:36Z] step-0 | setup ok
+[2026-05-10T05:46:37Z] step-1 | picked 2026-03-18 What 81,000 people want from AI
+[2026-05-10T05:46:38Z] step-2 | slug=81k-interviews
+[2026-05-10T05:46:50Z] step-3 | raw exists, skipping
+[2026-05-10T05:53:07Z] step-4 | wrote source page + 2 concepts (light-and-shade, cognitive-atrophy); updated topics/societal-impacts.md, entities/anthropic-interviewer.md, entities/claude.md, concepts/sycophancy.md, index.md, wiki log
+[2026-05-10T05:53:15Z] step-5 | tasks.md updated

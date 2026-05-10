@@ -1,0 +1,43 @@
+---
+type: concept
+title: "Light and Shade"
+slug: light-and-shade
+created: 2026-05-10
+updated: 2026-05-10
+sources: [81k-interviews]
+tags: [societal-impacts, framework, qualitative]
+---
+
+# "Light and Shade"
+
+A framework introduced in [What 81,000 People Want from AI](../sources/81k-interviews.md) to describe **recurring tensions in AI use where benefits and harms coexist within the same individuals** — i.e., a respondent who reports a benefit on one axis frequently reports the corresponding harm on the same axis. The framing argues against treating AI as net-good or net-bad globally; instead it treats the same use case as having a "light" side and a "shade" side that the same user experiences.
+
+## What we know
+
+The five tensions documented in the source ([81k-interviews](../sources/81k-interviews.md)):
+
+| Tension | Light (% reporting benefit) | Shade (% reporting concern) | Notes |
+|---|---|---|---|
+| Learning vs. [Cognitive Atrophy](cognitive-atrophy.md) | 33% | 17% | — |
+| Decision-Making vs. Unreliability | 22% | 37% | Shade exceeds Light |
+| Emotional Support vs. Dependency | 16% | 12% | **Strongest co-occurrence at 3× baseline** — same individuals report both |
+| Time-Saving vs. Illusory Productivity | 50% | 19% | Anthropic terms the shade side the **"treadmill effect"** |
+| Economic Empowerment vs. Displacement | 28% | 18% | — |
+
+Key qualitative observations the framework makes ([81k-interviews](../sources/81k-interviews.md)):
+
+- **Co-occurrence within individuals, not just in the aggregate.** The Emotional Support / Dependency tension is the framework's headline result: respondents who name AI as a source of emotional support are **3× more likely than baseline** to also name dependency as a concern. The "shade" is not a distinct sub-population.
+- **Asymmetric pairs.** Light and shade are not always balanced. Time-Saving (50%) outweighs Illusory Productivity (19%) by ~2.5×; Decision-Making (22%) is **outweighed** by Unreliability (37%).
+- **Reflects a refusal to net out.** The framework deliberately does not collapse the pairs into a "net wellbeing" score. Anthropic's stated motivation is that the "shade" side is real and present in the same lives where the "light" side is operative, and that policy and product design should treat both directly.
+
+## Sources
+
+- [What 81,000 People Want from AI](../sources/81k-interviews.md) — origin of the framework and source of the percentages.
+
+## Related
+
+- Concept: [Cognitive atrophy](cognitive-atrophy.md) — the shade side of the Learning tension.
+- Concept: [Sycophancy](sycophancy.md) — adjacent failure mode named separately as a top-13 concern in the same study.
+- Concept: [Observed exposure](observed-exposure.md) — quantitative AEI Survey counterpart that captures a similar light/shade pattern (productivity gains and displacement concern co-vary with exposure).
+- Topic: [Societal Impacts](../topics/societal-impacts.md)
+- Entity: [Anthropic Interviewer](../entities/anthropic-interviewer.md) — instrument used to collect the data behind the framework.

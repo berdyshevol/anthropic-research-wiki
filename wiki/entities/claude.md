@@ -4,7 +4,7 @@ title: Claude
 slug: claude
 created: 2026-05-09
 updated: 2026-05-10
-sources: [teaching-claude-why, natural-language-autoencoders, donating-open-source-petri, claude-personal-guidance, biomysterybench, project-deal, economic-index-survey-announcement, 81k-economics, automated-alignment-researchers, trustworthy-agents, emotion-concepts-function, how-australia-uses-claude, economic-index-march-2026-report, introducing-anthropic-science, long-running-claude, vibe-physics]
+sources: [teaching-claude-why, natural-language-autoencoders, donating-open-source-petri, claude-personal-guidance, biomysterybench, project-deal, economic-index-survey-announcement, 81k-economics, automated-alignment-researchers, trustworthy-agents, emotion-concepts-function, how-australia-uses-claude, economic-index-march-2026-report, introducing-anthropic-science, long-running-claude, vibe-physics, 81k-interviews]
 tags: [product, model-family]
 ---
 
@@ -55,6 +55,7 @@ The following Claude models are explicitly named in sources tracked here:
 - **US sub-national convergence.** Per-person Claude.ai usage in the **top five US states fell from 30% → 24%** between Nov 2025 and Feb 2026 — adoption is spreading beyond the early-adopter coastal/urban concentration. Cross-country usage moved the other way slightly: top-20-country share rose **45% → 48%** ([economic-index-march-2026-report](../sources/economic-index-march-2026-report.md)).
 - **Self-checking is calibrated to task complexity.** Claude checks in with the user **roughly twice as often** on complex tasks as on simple ones, while user interruption rates remain stable across complexity — i.e., the model raises its own self-check rate when difficulty rises rather than waiting for the user to flag uncertainty. Anthropic offers this as evidence that calibration training is doing real work ([trustworthy-agents](../sources/trustworthy-agents.md)).
 - **Plan Mode in Claude Code.** Anthropic's worked example of "humans in control" for agentic [Claude](claude.md): the agent presents its complete intended strategy up front for user review and editing before execution, instead of asking for click-by-click action approval ([trustworthy-agents](../sources/trustworthy-agents.md)). See [agents](../concepts/agents.md) for the four-layer architecture this fits into.
+- **What 80,508 users say they want and fear.** A December 2024 [Anthropic Interviewer](anthropic-interviewer.md) study (159 countries, 70 languages, ~1-week field window) reports **67% net-positive sentiment globally with no country below 60%**, **81% of respondents saying AI had moved them toward their stated vision**, and a thirteen-concern map led by **Unreliability (26.7%) and Jobs & Economy (22.3%)**, with **Existential Risk last at 6.7%**. Visions cluster into nine categories topped by Professional Excellence (18.8%); 18.9% of users report "Unmet Expectations" alongside the 32% who report Productivity gains. The same study introduces the [Light-and-Shade](../concepts/light-and-shade.md) framework — five tensions where benefits and harms coexist *in the same individuals*, headlined by Emotional-Support-vs-Dependency at 3× baseline co-occurrence, plus the "treadmill effect" naming of Time-Saving vs. Illusory Productivity. **10.8% of users named [sycophancy](../concepts/sycophancy.md) (over-agreeableness) as a primary concern**, independently confirming the trait Anthropic measures behaviorally ([81k-interviews](../sources/81k-interviews.md)). See [cognitive atrophy](../concepts/cognitive-atrophy.md) for the framework's most-skewed concern (educators 24% vs. 4% for tradespeople).
 
 ### Scientific capability
 
@@ -85,6 +86,7 @@ The following Claude models are explicitly named in sources tracked here:
 - [Introducing our Science Blog](../sources/introducing-anthropic-science.md)
 - [Long-running Claude for scientific computing](../sources/long-running-claude.md)
 - [Vibe physics: The AI grad student](../sources/vibe-physics.md)
+- [What 81,000 People Want from AI](../sources/81k-interviews.md)
 
 ## Related
 
@@ -104,6 +106,8 @@ The following Claude models are explicitly named in sources tracked here:
 - Concept: [Prompt injection](../concepts/prompt-injection.md)
 - Concept: [Emotion vectors](../concepts/emotion-vectors.md)
 - Concept: [Reward hacking](../concepts/reward-hacking.md)
+- Concept: [Light and Shade](../concepts/light-and-shade.md)
+- Concept: [Cognitive atrophy](../concepts/cognitive-atrophy.md)
 - Tool: [Petri](petri.md)
 - Topic: [Alignment](../topics/alignment.md)
 - Topic: [Interpretability](../topics/interpretability.md)
