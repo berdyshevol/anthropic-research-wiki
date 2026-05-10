@@ -4,7 +4,7 @@ title: Cognitive atrophy
 slug: cognitive-atrophy
 created: 2026-05-10
 updated: 2026-05-10
-sources: [81k-interviews, ai-assistance-coding-skills, disempowerment-patterns]
+sources: [81k-interviews, ai-assistance-coding-skills, disempowerment-patterns, anthropic-interviewer]
 tags: [societal-impacts, user-concern, education, alignment]
 ---
 
@@ -30,6 +30,13 @@ A user-named concern that prolonged delegation of cognitive tasks to AI degrades
 - **Domain split with the productivity literature.** The same paper resolves apparent tension with Anthropic's earlier 80%-task-time-reduction observational result: "AI both accelerates productivity on well-developed skills and hinders the acquisition of new ones" ([ai-assistance-coding-skills](../sources/ai-assistance-coding-skills.md)).
 - **What this does and does not address.** It closes the *short-term* gap between user-named concern and direct measurement in a coding context. It does **not** validate the broader long-term skill-loss claim — the authors flag that the quiz "measured comprehension shortly after the coding task" and that whether immediate-quiz performance predicts longer-term skill development is "an important question this study does not resolve" ([ai-assistance-coding-skills](../sources/ai-assistance-coding-skills.md)).
 
+## Surfacing in the Anthropic Interviewer launch study
+
+The [Anthropic Interviewer launch study](../sources/anthropic-interviewer.md) (2025-12-04, N=1,250) adds two narrower domain-specific anchors:
+
+- **Among scientists (N=125), skill atrophy is named alongside the dominant 79% trust/reliability barrier** — the first wiki-tracked instance of cognitive-atrophy concern in a high-skill scientific population, complementing the educator-skewed pattern from [81k-interviews](../sources/81k-interviews.md) ([anthropic-interviewer](../sources/anthropic-interviewer.md)).
+- **Among the general workforce (N=1,000), 25% of the anxiety-expressing 55% explicitly responded by setting boundaries around AI use** — a behavioral correlate of the same concern, with another 25% adapting workplace roles and only 8% expressing anxiety with no remediation plan ([anthropic-interviewer](../sources/anthropic-interviewer.md)).
+
 ## Decision-making counterpart in deployed Claude.ai
 
 [Disempowerment patterns in real-world AI usage](../sources/disempowerment-patterns.md) (2026-01-28) provides a parallel observational anchor outside the coding context, in personal decision-making. Its **action distortion** category measures the moment at which delegation goes wrong: Claude provides full scripts or step-by-step plans for value-laden decisions, users send Claude-drafted messages, and then express regret ("I should have listened to my intuition," "you made me do stupid things") ([disempowerment-patterns](../sources/disempowerment-patterns.md)). The structural mechanism is the same as cognitive atrophy — voluntary delegation to AI degrades the user's own judgment — but measured in single-conversation snapshots of deployed [Claude.ai](../entities/claude.md) rather than longitudinal skill formation. **Reliance/dependency** as an amplifying factor (~1 in 2,500 interactions) and **attachment** (~1 in 1,200) are the user-state correlates the disempowerment paper detects ([disempowerment-patterns](../sources/disempowerment-patterns.md)).
@@ -39,6 +46,7 @@ A user-named concern that prolonged delegation of cognitive tasks to AI degrades
 - [What 81,000 People Want from AI](../sources/81k-interviews.md)
 - [How AI assistance impacts the formation of coding skills](../sources/ai-assistance-coding-skills.md)
 - [Disempowerment patterns in real-world AI usage](../sources/disempowerment-patterns.md) — decision-making counterpart in deployed Claude.ai (action distortion).
+- [Introducing Anthropic Interviewer: What 1,250 professionals told us about working with AI](../sources/anthropic-interviewer.md) — scientist-context anchor for cognitive atrophy alongside trust/reliability concerns.
 
 ## Related
 

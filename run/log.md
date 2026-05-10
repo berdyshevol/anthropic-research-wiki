@@ -288,3 +288,12 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T08:08:03Z] step-3 | raw exists, skipping
 [2026-05-10T08:18:30Z] step-4 | wrote source page + entities/project-vend.md; updated topics/policy.md, entities/claude.md, concepts/agents.md, index.md, wiki log
 [2026-05-10T08:18:35Z] step-5 | tasks.md updated
+[2026-05-10T08:19:00Z] step-6 | committed 8e8384b
+[2026-05-10T08:19:01Z] step-7 | done Project Vend: Phase two
+
+[2026-05-10T08:14:02Z] step-0 | setup ok
+[2026-05-10T08:14:10Z] step-1 | picked 2025-12-04 Introducing Anthropic Interviewer: What 1,250 professionals told us about working with AI
+[2026-05-10T08:14:11Z] step-2 | slug=anthropic-interviewer
+[2026-05-10T08:16:45Z] step-3 | saved raw/2025-12-04-anthropic-interviewer.md
+[2026-05-10T08:23:39Z] step-4 | wrote source page; re-grounded entities/anthropic-interviewer.md on launch source; updated topics/societal-impacts.md, concepts/cognitive-atrophy.md, concepts/sycophancy.md, entities/claude.md, sources/81k-interviews.md, index.md, wiki log
+[2026-05-10T08:23:55Z] step-5 | tasks.md updated
