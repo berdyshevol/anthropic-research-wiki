@@ -4,8 +4,8 @@ title: Influence functions
 slug: influence-functions
 created: 2026-05-10
 updated: 2026-05-10
-sources: [influence-functions]
-tags: [alignment, interpretability, training-data, generalization, methodology]
+sources: [influence-functions, studying-large-language-model-generalization-with-influence-functions]
+tags: [alignment, interpretability, training-data, generalization, methodology, ek-fac]
 ---
 
 # Influence functions
@@ -22,6 +22,8 @@ A **counterfactual statistical technique** that estimates how a model's output o
 
 Two prior bottlenecks limited influence-function scaling: **inverse-Hessian-vector products (IHVPs)** and gradient computation across the full training corpus. The article describes efficient algorithms for both — sufficient to run influence-function analysis on a 52B-parameter model, which the authors frame as the largest scale at which influence functions had then been applied ([influence-functions](../sources/influence-functions.md)).
 
+The same-date paper companion [Studying Large Language Model Generalization with Influence Functions](../sources/studying-large-language-model-generalization-with-influence-functions.md) (2023-08-08, arXiv 2308.03296) names the specific approximation: the **Eigenvalue-corrected Kronecker-Factored Approximate Curvature (EK-FAC)** method, which delivers accuracy comparable to traditional influence-function estimators while making the IHVP computation **orders of magnitude faster**, alongside two gradient-side optimizations — **TF-IDF candidate-sequence filtering** and **query batching**. EK-FAC is the technical substrate that turns influence functions from a small-scale primitive into an instrument usable on then-frontier pretrained transformer LMs ([studying-...](../sources/studying-large-language-model-generalization-with-influence-functions.md)).
+
 ### Structural findings
 
 - **Power-law influence distribution.** The right tail of influence magnitudes follows a power law — influence is neither concentrated in a few examples nor uniform ([influence-functions](../sources/influence-functions.md)).
@@ -33,6 +35,7 @@ Two prior bottlenecks limited influence-function scaling: **inverse-Hessian-vect
 - The analysis is performed **only on pretrained models**. The authors flag fine-tuned models — central to alignment work, which uses supervised and reinforcement-learning objectives — as the priority extension ([influence-functions](../sources/influence-functions.md)).
 - The connection between influence functions and **mechanistic interpretability** (features, circuits) is unexplored at this stage; the article describes the relationship as "meeting in the middle" between top-down behavioral analysis and bottom-up internal-mechanism analysis ([influence-functions](../sources/influence-functions.md)).
 - Whether fine-tuning objectives introduce unexpected behavioral consequences detectable via influence functions is open ([influence-functions](../sources/influence-functions.md)).
+- **Order-of-key-phrases robustness gap.** The paper companion reports that **influences decay to near-zero when the order of key phrases in a training example is reversed relative to the query** — a surprising non-robustness in the otherwise abstraction-suggestive picture, and a methodological caveat worth carrying forward when influence functions are used as a downstream attribution instrument ([studying-...](../sources/studying-large-language-model-generalization-with-influence-functions.md)).
 
 ## Why this matters for alignment
 
@@ -53,7 +56,8 @@ If model outputs were pure token-level memorization, attribution would be trivia
 
 ## Sources
 
-- [Tracing Model Outputs to the Training Data](../sources/influence-functions.md) — the introducing paper.
+- [Tracing Model Outputs to the Training Data](../sources/influence-functions.md) — 2023-08-08, the narrative blog companion (Anthropic /research/ page); the wiki's primary source for the abstraction-with-scale headline, the load-bearing exemplars (shutdown-refusal "continue existing"; math single-word vs. problem-solving; Korean/Turkish cross-lingual), the power-law influence distribution, and the layer-localization finding.
+- [Studying Large Language Model Generalization with Influence Functions](../sources/studying-large-language-model-generalization-with-influence-functions.md) — 2023-08-08, same-date arXiv-companion paper (2308.03296); the wiki's primary source for the **EK-FAC** scaling substrate, the IHVP cost reduction, TF-IDF candidate filtering, query batching, the paper-side enumeration of investigation areas, and the **order-of-key-phrases robustness limitation**.
 
 ## Related
 

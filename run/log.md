@@ -875,3 +875,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T20:19:30Z] step-3 | saved raw/2023-08-08-influence-functions.md
 [2026-05-10T20:25:00Z] step-4 | wrote source page + concept + 2 topic updates + index update + wiki/log.md
 [2026-05-10T20:25:30Z] step-5 | tasks.md updated
+[2026-05-10T20:26:00Z] step-6 | committed 18933f3
+[2026-05-10T20:26:05Z] step-7 | done Tracing Model Outputs to the Training Data
+[2026-05-10T20:27:02Z] step-0 | setup ok
+[2026-05-10T20:27:17Z] step-1 | picked 2023-08-08 Studying Large Language Model Generalization with Influence Functions
+[2026-05-10T20:27:23Z] step-2 | slug=studying-large-language-model-generalization-with-influence-functions
+[2026-05-10T20:28:55Z] step-3 | saved raw/2023-08-08-studying-large-language-model-generalization-with-influence-functions.md
+[2026-05-10T20:35:43Z] step-4 | wrote source page (paper companion to same-date blog post sources/influence-functions.md); co-earliest pair re-anchor; updated concepts/influence-functions.md (frontmatter + EK-FAC + order-of-key-phrases + Sources blog-vs-paper split), sources/influence-functions.md (frontmatter + TL;DR co-earliest re-anchor + Connections same-date-paper-companion-now-ingested replacement), topics/alignment.md (frontmatter + Where-thinking-stands co-earliest pair re-anchor + Sources contributing new paper entry + existing blog entry edit), index.md (Sources list co-earliest pair + new paper sibling entry + Influence functions concept blurb update), wiki/log.md
+[2026-05-10T20:36:10Z] step-5 | tasks.md updated
