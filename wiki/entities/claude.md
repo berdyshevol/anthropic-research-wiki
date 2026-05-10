@@ -4,7 +4,7 @@ title: Claude
 slug: claude
 created: 2026-05-09
 updated: 2026-05-10
-sources: [teaching-claude-why, natural-language-autoencoders]
+sources: [teaching-claude-why, natural-language-autoencoders, donating-open-source-petri]
 tags: [product, model-family]
 ---
 
@@ -30,6 +30,7 @@ The following Claude models are explicitly named in sources tracked here:
 - Post-training for Claude 4 lacked agentic tool-use data and relied on standard chat-based RLHF; this is the primary cause attributed to the agentic-misalignment failures observed in Claude Opus 4 ([teaching-claude-why](../sources/teaching-claude-why.md)).
 - Training on documents about Claude's *constitution* and on fictional stories depicting admirable AI behavior produced large, persistent alignment gains ([teaching-claude-why](../sources/teaching-claude-why.md)).
 - Constitutional document training and high-quality transcript data maintained their alignment advantage through subsequent RL training phases ([teaching-claude-why](../sources/teaching-claude-why.md)).
+- Every Claude release since Claude Sonnet 4.5 has been alignment-assessed using [Petri](petri.md), Anthropic's open-source auditing toolbox ([donating-open-source-petri](../sources/donating-open-source-petri.md)).
 
 ### Internal state and interpretability
 
@@ -40,10 +41,12 @@ The following Claude models are explicitly named in sources tracked here:
 
 - [Teaching Claude why](../sources/teaching-claude-why.md)
 - [Natural Language Autoencoders: Turning Claude's Thoughts into Text](../sources/natural-language-autoencoders.md)
+- [Donating our open-source alignment tool](../sources/donating-open-source-petri.md)
 
 ## Related
 
 - Concept: [Agentic misalignment](../concepts/agentic-misalignment.md)
 - Concept: [Natural Language Autoencoders](../concepts/natural-language-autoencoders.md)
+- Tool: [Petri](petri.md)
 - Topic: [Alignment](../topics/alignment.md)
 - Topic: [Interpretability](../topics/interpretability.md)

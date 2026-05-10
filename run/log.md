@@ -17,3 +17,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T04:12:20Z] step-3 | raw exists, skipping
 [2026-05-10T04:14:37Z] step-4 | wrote source page + topic + concept; updated entities/claude.md, index.md, wiki log
 [2026-05-10T04:14:49Z] step-5 | tasks.md updated
+[2026-05-10T04:15:02Z] step-6 | committed f10dfcd
+[2026-05-10T04:15:03Z] step-7 | done Natural Language Autoencoders: Turning Claude's thoughts into text
+[2026-05-10T04:15:45Z] step-0 | setup ok
+[2026-05-10T04:15:46Z] step-1 | picked 2026-05-07 Donating our open-source alignment tool
+[2026-05-10T04:15:47Z] step-2 | slug=donating-open-source-petri
+[2026-05-10T04:15:48Z] step-3 | raw exists, skipping
+[2026-05-10T04:18:38Z] step-4 | wrote source page + 2 entity pages; updated topics/alignment.md, entities/claude.md, index.md, wiki log
+[2026-05-10T04:18:50Z] step-5 | tasks.md updated
