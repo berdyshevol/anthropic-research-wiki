@@ -1042,3 +1042,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T23:38:00Z] step-3 | saved raw/2022-03-08-in-context-learning-and-induction-heads.md
 [2026-05-10T23:55:00Z] step-4 | wrote source page + new concepts/induction-heads.md; updated topics/interpretability.md, sources/scaling-laws-..., sources/interpretability-dreams.md, index.md, wiki log
 [2026-05-10T23:55:30Z] step-5 | tasks.md updated
+[2026-05-10T23:56:00Z] step-6 | committed efc078b
+[2026-05-10T23:56:00Z] step-7 | done In-context Learning and Induction Heads
+[2026-05-10T23:40:26Z] step-0 | setup ok
+[2026-05-10T23:40:30Z] step-1 | picked 2022-02-15 Predictability and Surprise in Large Generative Models
+[2026-05-10T23:40:31Z] step-2 | slug=predictability-and-surprise-in-large-generative-models
+[2026-05-10T23:42:30Z] step-3 | saved raw/2022-02-15-predictability-and-surprise-in-large-generative-models.md
+[2026-05-10T23:50:00Z] step-4 | wrote source page + concept page; updated topics/societal-impacts.md, index.md, wiki log
+[2026-05-10T23:50:30Z] step-5 | tasks.md updated
