@@ -275,3 +275,7 @@ Format: `## [YYYY-MM-DD] op | Title` followed by one or more bullet lines.
 ## [2025-04-08] ingest | Anthropic Education Report: How University Students Use Claude
 - Created: sources/anthropic-education-report-how-university-students-use-claude.md (founding "Anthropic Education Report"; earliest ingested Anthropic Clio paper across the wiki)
 - Updated: topics/societal-impacts.md (now earliest member of the topic), entities/claude.md, concepts/cognitive-atrophy.md (earliest behavioral observation of student-side cognitive delegation), concepts/ai-fluency.md, sources/anthropic-education-report-how-educators-use-claude.md, sources/ai-fluency-index.md, index.md
+
+## [2025-02-20] ingest | Insights on Crosscoder Model Diffing
+- Created: sources/crosscoder-model-diffing.md (now the wiki's earliest ingested interpretability source overall, ~5 weeks earlier than tracing-thoughts-language-model)
+- Updated: concepts/model-diffing.md (anchored on this preliminary update as foundational ancestor of DFC, with capacity-competition mechanism + designated-shared-features mitigation), topics/interpretability.md (re-grounded earliest-ingested claim; expanded diff-tool narrative to credit predecessor), sources/diff-tool.md (productionized-successor framing), index.md (new source entry at reverse-chron floor; Interpretability topic blurb re-anchored; tracing-thoughts re-scoped as earliest *circuit-shaped* methodology source)

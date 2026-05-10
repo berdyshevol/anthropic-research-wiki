@@ -582,3 +582,12 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T13:22:00Z] step-3 | saved raw/2025-02-24-visible-extended-thinking.md
 [2026-05-10T13:38:00Z] step-4 | wrote source page + concepts/extended-thinking.md; updated topics/alignment.md, topics/interpretability.md, concepts/chain-of-thought-faithfulness.md, concepts/prompt-injection.md, entities/claude.md, sources/reasoning-models-dont-say-think.md, index.md, wiki log
 [2026-05-10T13:38:30Z] step-5 | tasks.md updated
+[2026-05-10T13:39:00Z] step-6 | committed 6a73d4c
+[2026-05-10T13:39:01Z] step-7 | done Claude's extended thinking
+
+[2026-05-10T13:25:15Z] step-0 | setup ok
+[2026-05-10T13:25:16Z] step-1 | picked 2025-02-20 Insights on Crosscoder Model Diffing
+[2026-05-10T13:25:17Z] step-2 | slug=crosscoder-model-diffing
+[2026-05-10T13:32:00Z] step-3 | saved raw/2025-02-20-crosscoder-model-diffing.md
+[2026-05-10T13:48:00Z] step-4 | wrote source page; updated concepts/model-diffing.md (earliest source), topics/interpretability.md (earliest interpretability source overall), sources/diff-tool.md, index.md, wiki log
+[2026-05-10T13:48:30Z] step-5 | tasks.md updated
