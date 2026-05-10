@@ -1,0 +1,67 @@
+---
+type: concept
+title: Linear Representation Hypothesis
+slug: linear-representation-hypothesis
+created: 2026-05-10
+updated: 2026-05-10
+sources: [circuits-updates-july-2024]
+tags: [interpretability, foundations, sparse-autoencoders, multidimensional-features]
+---
+
+# Linear Representation Hypothesis
+
+**The conjecture that neural-network representations are mathematically linear** — features compose by vector addition and feature intensity is encoded by vector magnitude — and the substrate every named-direction interpretability method in the wiki implicitly relies on. The earliest ingested treatment is [Circuits Updates – July 2024](../sources/circuits-updates-july-2024.md) Section 2, where Chris Olah revisits and refines an earlier definition from *Toy Models of Superposition*.
+
+## Why Anthropic re-defined the hypothesis
+
+The original *Toy Models* statement said features "correspond to directions in activation space," which conflated two separate claims:
+1. Features are fundamentally **one-dimensional** objects (directions); and
+2. Features behave **mathematically linearly** (compose by addition, scale by magnitude).
+
+Engels et al.'s work on **multidimensional features** prompted Olah to separate these. Anthropic's settled position is that mathematical linearity is the deeper property worth preserving; one-dimensionality is not ([circuits-updates-july-2024](../sources/circuits-updates-july-2024.md)).
+
+> Between "features are one-dimensional" and "features behave mathematically linearly", we believe the mathematical linearity property is much deeper and is generally the one we care about. — Olah ([circuits-updates-july-2024](../sources/circuits-updates-july-2024.md))
+
+## What we know
+
+### Definition (mathematical linearity)
+
+A representation is **linear** if it satisfies:
+- **Composition as Addition.** Multiple features active simultaneously are represented by the sum of their direction vectors. "Feedback" + "informal writing style" = vector sum.
+- **Intensity as Scaling.** A feature's intensity (or model confidence in its presence) is encoded by the magnitude of the direction vector. Ambiguous "probably Monday" → smaller scale on the Monday direction.
+
+A possible third criterion — **Almost Linear Readability** — is flagged for multidimensional features: feature intensity should be recoverable via a linear function up to bounded noise (cf. Vaintrob et al.). For one-dimensional features this follows from the other two; for multidimensional features it may need to be stated separately. Olah is uncommitted on whether this should be part of "linear representation" or a separate property ([circuits-updates-july-2024](../sources/circuits-updates-july-2024.md)).
+
+### Multidimensional features under mathematical linearity
+
+The new definition admits multidimensional features (feature manifolds), but constrains their geometry:
+- **Composition condition.** Each manifold must be (near-)orthogonal to other features so it can be added without interfering with them.
+- **Intensity condition.** Every point on the manifold must form a "ray" that scales back to zero. Semantic changes happen as **angular movement orthogonal to the intensity ray**.
+- **Continuity is the tell** for whether something is a true multidimensional feature vs. a collection of co-occurring 1D features. "Midnight on Tuesday" sitting between Tuesday and Wednesday is suggestive of a continuous representation.
+- **Embedding can be richer than topology.** Manifolds may be embedded in ways more complex than the natural topological embedding — what looks like noise off the leading principal components may be load-bearing for the geometry the model needs ([circuits-updates-july-2024](../sources/circuits-updates-july-2024.md)).
+
+Binary "memorization features" may be an exception that does not continuously scale — a footnote-level open issue.
+
+### Why this matters for downstream interpretability work
+
+- **Linear probes** and **steering vectors** rely on mathematical linearity, not on dimensionality. Under the new definition they continue to make sense, since each "ray" inside a multidimensional feature has fixed semantic meaning and can be probed/steered like a 1D feature ([circuits-updates-july-2024](../sources/circuits-updates-july-2024.md)).
+- If representations turned out **not** to be mathematically linear, "it's back to the drawing board — a huge number of questions like 'how should we think about weights?' are reopened." So mathematical linearity is the load-bearing assumption ([circuits-updates-july-2024](../sources/circuits-updates-july-2024.md)).
+- **All ingested named-direction methods in the wiki implicitly assume mathematical linearity** — [feature steering](feature-steering.md), [persona vectors](persona-vectors.md), [emotion vectors](emotion-vectors.md), the [Assistant Axis](assistant-axis.md), [model diffing](model-diffing.md). Steering by adding `factor × direction` to the residual stream is a direct exercise of Composition as Addition + Intensity as Scaling.
+
+## Open questions
+
+- **Right formalization of Almost Linear Readability** is uncommitted ([circuits-updates-july-2024](../sources/circuits-updates-july-2024.md)).
+- **Memorization features and binary scaling.** May not satisfy continuous Intensity as Scaling; implications for the definition are unresolved ([circuits-updates-july-2024](../sources/circuits-updates-july-2024.md)).
+- **Multidimensional vs. collection-of-1D-features distinction.** Continuity is suggestive; a fully principled criterion (and a notion of "privileged basis" for the manifold) remains open ([circuits-updates-july-2024](../sources/circuits-updates-july-2024.md)).
+- **Definitions are expected to evolve.** Olah cites Lakatos's *Proofs and Refutations*: "I'm not at all confident that any of the definitions or frames above will stand up to the test of time" ([circuits-updates-july-2024](../sources/circuits-updates-july-2024.md)).
+
+## Sources
+
+- [Circuits Updates – July 2024](../sources/circuits-updates-july-2024.md) — 2024-07-31 — wiki's earliest ingested source overall and the founding refinement of the Linear Representation Hypothesis from the original *Toy Models of Superposition* statement; introduces the Composition as Addition + Intensity as Scaling formulation, the Almost Linear Readability candidate criterion, and the linear-multidimensional-features admissibility framework.
+
+## Related
+
+- Concept: [Sparse autoencoders](sparse-autoencoders.md) — the primary tool for finding directions that satisfy the hypothesis on real models.
+- Concept: [Feature steering](feature-steering.md) — the steering primitive is a direct exercise of Composition as Addition + Intensity as Scaling.
+- Concept: [Persona vectors](persona-vectors.md), [Emotion vectors](emotion-vectors.md), [Assistant Axis](assistant-axis.md) — named-direction methods that depend on the hypothesis.
+- Topic: [Interpretability](../topics/interpretability.md)

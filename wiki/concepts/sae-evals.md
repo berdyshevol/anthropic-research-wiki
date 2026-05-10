@@ -4,13 +4,15 @@ title: SAE evaluation methods (quantified autointerpretability)
 slug: sae-evals
 created: 2026-05-10
 updated: 2026-05-10
-sources: [circuits-updates-august-2024]
+sources: [circuits-updates-july-2024, circuits-updates-august-2024]
 tags: [interpretability, sparse-autoencoders, evaluation]
 ---
 
 # SAE evaluation methods (quantified autointerpretability)
 
 **Methods for measuring whether [sparse-autoencoder](sparse-autoencoders.md) features are interpretable**, beyond the reconstruction-loss + L0-sparsity training objective. The wiki's earliest ingested source for this concept is [Circuits Updates – August 2024](../sources/circuits-updates-august-2024.md) (2024-09-06, Lindsey / Cunningham / Conerly; ed. Templeton), where the framing is called "**quantified autointerpretability**." The shared move across all of these methods is to use Claude as a judge of whether the features behave the way their activation evidence suggests they should.
+
+A **second axis** of evaluation — **feature sensitivity** — is added one month earlier in [Circuits Updates – July 2024](../sources/circuits-updates-july-2024.md) Section 5 (Turner / Jermyn / Batson; ed. Batson) and is methodologically separate from the contrastive eval / sort eval / self-explaining-features triple introduced in the August update. The August methods evaluate **specificity** (P(concept | feature fires)); sensitivity-via-dataset-filtering evaluates the converse — P(feature fires | concept present) — using Claude as a relevance judge over a corpus of snippets, with finding that even the *Scaling Monosemanticity* flagship features sit in the top 0.1–10% of features by sensitivity but are not the most sensitive, and **complementary feature families cooperate** to represent broad topics.
 
 ## Why this matters
 
@@ -33,6 +35,14 @@ Of the candidate metrics in the case study, **sort eval on randomly selected pai
 ### Self-explaining features
 
 Claude is asked to *generate* a natural-language description of a feature directly from its activation evidence. The explanation can then be re-used as input to a contrastive eval (the explanation is the "concept" side), turning the eval pipeline into a closed loop: generate an interpretation, then verify it predicts feature behavior on held-out evidence ([circuits-updates-august-2024](../sources/circuits-updates-august-2024.md)).
+
+### Feature sensitivity via dataset filtering
+
+A separate methodology introduced in [Circuits Updates – July 2024](../sources/circuits-updates-july-2024.md) Section 5 to measure **sensitivity** — `P(detector fires | concept present)` — which the August-update methods do not directly capture. Pipeline: Claude (3.5 Sonnet) rates how relevant a fuzzy concept is to a 128-token snippet on a 0–10 scale within a 2048-token context, with chain-of-thought reasoning in tags. Ratings filter a broad text corpus into instances of the concept; the rate at which a feature fires on this filtered set is its sensitivity ([circuits-updates-july-2024](../sources/circuits-updates-july-2024.md)).
+
+**Validation:** Different Claude versions agree with each other and with human spot checks (high Spearman ρ; low rate of >2-point disagreements). Claude 3 Haiku gives more "all-or-nothing" ratings than other versions ([circuits-updates-july-2024](../sources/circuits-updates-july-2024.md)).
+
+**Worked-example finding (160K snippets per concept on the four flagship *Scaling Monosemanticity* features):** the highlighted features mostly do not respond within snippets where Claude (and humans) rate the concept as highly relevant. They sit in the top 0.1–10% of features by sensitivity but are far from the most sensitive. The most-sensitive features still don't capture all snippets and often have reduced specificity (the most-responsive "brain sciences" feature actually fires on experimental methodology with human subjects; the most-responsive transit-infrastructure feature is uninterpretable). Best case: feature 1M/11480 fires on all snippets rated ≥9 for popular tourist attractions. Top-50 features that respond to highest-rated snippets show **vertical banding** — multiple snippet sub-types within one filtered concept, captured by different cooperating features. Implication: **a single feature's sensitivity is not representative of how well the SAE captures a concept** ([circuits-updates-july-2024](../sources/circuits-updates-july-2024.md)).
 
 ### Validation checks reported
 
@@ -59,7 +69,8 @@ Six SAE variants compared at ~260K features × ~400M tokens on a medium non-fron
 
 ## Sources
 
-- [Circuits Updates – August 2024](../sources/circuits-updates-august-2024.md) — 2024-09-06 — wiki's earliest ingested source overall and founding source for this concept; introduces contrastive eval, sort eval (random and nearest-neighbor), and self-explaining features; six-variant case study identifies sort eval (random pairs) as a reliable single-number SAE quality measure.
+- [Circuits Updates – July 2024](../sources/circuits-updates-july-2024.md) — 2024-07-31 — wiki's new earliest ingested source overall (predates the August update by 37 days); introduces the **feature sensitivity via dataset filtering** methodology — Claude as relevance judge over 160K snippets per concept — finding that the four flagship *Scaling Monosemanticity* features sit in the top 0.1–10% of features by sensitivity but are not the most sensitive, and that complementary feature families cooperate to represent broad topics.
+- [Circuits Updates – August 2024](../sources/circuits-updates-august-2024.md) — 2024-09-06 — second-earliest ingested source overall (no longer the earliest — that is now [Circuits Updates – July 2024](../sources/circuits-updates-july-2024.md), 37 days earlier). Founding source for the **specificity** axis of this concept; introduces contrastive eval, sort eval (random and nearest-neighbor), and self-explaining features; six-variant case study identifies sort eval (random pairs) as a reliable single-number SAE quality measure.
 
 ## Related
 
