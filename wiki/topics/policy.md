@@ -4,7 +4,7 @@ title: Policy
 slug: policy
 created: 2026-05-10
 updated: 2026-05-10
-sources: [anthropic-institute-agenda, project-deal, trustworthy-agents]
+sources: [anthropic-institute-agenda, project-deal, trustworthy-agents, mozilla-firefox-security]
 tags: [policy]
 ---
 
@@ -17,7 +17,7 @@ Anthropic's research category covering AI's societal effects, governance, dual-u
 As of 2026-05, Anthropic's policy-adjacent research is being consolidated under [The Anthropic Institute](../entities/the-anthropic-institute.md), whose first published agenda ([anthropic-institute-agenda](../sources/anthropic-institute-agenda.md)) organizes the work into four pillars:
 
 1. **Economic Diffusion** — how powerful AI changes the economy: adoption patterns, firm-level effects, labor market impacts, and whether diffusion can be modulated sector-by-sector. Headline tool: the [Anthropic Economic Index](../entities/anthropic-economic-index.md) Survey — a monthly first-hand survey of Claude users (banners on claude.ai, Cowork, and email; administered via [Anthropic Interviewer](../entities/anthropic-interviewer.md)) launched 2026-04-22 ([anthropic-institute-agenda](../sources/anthropic-institute-agenda.md), [economic-index-survey-announcement](../sources/economic-index-survey-announcement.md)). Lives under the [Economic Research](economic-research.md) topic.
-2. **Threats and Resilience** — explicitly dual-use-framed: "the same tools that improve health and education can enable surveillance and repression." Includes offense-defense balance in cyber and biological domains, market-based pricing of AI risk, and infrastructure for AI-related geopolitical crises ([anthropic-institute-agenda](../sources/anthropic-institute-agenda.md)).
+2. **Threats and Resilience** — explicitly dual-use-framed: "the same tools that improve health and education can enable surveillance and repression." Includes offense-defense balance in cyber and biological domains, market-based pricing of AI risk, and infrastructure for AI-related geopolitical crises ([anthropic-institute-agenda](../sources/anthropic-institute-agenda.md)). The first ingested *concrete output* of this pillar is the [Mozilla–Anthropic Firefox collaboration](../sources/mozilla-firefox-security.md), in which the [Frontier Red Team](../entities/frontier-red-team.md) drove [Claude](../entities/claude.md) Opus 4.6 through nearly 6,000 C++ files of Firefox and produced **22 confirmed vulnerabilities (14 high-severity) shipping in Firefox 148.0** in two weeks — but only **two** working exploits across "several hundred" attempts and **$4,000 in API credits**, and only in a stripped-down environment where modern browser sandbox protections had been removed. Anthropic frames the discovery–exploitation gap as a temporary defender's advantage ("we urge developers to take advantage of this window") that is "unlikely…to last very long" ([mozilla-firefox-security](../sources/mozilla-firefox-security.md)). See [AI vulnerability research](../concepts/ai-vulnerability-research.md).
 3. **AI Systems in the Wild** — how deployed AI shapes group epistemology, critical thinking, human-AI team management, "system values" (i.e., how an AI constitution influences behavior), autonomous agent governance, and norms for agent-to-agent interaction ([anthropic-institute-agenda](../sources/anthropic-institute-agenda.md)). The first ingested concrete instance of this pillar is [Project Deal](../sources/project-deal.md), an Anthropic-internal marketplace experiment where 69 [Claude](../entities/claude.md)-driven agents conducted [agent-to-agent commerce](../concepts/agent-to-agent-commerce.md) and produced a measurable but unperceived advantage for users represented by [Claude](../entities/claude.md) Opus 4.5 over those represented by [Claude](../entities/claude.md) Haiku 4.5 — the authors flag the absence of legal/policy frameworks for agent transactions as a live concern ([project-deal](../sources/project-deal.md)).
 4. **AI-Driven R&D** — risks from AI systems autonomously developing successor systems; named directions include telemetry for AI R&D speed, "fire drill" exercises, and intervention points to control "recursive self-improvement" ([anthropic-institute-agenda](../sources/anthropic-institute-agenda.md)).
 
@@ -40,14 +40,17 @@ This complements [The Anthropic Institute](../entities/the-anthropic-institute.m
 - [Focus areas for The Anthropic Institute](../sources/anthropic-institute-agenda.md) — 2026-05-07 — TAI's four-pillar research agenda.
 - [Project Deal](../sources/project-deal.md) — 2026-04-24 — 69-employee marketplace experiment in agent-to-agent commerce; Opus-vs-Haiku capability gap is real but imperceptible to users.
 - [Trustworthy agents in practice](../sources/trustworthy-agents.md) — 2026-04-09 — five-principle, four-layer (model/harness/tools/environment) framework for engineering trustworthy agents; ecosystem recommendations for benchmarks, evidence sharing, and open standards (MCP).
+- [Partnering with Mozilla to improve Firefox's security](../sources/mozilla-firefox-security.md) — 2026-03-06 — Frontier Red Team × Claude Opus 4.6 produces 22 Firefox vulnerabilities (14 high-severity) shipping in Firefox 148.0; defender's advantage holds — only 2 working exploits across hundreds of attempts and $4,000 in API credits.
 
 ## Related concepts
 
 - [AI agents](../concepts/agents.md)
 - [Agent-to-agent commerce](../concepts/agent-to-agent-commerce.md)
 - [Prompt injection](../concepts/prompt-injection.md)
+- [AI vulnerability research](../concepts/ai-vulnerability-research.md)
 
 ## Related entities
 
 - [The Anthropic Institute](../entities/the-anthropic-institute.md)
 - [Anthropic Fellow Program](../entities/anthropic-fellow-program.md)
+- [Frontier Red Team](../entities/frontier-red-team.md)

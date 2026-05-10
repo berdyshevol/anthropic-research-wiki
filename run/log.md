@@ -153,3 +153,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T05:55:30Z] step-3 | saved raw/2026-03-13-diff-tool.md
 [2026-05-10T05:59:32Z] step-4 | wrote source page + 1 concept (model-diffing); updated topics/interpretability.md, entities/anthropic-fellow-program.md, concepts/natural-language-autoencoders.md, concepts/emotion-vectors.md, index.md, wiki log
 [2026-05-10T05:59:43Z] step-5 | tasks.md updated
+[2026-05-10T05:59:55Z] step-6 | committed 76139e3
+[2026-05-10T05:59:56Z] step-7 | done A "diff" tool for AI: Finding behavioral differences in new models
+[2026-05-10T06:00:30Z] step-0 | setup ok
+[2026-05-10T06:00:31Z] step-1 | picked 2026-03-06 Partnering with Mozilla to improve Firefox's security
+[2026-05-10T06:00:32Z] step-2 | slug=mozilla-firefox-security
+[2026-05-10T06:01:30Z] step-3 | saved raw/2026-03-06-mozilla-firefox-security.md
+[2026-05-10T06:05:00Z] step-4 | wrote source page + 1 concept (ai-vulnerability-research) + 1 entity (frontier-red-team); updated topics/policy.md, entities/claude.md, entities/the-anthropic-institute.md, sources/anthropic-institute-agenda.md, index.md, wiki log
+[2026-05-10T06:05:30Z] step-5 | tasks.md updated

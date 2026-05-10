@@ -4,6 +4,10 @@ Append-only chronological log of wiki maintenance. Most recent entries on top.
 
 Format: `## [YYYY-MM-DD] op | Title` followed by one or more bullet lines.
 
+## [2026-03-06] ingest | Partnering with Mozilla to improve Firefox's security
+- Created: sources/mozilla-firefox-security.md, concepts/ai-vulnerability-research.md, entities/frontier-red-team.md
+- Updated: topics/policy.md (frontmatter sources, expanded Threats-and-Resilience pillar with Mozilla-Firefox concrete-output paragraph, new sources entry, new related concept and entity), entities/claude.md (frontmatter sources, new "Cybersecurity capability" subsection with discovery/exploitation gap, new source listing, new related concept and entity), entities/the-anthropic-institute.md (frontmatter sources, expanded Threats-and-Resilience pillar with Frontier Red Team concrete output, Frontier Red Team line linked, new source listing, new related concept and project), sources/anthropic-institute-agenda.md (Frontier Red Team mention now links the entity page and the Mozilla source), index.md (new source in reverse-chron, new ai-vulnerability-research concept alphabetically, new Frontier Red Team project, refreshed Policy topic one-liner)
+
 ## [2026-05-10] ingest | A "diff" tool for AI: Finding behavioral differences in new models
 - Created: sources/diff-tool.md, concepts/model-diffing.md
 - Updated: topics/interpretability.md (frontmatter sources, three-method narrative with new DFC paragraph and steering-as-validation cross-method note, new sources entry, new related concept and entity), entities/anthropic-fellow-program.md (frontmatter sources, third "What we know" bullet for the DFC work, new source listing, model-diffing/Interpretability in Related), concepts/natural-language-autoencoders.md (Related now lists sibling concepts emotion-vectors and model-diffing), concepts/emotion-vectors.md (Related now lists sibling concept model-diffing with steering-as-validation note), index.md (new source in reverse-chron, new model-diffing concept alphabetically, refreshed Interpretability topic one-liner)

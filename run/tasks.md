@@ -33,7 +33,7 @@ The agent (see [process_link.md](process_link.md)) picks the topmost `[ ]` entry
 - [x] 2026-03-23 | Science | Vibe physics: The AI grad student | https://www.anthropic.com/research/vibe-physics
 - [x] 2026-03-18 | Societal Impacts | What 81,000 people want from AI | https://www.anthropic.com/features/81k-interviews
 - [x] 2026-03-13 | Interpretability | A "diff" tool for AI: Finding behavioral differences in new models | https://www.anthropic.com/research/diff-tool
-- [ ] 2026-03-06 | Policy | Partnering with Mozilla to improve Firefox's security | https://www.anthropic.com/news/mozilla-firefox-security
+- [x] 2026-03-06 | Policy | Partnering with Mozilla to improve Firefox's security | https://www.anthropic.com/news/mozilla-firefox-security
 - [ ] 2026-03-05 | Economic Research | Labor market impacts of AI: A new measure and early evidence | https://www.anthropic.com/research/labor-market-impacts
 - [ ] 2026-02-25 | Alignment | An update on our model deprecation commitments for Claude Opus 3 | https://www.anthropic.com/research/deprecation-updates-opus-3
 - [ ] 2026-02-23 | Alignment | The persona selection model | https://www.anthropic.com/research/persona-selection-model
