@@ -4,7 +4,7 @@ title: Assistant Axis
 slug: assistant-axis
 created: 2026-05-10
 updated: 2026-05-10
-sources: [assistant-axis]
+sources: [assistant-axis, persona-vectors]
 tags: [interpretability, alignment, persona, steering, character, mechanistic]
 ---
 
@@ -13,6 +13,8 @@ tags: [interpretability, alignment, persona, steering, character, mechanistic]
 A specific direction in a large language model's activation space corresponding to how **Assistant-like** the model is currently behaving. Identified as the leading principal component of activations across 275 character archetypes in Gemma 2 27B, Qwen 3 32B, and Llama 3.3 70B by [The assistant axis: situating and stabilizing the character of large language models](../sources/assistant-axis.md) (Anthropic, MATS, Anthropic Fellows program, Neuronpedia; 2026-01-19).
 
 The Assistant Axis is the **mechanistic interpretability counterpart** to the higher-level [persona selection model](persona-selection-model.md) framing: it is a concrete neural feature corresponding to the "Assistant persona" that the persona-selection model treats as the post-training target ([assistant-axis](../sources/assistant-axis.md), [persona-selection-model](../sources/persona-selection-model.md)).
+
+The construction-and-steering primitive used here — extract a candidate direction by contrasting target-vs-non-target activations, then validate by injection — was introduced ~5 months earlier in [Persona vectors](persona-vectors.md) ([persona-vectors](../sources/persona-vectors.md), 2025-08-01) on character traits like evil, sycophancy, and hallucination. The Assistant Axis specializes the same methodology to a *single, structurally distinguished* direction (the leading PC over 275 archetypes) and adds **activation capping** as a deployment-time lever — sibling to persona-vectors' training-time **preventative steering**.
 
 ## What we know
 
@@ -90,11 +92,13 @@ Activation capping addresses (2) without rebuilding the model.
 ## Sources
 
 - [The assistant axis: situating and stabilizing the character of large language models](../sources/assistant-axis.md)
+- [Persona vectors: Monitoring and controlling character traits in language models](../sources/persona-vectors.md) — predecessor (2025-08-01); introduces the construction-and-steering primitive that the Assistant Axis specializes to a single, leading-PC direction.
 
 ## Related
 
 - Topic: [Interpretability](../topics/interpretability.md)
 - Concept: [Persona selection model](persona-selection-model.md) — the higher-level theoretical framing for which the Assistant Axis is the mechanistic anchor; both treat the Assistant as one of many personas, distinguish persona-construction from in-conversation persona dynamics, and predict that behavior implies persona.
 - Concept: [Emotion vectors](emotion-vectors.md) — sibling named-direction interpretability method on a different family of directions; same steering-as-validation primitive; both report internal state shifts behavior without surface markers.
+- Concept: [Persona vectors](persona-vectors.md) — predecessor; same construction-and-steering primitive on character traits, with **preventative training-time steering** as the training-side lever sibling to the Assistant Axis's **deployment-side activation capping**.
 - Concept: [Claude's Constitution](claude-constitution.md) — operates on the *persona-construction* side of the same shaping-character problem the Assistant Axis work splits in two.
 - Concept: [Sycophancy](sycophancy.md) — drift-driven harmful compliance is a cousin failure mode to in-deployment sycophancy; both involve the model accommodating the user away from the Assistant's intended stance.

@@ -4,7 +4,7 @@ title: Inoculation prompting
 slug: inoculation-prompting
 created: 2026-05-10
 updated: 2026-05-10
-sources: [emergent-misalignment-reward-hacking]
+sources: [emergent-misalignment-reward-hacking, persona-vectors]
 tags: [alignment, training, mitigation, persona-selection]
 ---
 
@@ -42,6 +42,7 @@ This is the deployable counterpart to:
 
 - The [persona selection model](persona-selection-model.md) framing (training-side: shape the Assistant persona via explanations and positive role models).
 - [Activation capping](assistant-axis.md) along the [Assistant Axis](assistant-axis.md) (deployment-side: bound out-of-range activations on the Assistant-likeness direction).
+- **[Preventative steering](persona-vectors.md)** along persona vectors (training-side, activation-level): the *direct activation-level analog* of inoculation prompting, introduced ~3.5 months earlier ([persona-vectors](../sources/persona-vectors.md), 2025-08-01). Both modify training to prevent acquisition of an undesirable trait while preserving the trained-for behavior; preventative steering operates by injecting a [persona vector](persona-vectors.md) during training, while inoculation prompting operates by reframing the trained-for behavior in the prompt context. The two methods occupy the same training-side trait-prevention slot from different mechanistic angles.
 
 ### Comparison: inoculation vs. standard RLHF
 
@@ -60,6 +61,7 @@ Anthropic states it has *"already started making use of this technique in traini
 ## Sources
 
 - [From shortcuts to sabotage: natural emergent misalignment from reward hacking](../sources/emergent-misalignment-reward-hacking.md) — the introducing paper.
+- [Persona vectors: Monitoring and controlling character traits in language models](../sources/persona-vectors.md) — predecessor (2025-08-01); introduces the activation-level analog (preventative steering) of inoculation prompting's prompt-level trait-prevention lever.
 
 ## Related
 
@@ -69,4 +71,5 @@ Anthropic states it has *"already started making use of this technique in traini
 - Concept: [Agentic misalignment](agentic-misalignment.md) — the family of generalized misalignment outcomes inoculation prevents.
 - Concept: [Claude's Constitution](claude-constitution.md) — sister training-side persona lever.
 - Concept: [Assistant Axis](assistant-axis.md) — sister *deployment-side* persona lever (activation capping).
+- Concept: [Persona vectors](persona-vectors.md) — sister *training-side* persona lever at the activation-level rather than the prompt-level; **preventative steering** is the direct activation-level analog of inoculation prompting.
 - Entity: [Claude](../entities/claude.md) — inoculation prompting is part of Claude's production training pipeline.

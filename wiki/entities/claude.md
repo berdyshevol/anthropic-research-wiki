@@ -4,7 +4,7 @@ title: Claude
 slug: claude
 created: 2026-05-09
 updated: 2026-05-10
-sources: [teaching-claude-why, natural-language-autoencoders, donating-open-source-petri, claude-personal-guidance, biomysterybench, project-deal, economic-index-survey-announcement, 81k-economics, automated-alignment-researchers, trustworthy-agents, emotion-concepts-function, how-australia-uses-claude, economic-index-march-2026-report, introducing-anthropic-science, long-running-claude, vibe-physics, 81k-interviews, mozilla-firefox-security, labor-market-impacts, deprecation-updates-opus-3, persona-selection-model, ai-fluency-index, measuring-agent-autonomy, india-brief-economic-index, ai-assistance-coding-skills, claude-new-constitution, anthropic-economic-index-january-2026-report, next-generation-constitutional-classifiers, bloom, project-vend-2, anthropic-interviewer, how-ai-is-transforming-work-at-anthropic, estimating-productivity-gains, prompt-injection-defenses, emergent-misalignment-reward-hacking, project-fetch-robot-dog, deprecation-commitments, introspection, economic-policy-responses, petri-open-source-auditing, building-ai-cyber-defenders, anthropic-education-report-how-educators-use-claude, end-subset-conversations]
+sources: [teaching-claude-why, natural-language-autoencoders, donating-open-source-petri, claude-personal-guidance, biomysterybench, project-deal, economic-index-survey-announcement, 81k-economics, automated-alignment-researchers, trustworthy-agents, emotion-concepts-function, how-australia-uses-claude, economic-index-march-2026-report, introducing-anthropic-science, long-running-claude, vibe-physics, 81k-interviews, mozilla-firefox-security, labor-market-impacts, deprecation-updates-opus-3, persona-selection-model, ai-fluency-index, measuring-agent-autonomy, india-brief-economic-index, ai-assistance-coding-skills, claude-new-constitution, anthropic-economic-index-january-2026-report, next-generation-constitutional-classifiers, bloom, project-vend-2, anthropic-interviewer, how-ai-is-transforming-work-at-anthropic, estimating-productivity-gains, prompt-injection-defenses, emergent-misalignment-reward-hacking, project-fetch-robot-dog, deprecation-commitments, introspection, economic-policy-responses, petri-open-source-auditing, building-ai-cyber-defenders, anthropic-education-report-how-educators-use-claude, end-subset-conversations, persona-vectors]
 tags: [product, model-family]
 ---
 
@@ -155,6 +155,7 @@ The following Claude models are explicitly named in sources tracked here:
 - [Building AI for cyber defenders](../sources/building-ai-cyber-defenders.md)
 - [Anthropic Education Report: How Educators Use Claude](../sources/anthropic-education-report-how-educators-use-claude.md)
 - [Claude Opus 4 and 4.1 can now end a rare subset of conversations](../sources/end-subset-conversations.md)
+- [Persona vectors: Monitoring and controlling character traits in language models](../sources/persona-vectors.md) — does not test on Claude (Qwen 2.5-7B-Instruct and Llama-3.1-8B-Instruct only); cited here because the article frames its motivation around the "helpful, harmless, and honest" target that Claude's character-shaping pipeline pursues, and because the [persona-vectors](../concepts/persona-vectors.md) methodology is the activation-direction predecessor of the [emotion-vector](../concepts/emotion-vectors.md) and [Assistant-Axis](../concepts/assistant-axis.md) lines of work that *are* applied to Claude.
 
 ## Related
 
@@ -174,6 +175,7 @@ The following Claude models are explicitly named in sources tracked here:
 - Concept: [Long-running agents](../concepts/long-running-agents.md)
 - Concept: [Prompt injection](../concepts/prompt-injection.md)
 - Concept: [Emotion vectors](../concepts/emotion-vectors.md)
+- Concept: [Persona vectors](../concepts/persona-vectors.md)
 - Concept: [Reward hacking](../concepts/reward-hacking.md)
 - Concept: [Light and Shade](../concepts/light-and-shade.md)
 - Concept: [Cognitive atrophy](../concepts/cognitive-atrophy.md)

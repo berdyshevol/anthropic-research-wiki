@@ -4,13 +4,15 @@ title: Emotion vectors
 slug: emotion-vectors
 created: 2026-05-10
 updated: 2026-05-10
-sources: [emotion-concepts-function, assistant-axis, introspection]
+sources: [emotion-concepts-function, assistant-axis, introspection, persona-vectors]
 tags: [interpretability, alignment, steering]
 ---
 
 # Emotion vectors
 
 Patterns of neural activation inside a large language model that correspond to specific emotion concepts and that *causally* influence the model's behavior. Identified in [Claude](../entities/claude.md) Sonnet 4.5 by Anthropic's Interpretability team ([emotion-concepts-function](../sources/emotion-concepts-function.md)).
+
+The construction-and-steering primitive — extract a candidate direction by contrasting trait-expressing vs. non-trait-expressing activations, then validate it by injection — was introduced ~8 months earlier on character traits in [Persona vectors](persona-vectors.md) ([persona-vectors](../sources/persona-vectors.md), 2025-08-01). Emotion vectors are the *affect-targeted* sibling of persona vectors and the *Claude-targeted* extension of the same methodology.
 
 The framing is explicitly **functional**: emotion vectors are measurable activation patterns whose presence shifts outputs. They are *not* claims about subjective experience or consciousness ([emotion-concepts-function](../sources/emotion-concepts-function.md)).
 
@@ -59,6 +61,7 @@ The same activation-manipulation primitive — locate a direction, push activati
 - [Emotion concepts and their function in a large language model](../sources/emotion-concepts-function.md)
 - [The assistant axis: situating and stabilizing the character of large language models](../sources/assistant-axis.md)
 - [Signs of introspection in large language models](../sources/introspection.md)
+- [Persona vectors: Monitoring and controlling character traits in language models](../sources/persona-vectors.md) — predecessor (2025-08-01); introduces the construction-and-steering primitive on character traits in open-source 7–8B models, with preventative training-time steering as the first ingested capability-preserving deployment of the lever.
 
 ## Related
 
@@ -70,4 +73,5 @@ The same activation-manipulation primitive — locate a direction, push activati
 - Concept: [Model diffing](model-diffing.md) — cross-model named-direction method that uses the same steering-as-validation primitive
 - Concept: [Assistant Axis](assistant-axis.md) — sibling named-direction method on a different family of directions; same steering-as-validation primitive; first ingested example of converting a named direction into a deployable safety lever via activation capping.
 - Concept: [Introspection](introspection.md) — same activation-manipulation primitive; self-report rather than behavioral dependent variable.
+- Concept: [Persona vectors](persona-vectors.md) — predecessor sibling; same construction-and-steering primitive applied to character traits rather than affect; introduced preventative training-time steering as the capability-preserving deployment.
 - Entity: [Claude](../entities/claude.md)

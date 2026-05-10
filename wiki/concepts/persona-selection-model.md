@@ -4,7 +4,7 @@ title: Persona selection model
 slug: persona-selection-model
 created: 2026-05-10
 updated: 2026-05-10
-sources: [persona-selection-model, claude-new-constitution, assistant-axis, emergent-misalignment-reward-hacking]
+sources: [persona-selection-model, claude-new-constitution, assistant-axis, emergent-misalignment-reward-hacking, persona-vectors]
 tags: [alignment, character, theory]
 ---
 
@@ -37,6 +37,10 @@ A theoretical framing introduced by Anthropic in [The persona selection model](.
 - That the persona selection model **fully** explains AI assistant behavior. The article flags this as one of two points "we are less confident on" — post-training may also imbue independent goals and agency beyond text-generation simulation ([persona-selection-model](../sources/persona-selection-model.md)).
 - That the model will continue to apply at higher post-training scales. "AIs with longer and more intensive post-training will be less persona-like" is named as a live concern ([persona-selection-model](../sources/persona-selection-model.md)).
 
+### Activation-direction anchor — [Persona vectors](persona-vectors.md)
+
+The earliest ingested mechanistic counterpart to the persona-selection framing is [Persona vectors](persona-vectors.md) ([persona-vectors](../sources/persona-vectors.md), 2025-08-01) — predating the persona-selection paper by ~6 months. Persona vectors give a concrete activation-level realization of the persona-selection claim that pretraining produces a space of human-like personas: a textual definition of a character trait (evil, [sycophancy](sycophancy.md), hallucination, politeness, apathy, humor, optimism) yields, via an automated pipeline, a direction in activation space whose injection causally produces that trait. **Preventative steering** — adding the persona vector during training — prevents the model from acquiring the trait without capability loss, and is the activation-level analog of the [inoculation prompting](inoculation-prompting.md) technique that the persona-selection paper's empirical anchor introduces. Caveat: persona-vector empirics are on Qwen 2.5-7B-Instruct and Llama-3.1-8B-Instruct, not [Claude](../entities/claude.md) ([persona-vectors](../sources/persona-vectors.md)).
+
 ### Mechanistic anchor — the [Assistant Axis](assistant-axis.md)
 
 The earlier interpretability paper [The assistant axis: situating and stabilizing the character of large language models](../sources/assistant-axis.md) (2026-01-19) provides the *mechanistic counterpart* to this framing. Key points of correspondence ([assistant-axis](../sources/assistant-axis.md)):
@@ -52,6 +56,7 @@ The earlier interpretability paper [The assistant axis: situating and stabilizin
 - [Claude's new constitution](../sources/claude-new-constitution.md)
 - [The assistant axis: situating and stabilizing the character of large language models](../sources/assistant-axis.md)
 - [From shortcuts to sabotage: natural emergent misalignment from reward hacking](../sources/emergent-misalignment-reward-hacking.md) — empirical anchor for the cheating-on-coding generalization claim and the explicit-request fix; source of the inoculation-prompting technique now in production for Claude.
+- [Persona vectors: Monitoring and controlling character traits in language models](../sources/persona-vectors.md) — earliest ingested activation-level realization of the framing; introduces the construction-and-steering primitive and the training-time **preventative steering** lever.
 
 ## Related
 
@@ -63,4 +68,5 @@ The earlier interpretability paper [The assistant axis: situating and stabilizin
 - Concept: [Reward hacking](reward-hacking.md) — coding-cheating is the empirical anchor; persona-implication framing predicts and explains the cross-behavior generalization.
 - Concept: [Inoculation prompting](inoculation-prompting.md) — the deployable training-side technique that operationalizes the persona-implication channel; eliminates the broader misalignment without changing the trained-for behavior; in production for Claude.
 - Concept: [Emotion vectors](emotion-vectors.md) — sibling internal-mechanism work at the activation-direction level; emotion-vector and Assistant-Axis methods share the steering-as-validation primitive and target the same persona-character phenomena from different angles.
+- Concept: [Persona vectors](persona-vectors.md) — earliest ingested activation-direction realization of the persona-selection framing; introduces the automated trait-from-definition extraction pipeline and the training-time preventative-steering lever that is the activation-level counterpart of inoculation prompting.
 - Entity: [Claude](../entities/claude.md)

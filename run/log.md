@@ -429,3 +429,12 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T10:22:30Z] step-3 | saved raw/2025-08-15-end-subset-conversations.md
 [2026-05-10T10:35:00Z] step-4 | wrote source page; created concepts/model-welfare.md; updated topics/alignment.md, entities/claude.md, index.md, wiki log
 [2026-05-10T10:35:30Z] step-5 | tasks.md updated
+[2026-05-10T10:36:00Z] step-6 | committed 2693cc8
+[2026-05-10T10:36:01Z] step-7 | done Claude Opus 4 and 4.1 can now end a rare subset of conversations
+
+[2026-05-10T10:28:20Z] step-0 | setup ok
+[2026-05-10T10:28:21Z] step-1 | picked 2025-08-01 Persona vectors: Monitoring and controlling character traits in language models
+[2026-05-10T10:28:22Z] step-2 | slug=persona-vectors
+[2026-05-10T10:29:30Z] step-3 | saved raw/2025-08-01-persona-vectors.md
+[2026-05-10T10:37:51Z] step-4 | wrote source page + concepts/persona-vectors.md; updated topics/interpretability.md, concepts/emotion-vectors.md, concepts/assistant-axis.md, concepts/persona-selection-model.md, concepts/inoculation-prompting.md, concepts/sycophancy.md, entities/anthropic-fellow-program.md, entities/claude.md, index.md, wiki log
+[2026-05-10T10:38:04Z] step-5 | tasks.md updated
