@@ -19,7 +19,7 @@ tags: [interpretability, sparse-autoencoders, sae-evals, transformer-circuits-th
 
 A five-section update from the Anthropic interpretability team. The first three sections — all by Chris Olah — sharpen the field's conceptual vocabulary (the next five open hurdles after superposition; what the Linear Representation Hypothesis should mean if it is to admit multidimensional features; "dark matter" as a name for the unresolvable-rare-features problem). Sections 4 and 5 are tooling/methodology pieces (a reproduction guide and proposed health-check for one-layer-transformer pivot tables; a Claude-as-relevance-judge dataset filter for measuring SAE feature **sensitivity**, complementing the specificity-only evaluations the team had been doing).
 
-With this paper the wiki gains its **new earliest ingested source overall** (2024-07-31), predating the prior earliest anchor — [Circuits Updates – August 2024](circuits-updates-august-2024.md) (2024-09-06) — by 37 days. The two updates are sibling Transformer Circuits posts from overlapping author rosters.
+This paper is the **wiki's second-earliest ingested source overall** (2024-07-31). The earliest is now [Circuits Updates – June 2024](circuits-updates-june-2024.md) (2024-06-28, Cunningham / Conerly), 33 days earlier — a short Transformer Circuits Update replicating L0/MSE-tradeoff claims for **Gated** and **TopK** SAE variants over standard L1 (the SAE-variant precursor of the August 2024 six-variant case study). The June, July, August, and September 2024 updates are sibling Transformer Circuits posts from overlapping author rosters.
 
 ## TL;DR
 

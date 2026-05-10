@@ -97,7 +97,7 @@ The agent (see [process_link.md](process_link.md)) picks the topmost `[ ]` entry
 - [x] 2024-10-01 | Interpretability | Circuits Updates – September 2024 | https://www.anthropic.com/research/circuits-updates-sept-2024
 - [x] 2024-09-06 | Interpretability | Circuits Updates – August 2024 | https://www.anthropic.com/research/circuits-updates-august-2024
 - [x] 2024-07-31 | Interpretability | Circuits Updates – July 2024 | https://www.anthropic.com/research/circuits-updates-july-2024
-- [ ] 2024-06-28 | Interpretability | Circuits Updates – June 2024 | https://www.anthropic.com/research/circuits-updates-june-2024
+- [x] 2024-06-28 | Interpretability | Circuits Updates – June 2024 | https://www.anthropic.com/research/circuits-updates-june-2024
 - [ ] 2024-06-17 | Alignment | Sycophancy to subterfuge: Investigating reward tampering in language models | https://www.anthropic.com/research/reward-tampering
 - [ ] 2024-06-13 | Interpretability | The engineering challenges of scaling interpretability | https://www.anthropic.com/research/engineering-challenges-interpretability
 - [ ] 2024-06-08 | Alignment | Claude's Character | https://www.anthropic.com/research/claude-character

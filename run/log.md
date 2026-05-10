@@ -708,3 +708,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T16:02:00Z] step-3 | saved raw/2024-07-31-circuits-updates-july-2024.md
 [2026-05-10T16:35:00Z] step-4 | wrote source page + new concept (linear-representation-hypothesis); updated concepts/sparse-autoencoders.md, concepts/sae-evals.md, topics/interpretability.md, index.md, wiki log
 [2026-05-10T16:35:30Z] step-5 | tasks.md updated
+[2026-05-10T16:36:00Z] step-6 | committed 5ea082a
+[2026-05-10T16:36:01Z] step-7 | done Circuits Updates – July 2024
+[2026-05-10T16:13:38Z] step-0 | setup ok
+[2026-05-10T16:13:40Z] step-1 | picked 2024-06-28 Circuits Updates – June 2024
+[2026-05-10T16:13:41Z] step-2 | slug=circuits-updates-june-2024
+[2026-05-10T16:18:00Z] step-3 | saved raw/2024-06-28-circuits-updates-june-2024.md
+[2026-05-10T16:32:00Z] step-4 | wrote source page; updated concepts/sparse-autoencoders.md, concepts/sae-evals.md, topics/interpretability.md, sources/circuits-updates-july-2024.md, sources/circuits-updates-august-2024.md, index.md (re-anchored as wiki earliest-overall + earliest SAE-related), wiki log
+[2026-05-10T16:32:30Z] step-5 | tasks.md updated
