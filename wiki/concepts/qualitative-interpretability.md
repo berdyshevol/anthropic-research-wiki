@@ -4,7 +4,7 @@ title: Qualitative interpretability (research taste)
 slug: qualitative-interpretability
 created: 2026-05-10
 updated: 2026-05-10
-sources: [transformer-circuits]
+sources: [transformer-circuits, interpretability-dreams]
 tags: [interpretability, methodology, epistemics]
 ---
 
@@ -103,8 +103,13 @@ confirmed against the source and are NOT asserted here. See the raw clip
 ([raw](../../raw/2024-03-08-transformer-circuits.md)) for the explicit
 confirmed-vs-unconfirmed split.
 
+## Earlier articulation by the same author (manifesto-side predecessor)
+
+The **epistemic-foundation framing** in [Interpretability Dreams](../sources/interpretability-dreams.md) (Chris Olah, 2023-05-24, ~9.5 months earlier) is the **manifesto-side predecessor** of the qualitative-research stance: same author, paired methodological commitments. The earlier essay's Section 1 argues that **microscopic bottom-up circuit work provides an epistemic foundation** that whole-model top-down characterization cannot — "circuits could act as a kind of epistemic foundation for interpretability"; "statements about circuits are much smaller in scope than overall model behavior" — explicitly because top-down hypothesis testing in complex systems is vulnerable to finding illusory supporting evidence ([interpretability-dreams](../sources/interpretability-dreams.md)). The 2024 essay then re-articulates the same posture at the methods/posture level — **treat qualitative results as first-class in an early-stage field** — making the qualitative-research stance the methods-posture-side restatement of the earlier epistemic-foundation stance. Same author, same commitment to bottom-up rigor over top-down claim-fitting; the [Reflections on Qualitative Research](../sources/transformer-circuits.md) essay is the operating principle, [Interpretability Dreams](../sources/interpretability-dreams.md) the manifesto.
+
 ## Sources
 
+- [Interpretability Dreams](../sources/interpretability-dreams.md) (2023-05-24, Chris Olah) — manifesto-side predecessor; Section 1 ("An Epistemic Foundation") articulates the bottom-up-rigor-over-top-down-claim-fitting stance the qualitative-research essay re-articulates at the methods/posture level ~9.5 months later. Same author.
 - [Reflections on Qualitative Research](../sources/transformer-circuits.md) (2024-03-08,
   Olah & Jermyn) — founding source.
 

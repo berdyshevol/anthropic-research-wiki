@@ -122,7 +122,7 @@ The agent (see [process_link.md](process_link.md)) picks the topmost `[ ]` entry
 - [x] 2023-07-18 | Alignment | Question Decomposition Improves the Faithfulness of Model-Generated Reasoning | https://www.anthropic.com/research/question-decomposition-improves-the-faithfulness-of-model-generated-reasoning
 - [x] 2023-06-29 | Societal Impacts | Towards Measuring the Representation of Subjective Global Opinions in Language Models | https://www.anthropic.com/research/towards-measuring-the-representation-of-subjective-global-opinions-in-language-models
 - [x] 2023-05-24 | Interpretability | Circuits Updates — May 2023 | https://www.anthropic.com/research/circuits-updates-may-2023
-- [ ] 2023-05-24 | Interpretability | Interpretability Dreams | https://www.anthropic.com/research/interpretability-dreams
+- [x] 2023-05-24 | Interpretability | Interpretability Dreams | https://www.anthropic.com/research/interpretability-dreams
 - [ ] 2023-05-04 | Interpretability | Distributed Representations: Composition & Superposition | https://www.anthropic.com/research/distributed-representations-composition-superposition
 - [ ] 2023-03-16 | Interpretability | Privileged Bases in the Transformer Residual Stream | https://www.anthropic.com/research/privileged-bases-in-the-transformer-residual-stream
 - [ ] 2023-02-15 | Societal Impacts | The Capacity for Moral Self-Correction in Large Language Models | https://www.anthropic.com/research/the-capacity-for-moral-self-correction-in-large-language-models
