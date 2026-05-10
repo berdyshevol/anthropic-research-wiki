@@ -851,3 +851,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T19:44:33Z] step-3 | saved raw/2023-10-05-decomposing-language-models-into-understandable-components.md
 [2026-05-10T19:53:23Z] step-4 | wrote source page; updated concepts/sparse-autoencoders.md (re-anchored as new earliest SAE source AND new earliest source overall), topics/interpretability.md (re-anchored as new earliest interpretability-topic source AND new earliest source overall), index.md (re-anchored Interpretability + Policy topic blurbs, demoted Collective Constitutional AI / Sycophancy / Specific-vs-General source entries, new source entry at chronological floor, updated Sparse autoencoders concept entry), wiki/log.md
 [2026-05-10T19:53:48Z] step-5 | tasks.md updated
+[2026-05-10T19:53:59Z] step-6 | committed 3e89346
+[2026-05-10T19:54:00Z] step-7 | done Decomposing Language Models Into Understandable Components
+[2026-05-10T19:54:44Z] step-0 | setup ok
+[2026-05-10T19:54:44Z] step-1 | picked 2023-10-05 Towards Monosemanticity: Decomposing Language Models With Dictionary Learning
+[2026-05-10T19:54:44Z] step-2 | slug=towards-monosemanticity-decomposing-language-models-with-dictionary-learning
+[2026-05-10T19:57:00Z] step-3 | saved raw/2023-10-05-towards-monosemanticity-decomposing-language-models-with-dictionary-learning.md
+[2026-05-10T20:10:00Z] step-4 | wrote source page + co-earliest-pair re-anchor; updated sources/decomposing-language-models-into-understandable-components.md (frontmatter sources + Connections link), concepts/sparse-autoencoders.md (frontmatter sources + opening paragraph re-anchored as co-earliest pair + new Sources-list entry + April-2024 demotion), topics/interpretability.md (frontmatter sources + Where-Anthropic's-thinking-stands co-earliest re-anchor + new Sources-contributing entry + pending-ingest line cleared), index.md (Interpretability blurb pending-ingest line cleared + Sparse-autoencoders concept entry co-earliest re-anchor + new Sources-list entry at chronological floor + announcement-sibling entry demoted), wiki/log.md
+[2026-05-10T20:00:50Z] step-5 | tasks.md updated

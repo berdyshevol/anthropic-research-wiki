@@ -114,7 +114,7 @@ The agent (see [process_link.md](process_link.md)) picks the topmost `[ ]` entry
 - [x] 2023-10-23 | Alignment | Towards Understanding Sycophancy in Language Models | https://www.anthropic.com/research/towards-understanding-sycophancy-in-language-models
 - [x] 2023-10-17 | Policy | Collective Constitutional AI: Aligning a Language Model with Public Input | https://www.anthropic.com/research/collective-constitutional-ai-aligning-a-language-model-with-public-input
 - [x] 2023-10-05 | Interpretability | Decomposing Language Models Into Understandable Components | https://www.anthropic.com/research/decomposing-language-models-into-understandable-components
-- [ ] 2023-10-05 | Interpretability | Towards Monosemanticity: Decomposing Language Models With Dictionary Learning | https://www.anthropic.com/research/towards-monosemanticity-decomposing-language-models-with-dictionary-learning
+- [x] 2023-10-05 | Interpretability | Towards Monosemanticity: Decomposing Language Models With Dictionary Learning | https://www.anthropic.com/research/towards-monosemanticity-decomposing-language-models-with-dictionary-learning
 - [ ] 2023-10-04 | Policy | Challenges in evaluating AI systems | https://www.anthropic.com/research/evaluating-ai-systems
 - [ ] 2023-08-08 | Alignment | Tracing Model Outputs to the Training Data | https://www.anthropic.com/research/influence-functions
 - [ ] 2023-08-08 | Alignment | Studying Large Language Model Generalization with Influence Functions | https://www.anthropic.com/research/studying-large-language-model-generalization-with-influence-functions

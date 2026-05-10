@@ -9,7 +9,7 @@ published: 2023-10-05
 fetched: 2026-05-10
 category: Interpretability
 authors: not listed
-sources: [decomposing-language-models-into-understandable-components]
+sources: [decomposing-language-models-into-understandable-components, towards-monosemanticity-decomposing-language-models-with-dictionary-learning]
 tags: [interpretability, sparse-autoencoders, dictionary-learning, monosemanticity, features]
 ---
 
@@ -54,7 +54,7 @@ Anthropic's public-facing announcement of the *Towards Monosemanticity: Decompos
 
 ## Connections
 
-- **Direct companion technical paper:** *Towards Monosemanticity: Decomposing Language Models With Dictionary Learning* — same publication date (2023-10-05); the technical write-up of the same result. Hosted on transformer-circuits.pub. (Will be ingested as a separate task — line 117 of [tasks.md](../../run/tasks.md).)
+- **Direct companion technical paper:** [Towards Monosemanticity: Decomposing Language Models With Dictionary Learning](towards-monosemanticity-decomposing-language-models-with-dictionary-learning.md) — same publication date (2023-10-05); the technical write-up of the same result. Hosted on transformer-circuits.pub. Now ingested as a co-earliest same-date sibling source.
 - **Methodological successor — recipe:** [Circuits Updates – April 2024](circuits-updates-april-2024.md) Section 3 (post-*Towards Monosemanticity* SAE training recipe — unconstrained decoder L2 norm + decoder-L2-weighted L1 penalty named by the team as "the most important change we made from Towards Monosemanticity"; tied init; dataset-norm rescaling; ~200k-step Adam; <1% dead features; scales to single-digit-millions of features). The April update names *Towards Monosemanticity* as its predecessor — this article is the public-facing companion to that predecessor.
 - **Methodological successor — causal validation:** [Circuits Updates – April 2024](circuits-updates-april-2024.md) Section 4 (the elaborated **ablate-and-amplify** protocol with magnitude-matched random controls and the residual-error pathological-reconstruction connection) is the methodological refinement of the intervention primitive this article introduces.
 - **In-Claude scaling successor:** [Mapping the Mind of a Large Language Model](mapping-mind-language-model.md) (2024-05-21) — the *Scaling Monosemanticity* result on Claude 3 Sonnet; **millions** of features extracted from the middle-layer residual stream, validated causally by [feature steering](../concepts/feature-steering.md). The wiki's earliest ingested **in-Claude SAE deployment** of any kind (this article's experiments are not on Claude — they are on a small toy transformer).
