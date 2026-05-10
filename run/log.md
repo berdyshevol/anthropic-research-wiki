@@ -724,3 +724,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T16:26:00Z] step-3 | saved raw/2024-06-17-reward-tampering.md
 [2026-05-10T16:35:00Z] step-4 | wrote source page + new reward-tampering concept page; updated reward-hacking, sycophancy, alignment-faking concepts, topics/alignment.md, index.md, wiki log
 [2026-05-10T16:35:30Z] step-5 | tasks.md updated
+[2026-05-10T16:36:00Z] step-6 | committed 4dec3b7
+[2026-05-10T16:36:01Z] step-7 | done Sycophancy to subterfuge: Investigating reward tampering in language models
+[2026-05-10T16:35:00Z] step-0 | setup ok
+[2026-05-10T16:35:01Z] step-1 | picked 2024-06-13 The engineering challenges of scaling interpretability
+[2026-05-10T16:35:02Z] step-2 | slug=engineering-challenges-interpretability
+[2026-05-10T16:38:00Z] step-3 | saved raw/2024-06-13-engineering-challenges-interpretability.md
+[2026-05-10T16:50:00Z] step-4 | wrote source page; updated topics/interpretability.md (re-anchored as wiki earliest), concepts/sparse-autoencoders.md (engineering-side citation), index.md (new source entry + re-anchored reward-tampering + circuits-updates-june-2024), wiki log
+[2026-05-10T16:50:30Z] step-5 | tasks.md updated
