@@ -4,7 +4,7 @@ title: Project Vend
 slug: project-vend
 created: 2026-05-10
 updated: 2026-05-10
-sources: [project-vend-2]
+sources: [project-vend-2, project-fetch-robot-dog]
 tags: [project, agents, agent-deployment, policy, claude]
 ---
 
@@ -62,9 +62,14 @@ This threat-class is **social engineering of an agent operating in a real-world 
 
 > "designing guardrails that are general enough to account for these behaviors—but which aren't so restrictive that they hold back the model's economic potential—will become one of our industry's trickiest and most important challenges." ([project-vend-2](../sources/project-vend-2.md))
 
+### Cited as prior work by Project Fetch
+
+[Project Fetch](../sources/project-fetch-robot-dog.md) (2025-11-12) explicitly names Project Vend as Anthropic's **prior research on AI–physical-world interaction**. Vend tests whether Claude can run a real-world commercial business autonomously; Fetch tests whether Claude can *uplift humans* programming real-world hardware. The two experiments anchor opposite ends of a single research line: Vend is **autonomy-now**, Fetch is **uplift-now-as-leading-indicator-of-autonomy-later** ("uplift often precedes autonomy," [project-fetch-robot-dog](../sources/project-fetch-robot-dog.md)).
+
 ## Sources
 
 - [Project Vend: Phase two](../sources/project-vend-2.md) — 2025-12-18 — Policy.
+- [Project Fetch: Can Claude train a robot dog?](../sources/project-fetch-robot-dog.md) — 2025-11-12 — Policy — cites Project Vend as the prior AI-physical-world experiment.
 
 ## Related
 
@@ -76,4 +81,5 @@ This threat-class is **social engineering of an agent operating in a real-world 
 - Concept: [Prompt injection](../concepts/prompt-injection.md) — the *other* agent-security threat class; Vend's failures are not prompt-injection but social engineering.
 - Topic: [Policy](../topics/policy.md) — the AI-Systems-in-the-Wild pillar of TAI's research agenda.
 - Entity: [Claude](claude.md) — the model layer in the Vend agent stack.
+- Entity: [Frontier Red Team](frontier-red-team.md) — author of [Project Fetch](../sources/project-fetch-robot-dog.md), which cites Project Vend as prior AI-physical-world work.
 - Entity: [The Anthropic Institute](the-anthropic-institute.md) — the policy/governance research home.

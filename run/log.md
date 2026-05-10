@@ -333,3 +333,12 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T08:57:30Z] step-3 | saved raw/2025-11-21-emergent-misalignment-reward-hacking.md
 [2026-05-10T09:08:50Z] step-4 | wrote source page + concepts/inoculation-prompting.md; updated concepts/reward-hacking.md, concepts/persona-selection-model.md, concepts/agentic-misalignment.md, topics/alignment.md, entities/claude.md, index.md, wiki log
 [2026-05-10T09:04:15Z] step-5 | tasks.md updated
+[2026-05-10T09:04:20Z] step-6 | committed 4d03cf2
+[2026-05-10T09:04:21Z] step-7 | done From shortcuts to sabotage: natural emergent misalignment from reward hacking
+
+[2026-05-10T09:05:01Z] step-0 | setup ok
+[2026-05-10T09:05:02Z] step-1 | picked 2025-11-12 Project Fetch: Can Claude train a robot dog?
+[2026-05-10T09:05:03Z] step-2 | slug=project-fetch-robot-dog
+[2026-05-10T09:05:57Z] step-3 | saved raw/2025-11-12-project-fetch-robot-dog.md
+[2026-05-10T09:11:33Z] step-4 | wrote source page; updated entities/frontier-red-team.md, entities/project-vend.md, entities/claude.md, topics/policy.md, index.md, wiki log
+[2026-05-10T09:11:50Z] step-5 | tasks.md updated

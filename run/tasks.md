@@ -54,7 +54,7 @@ The agent (see [process_link.md](process_link.md)) picks the topmost `[ ]` entry
 - [x] 2025-11-25 | Economic Research | Estimating AI productivity gains from Claude conversations | https://www.anthropic.com/research/estimating-productivity-gains
 - [x] 2025-11-24 | Product | Mitigating the risk of prompt injections in browser use | https://www.anthropic.com/research/prompt-injection-defenses
 - [x] 2025-11-21 | Alignment | From shortcuts to sabotage: natural emergent misalignment from reward hacking | https://www.anthropic.com/research/emergent-misalignment-reward-hacking
-- [ ] 2025-11-12 | Policy | Project Fetch: Can Claude train a robot dog? | https://www.anthropic.com/research/project-fetch-robot-dog
+- [x] 2025-11-12 | Policy | Project Fetch: Can Claude train a robot dog? | https://www.anthropic.com/research/project-fetch-robot-dog
 - [ ] 2025-11-04 | Alignment | Commitments on model deprecation and preservation | https://www.anthropic.com/research/deprecation-commitments
 - [ ] 2025-10-29 | Interpretability | Signs of introspection in large language models | https://www.anthropic.com/research/introspection
 - [ ] 2025-10-14 | Policy | Preparing for AI's economic impact: exploring policy responses | https://www.anthropic.com/research/economic-policy-responses

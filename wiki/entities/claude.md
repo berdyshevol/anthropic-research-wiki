@@ -4,7 +4,7 @@ title: Claude
 slug: claude
 created: 2026-05-09
 updated: 2026-05-10
-sources: [teaching-claude-why, natural-language-autoencoders, donating-open-source-petri, claude-personal-guidance, biomysterybench, project-deal, economic-index-survey-announcement, 81k-economics, automated-alignment-researchers, trustworthy-agents, emotion-concepts-function, how-australia-uses-claude, economic-index-march-2026-report, introducing-anthropic-science, long-running-claude, vibe-physics, 81k-interviews, mozilla-firefox-security, labor-market-impacts, deprecation-updates-opus-3, persona-selection-model, ai-fluency-index, measuring-agent-autonomy, india-brief-economic-index, ai-assistance-coding-skills, claude-new-constitution, anthropic-economic-index-january-2026-report, next-generation-constitutional-classifiers, bloom, project-vend-2, anthropic-interviewer, how-ai-is-transforming-work-at-anthropic, estimating-productivity-gains, prompt-injection-defenses, emergent-misalignment-reward-hacking]
+sources: [teaching-claude-why, natural-language-autoencoders, donating-open-source-petri, claude-personal-guidance, biomysterybench, project-deal, economic-index-survey-announcement, 81k-economics, automated-alignment-researchers, trustworthy-agents, emotion-concepts-function, how-australia-uses-claude, economic-index-march-2026-report, introducing-anthropic-science, long-running-claude, vibe-physics, 81k-interviews, mozilla-firefox-security, labor-market-impacts, deprecation-updates-opus-3, persona-selection-model, ai-fluency-index, measuring-agent-autonomy, india-brief-economic-index, ai-assistance-coding-skills, claude-new-constitution, anthropic-economic-index-january-2026-report, next-generation-constitutional-classifiers, bloom, project-vend-2, anthropic-interviewer, how-ai-is-transforming-work-at-anthropic, estimating-productivity-gains, prompt-injection-defenses, emergent-misalignment-reward-hacking, project-fetch-robot-dog]
 tags: [product, model-family]
 ---
 
@@ -96,6 +96,11 @@ The following Claude models are explicitly named in sources tracked here:
 - **Exploitation lags discovery.** Across "several hundred" exploitation attempts and **"$4,000 in API credits,"** Opus 4.6 produced working exploits in **only two cases**, and only with browser security features partially removed in the test harness — sandbox protections would have mitigated the exploits in production. Anthropic frames this as a current defender's advantage ("we urge developers to take advantage of this window") that is "unlikely…to last very long" ([mozilla-firefox-security](../sources/mozilla-firefox-security.md)). See [AI vulnerability research](../concepts/ai-vulnerability-research.md).
 - **Forward-looking commitment.** "If and when future language models break through this exploitation barrier, we will need to consider additional safeguards or other actions to prevent our models from being misused by malicious actors" ([mozilla-firefox-security](../sources/mozilla-firefox-security.md)).
 
+### Robotics / physical-world uplift
+
+- **First ingested robotics-domain uplift study.** [Project Fetch](../sources/project-fetch-robot-dog.md) (2025-11-12), run by the [Frontier Red Team](frontier-red-team.md), randomly assigned eight Anthropic researchers with minimal robotics expertise to Team Claude (Claude + [Claude Code](claude.md) allowed) vs. Team Claude-less and ran them across three escalating phases — manufacturer controllers → custom code with sensor integration → fully autonomous ball detection and retrieval — over a single warehouse day with **quadruped robots** (video + lidar). Headline outcomes: Team Claude completed **7/8 tasks vs. 6/8** for Team Claude-less, finished shared tasks in **about half the time**, wrote **~9× more code**, and approached (but did not reach) fully autonomous ball retrieval. Team Claude-less expressed **negative emotion at double the rate** (**p = 0.0017, d = 2.16**) and asked **44% more questions**; net emotional expression difference was not significant (p = 0.2703). Subtask heterogeneity was real — Team Claude-less was *faster* on writing control programs once connected and on robot **localization** algorithms — and the robot was "initially flummoxed" when the green ball was placed on green grass, an explicitly-named real-world objective-misspecification analog ([project-fetch-robot-dog](../sources/project-fetch-robot-dog.md)).
+- **Policy framing — "uplift often precedes autonomy."** Anthropic ties the uplift evidence directly to monitoring **autonomous AI R&D** thresholds under the **Responsible Scaling Policy**, naming robotics as a domain where uplift evidence may precede an abrupt autonomy improvement ([project-fetch-robot-dog](../sources/project-fetch-robot-dog.md)).
+
 ## Sources
 
 - [Teaching Claude why](../sources/teaching-claude-why.md)
@@ -133,6 +138,7 @@ The following Claude models are explicitly named in sources tracked here:
 - [Estimating AI productivity gains from Claude conversations](../sources/estimating-productivity-gains.md)
 - [Mitigating the risk of prompt injections in browser use](../sources/prompt-injection-defenses.md)
 - [From shortcuts to sabotage: natural emergent misalignment from reward hacking](../sources/emergent-misalignment-reward-hacking.md)
+- [Project Fetch: Can Claude train a robot dog?](../sources/project-fetch-robot-dog.md)
 
 ## Related
 
