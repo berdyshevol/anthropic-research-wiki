@@ -4,7 +4,7 @@ title: Constitutional AI
 slug: constitutional-ai
 created: 2026-05-10
 updated: 2026-05-10
-sources: [specific-versus-general-principles-for-constitutional-ai, claude-character, claude-new-constitution, constitutional-classifiers, next-generation-constitutional-classifiers]
+sources: [collective-constitutional-ai-aligning-a-language-model-with-public-input, specific-versus-general-principles-for-constitutional-ai, claude-character, claude-new-constitution, constitutional-classifiers, next-generation-constitutional-classifiers]
 tags: [alignment, training-method, rlaif]
 ---
 
@@ -20,7 +20,7 @@ Constitutional AI is **distinct from [Claude's Constitution](claude-constitution
 
 ### Origin and scope
 
-- The training method was introduced in the 2022 Anthropic paper *Constitutional AI: Harmlessness from AI Feedback* (Bai et al., arXiv 2212.08073). The wiki's earliest **ingested** source on the method is [Specific versus General Principles for Constitutional AI](../sources/specific-versus-general-principles-for-constitutional-ai.md) (2023-10-24, Kundu, Bai, Kadavath et al.), the first ingested empirical study of *constitution-content design* within the method.
+- The training method was introduced in the 2022 Anthropic paper *Constitutional AI: Harmlessness from AI Feedback* (Bai et al., arXiv 2212.08073). The wiki's earliest **ingested** source in the lineage is now [Collective Constitutional AI: Aligning a Language Model with Public Input](../sources/collective-constitutional-ai-aligning-a-language-model-with-public-input.md) (2023-10-17, Ganguli / Huang / Lovitt / Siddarth / Liao / Durmus — Anthropic × [Collective Intelligence Project](../entities/collective-intelligence-project.md)), the wiki's first ingested **authorial-source-axis** variation on the method (constitution content sourced from a public deliberation of ~1,000 representative U.S. adults on **Polis** rather than from Anthropic staff). The next-earliest ingested source is [Specific versus General Principles for Constitutional AI](../sources/specific-versus-general-principles-for-constitutional-ai.md) (2023-10-24, Kundu, Bai, Kadavath et al., **7 days later**), the wiki's first ingested empirical study of *constitution-content design* on the **general-vs-specific axis** with authorial source held fixed. The two papers are the wiki's only ingested empirical studies of constitution-content design within Constitutional AI.
 - The 2023-10-24 paper situates Constitutional AI against RLHF: human feedback "can prevent overtly harmful utterances in conversational models, but may not automatically mitigate subtle problematic behaviors such as a stated desire for self-preservation or power." Constitutional AI is shown to suppress those subtle behaviors ([specific-versus-general-principles-for-constitutional-ai](../sources/specific-versus-general-principles-for-constitutional-ai.md)).
 
 ### Specific versus general principles
@@ -31,6 +31,10 @@ The 2023-10-24 paper is the founding study of the **general-vs-specific trade-of
 - The generalization-from-one-principle result is **scale-dependent**; the abstract reports it for "the largest dialogue models."
 - More detailed constitutions retain an advantage on **fine-grained** control of specific harm categories.
 - The paper's recommended takeaway is **hybrid**: "both general and specific principles have value for steering AI safely."
+
+### Authorial-source variation (public deliberation)
+
+The [Collective Constitutional AI](collective-constitutional-ai.md) paper varies the **authorial source** of the constitution. A public deliberation on the **Polis** platform (~1,000 representative U.S. adults, 21 seed statements, 1,127 contributed statements, 38,252 votes) produced a constitution that overlapped Anthropic's internal constitution on roughly **50%** of concepts; the public constitution placed greater weight on balanced information, accessibility for people with disabilities, and the promotion of desired behaviors over the prevention of undesired ones. A [Claude](../entities/claude.md) Instant–sized "Public" model trained against the public constitution matched a "Standard" Anthropic-constitution control on **MMLU, GSM8K**, and Elo helpfulness/harmlessness, but scored **lower bias on all nine BBQ social dimensions** (largest gaps on Disability Status and Physical Appearance); both models showed a Liberal slant on **OpinionQA** ([collective-constitutional-ai-aligning-a-language-model-with-public-input](../sources/collective-constitutional-ai-aligning-a-language-model-with-public-input.md)). This is the wiki's first ingested empirical demonstration that **constitution content is a deployable bias-mitigation lever** within Constitutional AI, predating activation-side bias interventions like [Evaluating feature steering](../sources/evaluating-feature-steering.md) by ~1 year.
 
 ### Reused as a synthetic-data substrate
 
@@ -54,7 +58,8 @@ The 2026-01-22 constitution shifts from "a list of standalone principles" to **e
 
 ## Sources
 
-- [Specific versus General Principles for Constitutional AI](../sources/specific-versus-general-principles-for-constitutional-ai.md) — 2023-10-24 — founding ingested empirical study of constitution-content design within the Constitutional AI method.
+- [Collective Constitutional AI: Aligning a Language Model with Public Input](../sources/collective-constitutional-ai-aligning-a-language-model-with-public-input.md) — 2023-10-17 — **wiki's new earliest ingested source in the Constitutional AI lineage**; authorial-source-axis variation (public deliberation via Polis, ~1,000 U.S. adults, Anthropic × Collective Intelligence Project); Public-model trained on the public constitution shows lower BBQ bias on all nine dimensions vs. an Anthropic-internal-constitution control, with capability and HH parity.
+- [Specific versus General Principles for Constitutional AI](../sources/specific-versus-general-principles-for-constitutional-ai.md) — 2023-10-24 — next-earliest ingested anchor (7 days later); founding ingested empirical study of constitution-content design on the **general-vs-specific axis** within the Constitutional AI method.
 - [Claude's Character](../sources/claude-character.md) — 2024-06-08 — Constitutional-AI variant pipeline reused for trait installation in [character training](character-training.md).
 - [Constitutional Classifiers: Defending against universal jailbreaks](../sources/constitutional-classifiers.md) — 2025-02-03 — same natural-language-rules-as-synthetic-data-substrate pattern applied to runtime classifiers.
 - [Next-generation Constitutional Classifiers: More efficient protection against universal jailbreaks](../sources/next-generation-constitutional-classifiers.md) — 2026-01-09 — second-generation runtime classifier system.
@@ -63,6 +68,7 @@ The 2026-01-22 constitution shifts from "a list of standalone principles" to **e
 ## Related
 
 - Concept: [Claude's Constitution](claude-constitution.md) — the *content* of the values document, distinct from the *method* described on this page.
+- Concept: [Collective Constitutional AI](collective-constitutional-ai.md) — the authorial-source-axis variation that sources constitution content from a public deliberation.
 - Concept: [Character training](character-training.md) — the Constitutional-AI variant pipeline applied to trait installation.
 - Concept: [Constitutional Classifiers](constitutional-classifiers.md) — the runtime-classifier line built on the same substrate.
 - Concept: [Inoculation prompting](inoculation-prompting.md) — the deployable training-side persona lever; complementary intervention introduced later.

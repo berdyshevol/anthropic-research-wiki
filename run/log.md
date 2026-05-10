@@ -835,3 +835,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T19:26:20Z] step-3 | saved raw/2023-10-23-towards-understanding-sycophancy-in-language-models.md
 [2026-05-10T19:32:34Z] step-4 | wrote source page; updated concepts/sycophancy.md, topics/alignment.md, index.md, wiki/log.md
 [2026-05-10T19:32:34Z] step-5 | tasks.md updated
+[2026-05-10T19:32:34Z] step-6 | committed b71a6c5
+[2026-05-10T19:32:34Z] step-7 | done Towards Understanding Sycophancy in Language Models
+[2026-05-10T19:33:55Z] step-0 | setup ok
+[2026-05-10T19:33:56Z] step-1 | picked 2023-10-17 Collective Constitutional AI: Aligning a Language Model with Public Input
+[2026-05-10T19:33:57Z] step-2 | slug=collective-constitutional-ai-aligning-a-language-model-with-public-input
+[2026-05-10T19:35:30Z] step-3 | saved raw/2023-10-17-collective-constitutional-ai-aligning-a-language-model-with-public-input.md
+[2026-05-10T19:55:00Z] step-4 | wrote source page + new concept + new entity; updated topics/policy.md, concepts/constitutional-ai.md, concepts/claude-constitution.md, index.md, wiki log
+[2026-05-10T19:55:30Z] step-5 | tasks.md updated
