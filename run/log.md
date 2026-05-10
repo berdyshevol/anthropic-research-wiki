@@ -883,3 +883,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T20:28:55Z] step-3 | saved raw/2023-08-08-studying-large-language-model-generalization-with-influence-functions.md
 [2026-05-10T20:35:43Z] step-4 | wrote source page (paper companion to same-date blog post sources/influence-functions.md); co-earliest pair re-anchor; updated concepts/influence-functions.md (frontmatter + EK-FAC + order-of-key-phrases + Sources blog-vs-paper split), sources/influence-functions.md (frontmatter + TL;DR co-earliest re-anchor + Connections same-date-paper-companion-now-ingested replacement), topics/alignment.md (frontmatter + Where-thinking-stands co-earliest pair re-anchor + Sources contributing new paper entry + existing blog entry edit), index.md (Sources list co-earliest pair + new paper sibling entry + Influence functions concept blurb update), wiki/log.md
 [2026-05-10T20:36:10Z] step-5 | tasks.md updated
+[2026-05-10T20:36:25Z] step-6 | committed 50875e6
+[2026-05-10T20:36:34Z] step-7 | done Studying Large Language Model Generalization with Influence Functions
+[2026-05-10T20:40:00Z] step-0 | setup ok
+[2026-05-10T20:40:05Z] step-1 | picked 2023-07-18 Measuring Faithfulness in Chain-of-Thought Reasoning
+[2026-05-10T20:40:10Z] step-2 | slug=measuring-faithfulness-in-chain-of-thought-reasoning
+[2026-05-10T20:42:30Z] step-3 | saved raw/2023-07-18-measuring-faithfulness-in-chain-of-thought-reasoning.md
+[2026-05-10T20:55:00Z] step-4 | wrote source page + new chronological-floor re-anchor (new wiki-earliest source overall, predating 2023-08-08 influence-functions pair by 21 days); updated concepts/chain-of-thought-faithfulness.md (frontmatter sources + Founding-article section above announcement-side anchor + new Sources-list entry at floor + announcement-side anchor demoted), topics/alignment.md (frontmatter sources + Where-thinking-stands new-earliest insertion above 2023-08-08 pair + Chain-of-thought-as-a-monitoring-channel new-earliest re-anchor above announcement-side anchor), index.md (Alignment topic blurb re-anchored + 2023-08-08 pair demoted to co-second-earliest + new Sources-list entry at floor + Concepts-section CoT-faithfulness blurb prepended with founding-article anchor), wiki/log.md
+[2026-05-10T20:55:30Z] step-5 | tasks.md updated
