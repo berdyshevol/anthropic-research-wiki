@@ -4,6 +4,10 @@ Append-only chronological log of wiki maintenance. Most recent entries on top.
 
 Format: `## [YYYY-MM-DD] op | Title` followed by one or more bullet lines.
 
+## [2026-02-23] ingest | The persona selection model
+- Created: sources/persona-selection-model.md, concepts/persona-selection-model.md
+- Updated: topics/alignment.md (frontmatter sources, new "Theoretical framing: the persona selection model" section between scaling-research and internal-mechanisms, new sources entry, related concept), concepts/agentic-misalignment.md (frontmatter sources, new theoretical-framing bullet under What we know, new source listing, persona-selection-model in Related), concepts/reward-hacking.md (frontmatter sources, new "Generalization to broader misalignment" subsection ahead of Mechanism, new source listing, persona-selection-model in Related), entities/claude.md (frontmatter sources, new "Persona-implication generalization" bullet under Alignment training, new source listing, persona-selection-model in Related), index.md (new source in reverse-chron between deprecation-updates and labor-market-impacts ordering, new persona-selection-model concept alphabetically between observed-exposure and prompt-injection, refreshed Alignment topic one-liner)
+
 ## [2026-02-25] ingest | An update on our model deprecation commitments for Claude Opus 3
 - Created: sources/deprecation-updates-opus-3.md, concepts/model-deprecation.md
 - Updated: topics/alignment.md (frontmatter sources, new "Model lifecycle and welfare" section between scaling-research and tooling, new sources entry, new related concept), entities/claude.md (frontmatter sources, new Claude Opus 3 model entry under Model versions referenced, new source listing, model-deprecation in Related), index.md (new source in reverse-chron, new model-deprecation concept alphabetically, refreshed Alignment topic one-liner)

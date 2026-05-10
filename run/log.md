@@ -177,3 +177,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T06:16:37Z] step-3 | saved raw/2026-02-25-deprecation-updates-opus-3.md
 [2026-05-10T06:20:02Z] step-4 | wrote source page + concepts/model-deprecation.md; updated topics/alignment.md, entities/claude.md, index.md, wiki log
 [2026-05-10T06:20:18Z] step-5 | tasks.md updated
+[2026-05-10T06:20:30Z] step-6 | committed 0da1b55
+[2026-05-10T06:20:30Z] step-7 | done An update on our model deprecation commitments for Claude Opus 3
+[2026-05-10T06:21:10Z] step-0 | setup ok
+[2026-05-10T06:21:11Z] step-1 | picked 2026-02-23 The persona selection model
+[2026-05-10T06:21:12Z] step-2 | slug=persona-selection-model
+[2026-05-10T06:22:13Z] step-3 | saved raw/2026-02-23-persona-selection-model.md
+[2026-05-10T06:27:29Z] step-4 | wrote source page + concepts/persona-selection-model.md; updated topics/alignment.md, concepts/agentic-misalignment.md, concepts/reward-hacking.md, entities/claude.md, index.md, wiki log
+[2026-05-10T06:27:44Z] step-5 | tasks.md updated
