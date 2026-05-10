@@ -843,3 +843,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T19:35:30Z] step-3 | saved raw/2023-10-17-collective-constitutional-ai-aligning-a-language-model-with-public-input.md
 [2026-05-10T19:55:00Z] step-4 | wrote source page + new concept + new entity; updated topics/policy.md, concepts/constitutional-ai.md, concepts/claude-constitution.md, index.md, wiki log
 [2026-05-10T19:55:30Z] step-5 | tasks.md updated
+[2026-05-10T19:56:00Z] step-6 | committed 14a5868
+[2026-05-10T19:56:01Z] step-7 | done Collective Constitutional AI: Aligning a Language Model with Public Input
+[2026-05-10T19:43:24Z] step-0 | setup ok
+[2026-05-10T19:43:24Z] step-1 | picked 2023-10-05 Decomposing Language Models Into Understandable Components
+[2026-05-10T19:43:24Z] step-2 | slug=decomposing-language-models-into-understandable-components
+[2026-05-10T19:44:33Z] step-3 | saved raw/2023-10-05-decomposing-language-models-into-understandable-components.md
+[2026-05-10T19:53:23Z] step-4 | wrote source page; updated concepts/sparse-autoencoders.md (re-anchored as new earliest SAE source AND new earliest source overall), topics/interpretability.md (re-anchored as new earliest interpretability-topic source AND new earliest source overall), index.md (re-anchored Interpretability + Policy topic blurbs, demoted Collective Constitutional AI / Sycophancy / Specific-vs-General source entries, new source entry at chronological floor, updated Sparse autoencoders concept entry), wiki/log.md
+[2026-05-10T19:53:48Z] step-5 | tasks.md updated
