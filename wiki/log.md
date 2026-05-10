@@ -4,6 +4,10 @@ Append-only chronological log of wiki maintenance. Most recent entries on top.
 
 Format: `## [YYYY-MM-DD] op | Title` followed by one or more bullet lines.
 
+## [2026-05-10] ingest | Long-running Claude for scientific computing
+- Created: sources/long-running-claude.md, concepts/long-running-agents.md
+- Updated: topics/science.md (frontmatter sources, "workflow artifact" added to three-source narrative, new long-horizon-coding bullet under Where-Anthropic's-thinking-stands, new sources entry, two new entries under Related concepts), entities/claude.md (frontmatter sources, new "Long-horizon agentic scientific computing — CLAX" bullet under Scientific capability, new source listing, new long-running-agents in Related), concepts/agents.md (frontmatter sources, new multi-day-coding-for-science bullet under Empirical demonstrations, new source, long-running-agents in Related), sources/introducing-anthropic-science.md (Connections forward-reference resolved to long-running-claude), index.md (new source in reverse-chron, new long-running-agents concept, refreshed Science topic one-liner)
+
 ## [2026-05-10] ingest | Introducing our Science Blog
 - Created: sources/introducing-anthropic-science.md
 - Updated: topics/science.md (frontmatter sources, "framing artifact" framing in Where-Anthropic's-thinking-stands, new bullets on cognition framing and open institutional questions, new sources entry, new sycophancy under Related concepts), entities/claude.md (frontmatter sources, new "editorial framing of Claude-in-science" bullet under Scientific capability, new source listing), index.md (new source entry in reverse-chron position, refreshed Science topic one-liner)

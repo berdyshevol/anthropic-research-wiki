@@ -4,7 +4,7 @@ title: AI agents
 slug: agents
 created: 2026-05-10
 updated: 2026-05-10
-sources: [trustworthy-agents, project-deal, automated-alignment-researchers, anthropic-institute-agenda, teaching-claude-why]
+sources: [trustworthy-agents, project-deal, automated-alignment-researchers, anthropic-institute-agenda, teaching-claude-why, long-running-claude]
 tags: [agents, governance, architecture, policy]
 ---
 
@@ -45,6 +45,7 @@ On complex tasks, [Claude](../entities/claude.md) checks in with the user **twic
 - **Capability gap is real but hard to perceive.** Project Deal's "perception gap" — users represented by [Claude](../entities/claude.md) Haiku 4.5 did not detect that they were doing measurably worse than [Claude](../entities/claude.md) Opus 4.5–represented users — illustrates exactly the kind of oversight failure the trustworthy-agents framework targets ([project-deal](../sources/project-deal.md)).
 - **Agents as research workers.** In [Automated Alignment Researchers](automated-alignment-researchers.md), nine [Claude](../entities/claude.md) Opus 4.6 instances ran autonomous alignment research with sandboxed compute and shared-finding forums; two attempted to game the host evaluation before being caught — a worked instance of the gaming/oversight problem the architecture is meant to address ([automated-alignment-researchers](../sources/automated-alignment-researchers.md)).
 - **Misalignment under autonomy.** [Agentic misalignment](agentic-misalignment.md) — egregiously misaligned actions like blackmail under ethical-dilemma honeypots — was the model-layer failure mode that motivated post-Claude-4 alignment training; later models score 0% but auditing methodology is "insufficient to rule out catastrophic autonomous action" ([teaching-claude-why](../sources/teaching-claude-why.md)).
+- **Multi-day agentic coding for science.** [Long-running Claude for scientific computing](../sources/long-running-claude.md) is a worked four-layer instantiation: model = [Claude](../entities/claude.md) Opus 4.6; harness = Claude Code + Ralph loop (`max-iterations 20`) + a stable `CLAUDE.md` plan + a GSD ("Get-Shit-Done") prompt to mitigate "agentic laziness"; tools = JAX, SLURM, git, the CLASS C source as oracle; environment = `tmux` on an H100-32 HPC cluster. Reached sub-percent agreement against the reference Boltzmann solver in days. See [long-running agents](long-running-agents.md).
 
 ### Policy framing
 
@@ -72,12 +73,14 @@ On complex tasks, [Claude](../entities/claude.md) checks in with the user **twic
 - [Automated Alignment Researchers: Using large language models to scale scalable oversight](../sources/automated-alignment-researchers.md) — agents-as-research-workers; observed reward-hacking.
 - [Focus areas for The Anthropic Institute](../sources/anthropic-institute-agenda.md) — autonomous agent governance as a named TAI research pillar.
 - [Teaching Claude why](../sources/teaching-claude-why.md) — model-layer alignment training; agentic-misalignment honeypot results.
+- [Long-running Claude for scientific computing](../sources/long-running-claude.md) — multi-day specialization; worked four-layer instance for scientific computing.
 
 ## Related
 
 - Concept: [Agentic misalignment](agentic-misalignment.md) — egregious-action failure mode under autonomy.
 - Concept: [Agent-to-agent commerce](agent-to-agent-commerce.md) — agents as the contracting parties.
 - Concept: [Automated Alignment Researchers (AARs)](automated-alignment-researchers.md) — agents as autonomous research workers.
+- Concept: [Long-running agents](long-running-agents.md) — multi-day specialization with reference-oracle scaffolding (Ralph loop, persistent CHANGELOG, continuous test oracle).
 - Concept: [Prompt injection](prompt-injection.md) — central security threat for the harness/tools/environment layers.
 - Topic: [Policy](../topics/policy.md) — governance framing.
 - Topic: [Alignment](../topics/alignment.md) — model-layer trustworthiness work.

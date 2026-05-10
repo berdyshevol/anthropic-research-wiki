@@ -121,3 +121,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T05:28:00Z] step-3 | saved raw/2026-03-23-introducing-anthropic-science.md
 [2026-05-10T05:35:00Z] step-4 | wrote source page; updated topics/science.md, entities/claude.md, index.md, wiki log
 [2026-05-10T05:35:30Z] step-5 | tasks.md updated
+[2026-05-10T05:36:00Z] step-6 | committed 7f04037
+[2026-05-10T05:36:01Z] step-7 | done Introducing our Science Blog
+[2026-05-10T05:31:08Z] step-0 | setup ok
+[2026-05-10T05:31:09Z] step-1 | picked 2026-03-23 Long-running Claude for scientific computing
+[2026-05-10T05:31:10Z] step-2 | slug=long-running-claude
+[2026-05-10T05:33:30Z] step-3 | saved raw/2026-03-23-long-running-claude.md
+[2026-05-10T05:42:00Z] step-4 | wrote source page + 1 new concept; updated topics/science.md, entities/claude.md, concepts/agents.md, sources/introducing-anthropic-science.md, index.md, wiki log
+[2026-05-10T05:42:30Z] step-5 | tasks.md updated

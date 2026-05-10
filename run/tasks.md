@@ -29,7 +29,7 @@ The agent (see [process_link.md](process_link.md)) picks the topmost `[ ]` entry
 - [x] 2026-03-31 | Economic Research | How Australia Uses Claude: Findings from the Anthropic Economic Index | https://www.anthropic.com/research/how-australia-uses-claude
 - [x] 2026-03-24 | Economic Research | Anthropic Economic Index report: Learning curves | https://www.anthropic.com/research/economic-index-march-2026-report
 - [x] 2026-03-23 | Science | Introducing our Science Blog | https://www.anthropic.com/research/introducing-anthropic-science
-- [ ] 2026-03-23 | Science | Long-running Claude for scientific computing | https://www.anthropic.com/research/long-running-Claude
+- [x] 2026-03-23 | Science | Long-running Claude for scientific computing | https://www.anthropic.com/research/long-running-Claude
 - [ ] 2026-03-23 | Science | Vibe physics: The AI grad student | https://www.anthropic.com/research/vibe-physics
 - [ ] 2026-03-18 | Societal Impacts | What 81,000 people want from AI | https://www.anthropic.com/features/81k-interviews
 - [ ] 2026-03-13 | Interpretability | A "diff" tool for AI: Finding behavioral differences in new models | https://www.anthropic.com/research/diff-tool

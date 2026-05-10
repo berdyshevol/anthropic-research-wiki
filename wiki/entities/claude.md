@@ -4,7 +4,7 @@ title: Claude
 slug: claude
 created: 2026-05-09
 updated: 2026-05-10
-sources: [teaching-claude-why, natural-language-autoencoders, donating-open-source-petri, claude-personal-guidance, biomysterybench, project-deal, economic-index-survey-announcement, 81k-economics, automated-alignment-researchers, trustworthy-agents, emotion-concepts-function, how-australia-uses-claude, economic-index-march-2026-report, introducing-anthropic-science]
+sources: [teaching-claude-why, natural-language-autoencoders, donating-open-source-petri, claude-personal-guidance, biomysterybench, project-deal, economic-index-survey-announcement, 81k-economics, automated-alignment-researchers, trustworthy-agents, emotion-concepts-function, how-australia-uses-claude, economic-index-march-2026-report, introducing-anthropic-science, long-running-claude]
 tags: [product, model-family]
 ---
 
@@ -63,6 +63,7 @@ The following Claude models are explicitly named in sources tracked here:
 - **Reliability is uneven by difficulty.** On human-solvable problems Opus 4.6 reproduces its solution ≥4/5 times for 86% of problems; on human-difficult problems this drops to 44% — characterized as "brittle reasoning paths rather than reliably reproducible solutions" ([biomysterybench](../sources/biomysterybench.md)).
 - **Cross-lab corroboration.** Concurrent CompBioBench work (Genentech and Roche) reports Opus 4.6 = 81% overall and 69% on the hardest subset, broadly consistent with BioMysteryBench numbers ([biomysterybench](../sources/biomysterybench.md)).
 - **Anthropic's editorial framing of Claude-in-science.** The [Science Blog announcement](../sources/introducing-anthropic-science.md) positions Claude's scientific contribution as moving from computational tasks to "parts of *cognition*" while conceding the model is "in many ways, still in beta" — capable of superhuman work in some scientific workflows but also of hallucination, [sycophancy](../concepts/sycophancy.md), and brittle behavior on problems "a domain practitioner would find trivial." Names mathematics (new proofs), single-researcher computational analyses, and single-cell biology (functional gene relationships across millions of cells) as current-impact examples ([introducing-anthropic-science](../sources/introducing-anthropic-science.md)).
+- **Long-horizon agentic scientific computing — CLAX.** Claude **Opus 4.6**, driven by Claude Code inside `tmux` on an HPC cluster (48-hour SLURM jobs, H100-32 GPUs), autonomously implemented a differentiable cosmological Boltzmann solver in JAX over a few days, reaching **sub-percent agreement** against the reference **CLASS** C codebase (target: 0.1% — the level CLASS and CAMB typically agree to). The trajectory was clunky — initial test coverage was a single parameter point, and the agent burned hours on gauge-convention bugs "a cosmologist would spot instantly" — and the resulting solver is **not production-grade outside well-tested regimes**. Demonstrates that with explicit scaffolding (stable `CLAUDE.md` plan, persistent `CHANGELOG.md`, continuous test oracle, git coordination, Ralph-loop iteration wrapper at `max-iterations 20`, and a GSD prompt to mitigate "agentic laziness") a non-cosmologist can drive Opus 4.6 to a meaningful piece of cosmology software in days ([long-running-claude](../sources/long-running-claude.md)). See [long-running agents](../concepts/long-running-agents.md).
 
 ## Sources
 
@@ -80,6 +81,7 @@ The following Claude models are explicitly named in sources tracked here:
 - [Trustworthy agents in practice](../sources/trustworthy-agents.md)
 - [Emotion concepts and their function in a large language model](../sources/emotion-concepts-function.md)
 - [Introducing our Science Blog](../sources/introducing-anthropic-science.md)
+- [Long-running Claude for scientific computing](../sources/long-running-claude.md)
 
 ## Related
 
@@ -95,6 +97,7 @@ The following Claude models are explicitly named in sources tracked here:
 - Concept: [Automated Alignment Researchers](../concepts/automated-alignment-researchers.md)
 - Concept: [Weak-to-strong supervision](../concepts/weak-to-strong-supervision.md)
 - Concept: [AI agents](../concepts/agents.md)
+- Concept: [Long-running agents](../concepts/long-running-agents.md)
 - Concept: [Prompt injection](../concepts/prompt-injection.md)
 - Concept: [Emotion vectors](../concepts/emotion-vectors.md)
 - Concept: [Reward hacking](../concepts/reward-hacking.md)
