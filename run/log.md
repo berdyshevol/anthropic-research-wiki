@@ -244,3 +244,12 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T07:19:30Z] step-3 | saved raw/2026-01-19-assistant-axis.md
 [2026-05-10T07:25:00Z] step-4 | wrote source page + concepts/assistant-axis.md; updated topics/interpretability.md, concepts/persona-selection-model.md, concepts/emotion-vectors.md, entities/anthropic-fellow-program.md, sources/persona-selection-model.md, index.md, wiki log
 [2026-05-10T07:25:10Z] step-5 | tasks.md updated
+[2026-05-10T07:25:30Z] step-6 | committed 0038674
+[2026-05-10T07:25:31Z] step-7 | done The assistant axis: situating and stabilizing the character of large language models
+
+[2026-05-10T07:29:11Z] step-0 | setup ok
+[2026-05-10T07:29:12Z] step-1 | picked 2026-01-15 Anthropic Economic Index: New building blocks for understanding AI use
+[2026-05-10T07:29:13Z] step-2 | slug=anthropic-economic-index-january-2026-report
+[2026-05-10T07:32:03Z] step-3 | saved raw/2026-01-15-anthropic-economic-index-january-2026-report.md
+[2026-05-10T07:44:59Z] step-4 | wrote source page + concepts/economic-primitives.md; updated topics/economic-research.md, entities/anthropic-economic-index.md, entities/claude.md, concepts/anthropic-ai-usage-index.md, concepts/observed-exposure.md, concepts/learning-curves.md, sources/economic-index-march-2026-report.md, sources/how-australia-uses-claude.md, index.md, wiki log
+[2026-05-10T07:45:15Z] step-5 | tasks.md updated

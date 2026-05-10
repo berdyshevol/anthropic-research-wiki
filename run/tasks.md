@@ -44,7 +44,7 @@ The agent (see [process_link.md](process_link.md)) picks the topmost `[ ]` entry
 - [x] 2026-01-28 | Alignment | Disempowerment patterns in real-world AI usage | https://www.anthropic.com/research/disempowerment-patterns
 - [x] 2026-01-22 | Announcements | Claude's new constitution | https://www.anthropic.com/news/claude-new-constitution
 - [x] 2026-01-19 | Interpretability | The assistant axis: situating and stabilizing the character of large language models | https://www.anthropic.com/research/assistant-axis
-- [ ] 2026-01-15 | Economic Research | Anthropic Economic Index: New building blocks for understanding AI use | https://www.anthropic.com/research/anthropic-economic-index-january-2026-report
+- [x] 2026-01-15 | Economic Research | Anthropic Economic Index: New building blocks for understanding AI use | https://www.anthropic.com/research/anthropic-economic-index-january-2026-report
 - [ ] 2026-01-15 | Economic Research | Anthropic Economic Index report: Economic primitives | https://www.anthropic.com/research/economic-index-primitives
 - [ ] 2026-01-09 | Alignment | Next-generation Constitutional Classifiers: More efficient protection against universal jailbreaks | https://www.anthropic.com/research/next-generation-constitutional-classifiers
 - [ ] 2025-12-19 | Alignment | Introducing Bloom: an open source tool for automated behavioral evaluations | https://www.anthropic.com/research/bloom

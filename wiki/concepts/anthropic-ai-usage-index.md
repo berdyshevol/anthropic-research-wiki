@@ -4,7 +4,7 @@ title: Anthropic AI Usage Index
 slug: anthropic-ai-usage-index
 created: 2026-05-10
 updated: 2026-05-10
-sources: [how-australia-uses-claude, india-brief-economic-index]
+sources: [how-australia-uses-claude, india-brief-economic-index, anthropic-economic-index-january-2026-report]
 tags: [economic-research, anthropic-economic-index, metric, adoption]
 ---
 
@@ -25,6 +25,9 @@ The denominator uses working-age population (rather than total population) so th
 - **Australia (country level): AUI ≈ 4.1**, 7th globally — behind Singapore, Israel, Luxembourg, Switzerland, the United States, and Canada ([how-australia-uses-claude](../sources/how-australia-uses-claude.md)).
 - **Australian state-level dispersion (Feb 2026 sample):** New South Wales and Victoria sit at **~1.19–1.20**; Western Australia at **0.68**; Tasmania at **0.32**; Northern Territory at **0.12**. The state-level AUI distribution does *not* track aggregate state income — high-GSP WA and NT have low AUI, while slightly-below-average-income NSW and Victoria lead — and the brief attributes this to workforce composition rather than wealth ([how-australia-uses-claude](../sources/how-australia-uses-claude.md)).
 - **India (country level, Nov 2025 sample): no published AUI value, but the absolute-vs-per-capita inversion is reported qualitatively.** India is **2nd globally on absolute Claude.ai usage at 5.8% of conversations** but ranks **101st of 116 countries on per-capita adoption** — the same kind of large-country, geographically-concentrated profile the AUI metric was designed to surface, here described in narrative rather than numerical AUI form ([india-brief-economic-index](../sources/india-brief-economic-index.md)). The cross-country contrast with Australia (small population, AUI ≈ 4.1, broad workforce-composition adoption) and India (large population, low per-capita rank, adoption concentrated in IT-sector states) is the cleanest empirical anchor in the wiki for the metric's intended interpretation: AUI separates *intensity* of adoption per worker from absolute traffic volume.
+- **Denmark (country level, Nov 2025 sample): AUI ≈ 2.1.** The second ingested numerical AUI value beyond Australia, supplied by the January 2026 AEI report's first ingested global cross-country breakdown ([anthropic-economic-index-january-2026-report](../sources/anthropic-economic-index-january-2026-report.md)).
+- **Cross-country GDP elasticity of usage: 1% increase in GDP per capita → 0.7% increase in Claude.ai usage**, with **no evidence that low-use countries are catching up** in the Nov 2025 sample ([anthropic-economic-index-january-2026-report](../sources/anthropic-economic-index-january-2026-report.md)). The first ingested numerical statement of the income–adoption correlation the [India brief](../sources/india-brief-economic-index.md) flagged qualitatively.
+- **US sub-national convergence between August and November 2025.** Cross-state Gini coefficient on per-capita usage **fell from 0.37 to 0.32**; extrapolated US-state convergence horizon: **2–5 years**. The within-US workforce-composition driver: each 1% increase in computer-and-mathematical professional share → **0.36% higher per-capita usage** — a cross-jurisdictional confirmation of the Australia brief's within-country result ([anthropic-economic-index-january-2026-report](../sources/anthropic-economic-index-january-2026-report.md)).
 
 ### Interpretation caveats
 
@@ -38,10 +41,12 @@ The denominator uses working-age population (rather than total population) so th
 
 - [How Australia Uses Claude: Findings from the Anthropic Economic Index](../sources/how-australia-uses-claude.md)
 - [India Country Brief: The Anthropic Economic Index](../sources/india-brief-economic-index.md) — does not publish a numerical AUI but describes the same absolute-vs-per-capita inversion (2nd globally on absolute share, 101st of 116 per-capita) the metric was built to surface.
+- [Anthropic Economic Index: New building blocks for understanding AI use](../sources/anthropic-economic-index-january-2026-report.md) — supplies Denmark AUI ≈ 2.1, the cross-country GDP elasticity (0.7% usage per 1% GDP/capita), the within-US workforce-composition coefficient (0.36% per 1% comp/math share), and US-state convergence (Gini 0.37 → 0.32, Aug → Nov 2025).
 
 ## Related
 
 - Entity: [Anthropic Economic Index](../entities/anthropic-economic-index.md)
 - Entity: [Claude](../entities/claude.md)
 - Concept: [Observed exposure](observed-exposure.md) — companion AEI metric, but built from worker self-reports, not conversation samples
+- Concept: [Economic primitives](economic-primitives.md) — six per-conversation classifier-derived AEI measures; AUI describes adoption *across* regions while primitives describe what happens *inside* conversations.
 - Topic: [Economic Research](../topics/economic-research.md)

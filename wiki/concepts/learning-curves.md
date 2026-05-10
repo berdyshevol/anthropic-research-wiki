@@ -4,7 +4,7 @@ title: Learning curves (in AI use)
 slug: learning-curves
 created: 2026-05-10
 updated: 2026-05-10
-sources: [economic-index-march-2026-report]
+sources: [economic-index-march-2026-report, anthropic-economic-index-january-2026-report]
 tags: [economic-research, anthropic-economic-index, learning-by-doing, tenure, skill-biased-technological-change]
 ---
 
@@ -39,6 +39,10 @@ The authors note that the panel will eventually allow cleaner separation: "over 
 
 The report frames the tenure–success result alongside a broader concern that "early adopters with high-skill tasks have more successful interactions with Claude than later, less technical adopters" ([economic-index-march-2026-report](../sources/economic-index-march-2026-report.md)). If success returns compound with tenure, the gap between sophisticated early adopters and mass-market late adopters is a candidate mechanism for AI-driven inequality even within a single technology.
 
+### Position within the AEI taxonomy
+
+Learning curves and the tenure–success measure are not separately named in the January 2026 AEI report's six [economic primitives](economic-primitives.md), but they are downstream of the **task success** primitive: the +10pp tenure–success gap is an aggregation of the per-conversation success primitive across users grouped by account age. The primitives report supplies the Nov 2025 baseline (top-10 task share 24%; personal use 35%; etc.) that the [Learning Curves report](../sources/economic-index-march-2026-report.md) compares its Feb 2026 sample against ([anthropic-economic-index-january-2026-report](../sources/anthropic-economic-index-january-2026-report.md)).
+
 ## Relationship to other AEI metrics
 
 - **Companion to [observed exposure](observed-exposure.md).** Both are intensity-of-use measures, but observed exposure is **survey-derived** (self-reported share of job tasks routed through Claude) and learning curves / tenure are **conversation-derived** (behavioral). They correlate with different outcomes — observed exposure with self-rated productivity *and* displacement concern; tenure with within-platform conversation success.
@@ -47,11 +51,13 @@ The report frames the tenure–success result alongside a broader concern that "
 ## Sources
 
 - [Anthropic Economic Index report: Learning curves](../sources/economic-index-march-2026-report.md)
+- [Anthropic Economic Index: New building blocks for understanding AI use](../sources/anthropic-economic-index-january-2026-report.md) — supplies the Nov 2025 baseline against which the tenure–success cut is benchmarked, and locates tenure–success downstream of the **task success** primitive.
 
 ## Related
 
 - Concept: [Anthropic AI Usage Index](anthropic-ai-usage-index.md) — companion conversation-derived AEI metric (spatial concentration vs. temporal depth)
 - Concept: [Observed exposure](observed-exposure.md) — companion AEI intensity measure, but survey-derived
+- Concept: [Economic primitives](economic-primitives.md) — the **task success** primitive is the per-conversation input that learning curves aggregate over.
 - Entity: [Anthropic Economic Index](../entities/anthropic-economic-index.md)
 - Entity: [Claude](../entities/claude.md)
 - Topic: [Economic Research](../topics/economic-research.md)

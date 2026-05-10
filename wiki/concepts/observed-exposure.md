@@ -4,7 +4,7 @@ title: Observed exposure
 slug: observed-exposure
 created: 2026-05-10
 updated: 2026-05-10
-sources: [labor-market-impacts, 81k-economics]
+sources: [labor-market-impacts, 81k-economics, anthropic-economic-index-january-2026-report]
 tags: [economic-research, metric, labor-market]
 ---
 
@@ -33,6 +33,10 @@ A worker- and occupation-level metric: **the share of a job's tasks for which [C
 - **Co-varies with reported productivity gains.** High-exposure occupations (software developers, management, computer/math) also report the largest self-rated productivity improvements; low-exposure occupations (legal, scientific) report the mildest gains ([81k-economics](../sources/81k-economics.md)).
 - **No corresponding objective-unemployment signal yet.** Difference-in-differences on CPS unemployment 2016–2026 shows the high- vs. low-exposure unemployment gap is statistically indistinguishable from zero post-ChatGPT; tentative ~14% relative reduction in job-finding rates for workers aged 22–25 in exposed occupations ("barely statistically significant") ([labor-market-impacts](../sources/labor-market-impacts.md)). The subjective concern in the survey precedes (and may diverge from) the objective signal in CPS.
 
+### Successor metric: Effective AI Coverage
+
+The January 2026 AEI report introduces **Effective AI Coverage** as a refinement: success-rate-weighted, time-adjusted task coverage. Headline value: **36% average task coverage at ~67% success rate**, with data-entry keyers and database architects showing the highest effective coverage. The construction is recognizably the same — Claude.ai usage × occupational task structure — with the success dimension that the January 2026 report's [economic primitives](economic-primitives.md) make available per conversation. Observed exposure remains the metric used by [Massenkoff and McCrory](../sources/labor-market-impacts.md) and [81k-economics](../sources/81k-economics.md); Effective AI Coverage is its primitives-era successor inside the conversation-derived stream ([anthropic-economic-index-january-2026-report](../sources/anthropic-economic-index-january-2026-report.md)).
+
 ### Limitations
 
 - Single-platform usage data; observed exposure is currently built only from Claude.ai conversations.
@@ -43,9 +47,11 @@ A worker- and occupation-level metric: **the share of a job's tasks for which [C
 
 - [Labor market impacts of AI: A new measure and early evidence](../sources/labor-market-impacts.md) — defining source for the metric.
 - [What 81,000 people told us about the economics of AI](../sources/81k-economics.md) — first downstream application.
+- [Anthropic Economic Index: New building blocks for understanding AI use](../sources/anthropic-economic-index-january-2026-report.md) — introduces **Effective AI Coverage** as a primitives-era successor metric.
 
 ## Related
 
 - Topic: [Economic Research](../topics/economic-research.md)
 - Entity: [Anthropic Economic Index](../entities/anthropic-economic-index.md)
 - Entity: [Anthropic Interviewer](../entities/anthropic-interviewer.md)
+- Concept: [Economic primitives](economic-primitives.md) — six per-conversation classifier-derived measures whose **success** primitive underwrites Effective AI Coverage.
