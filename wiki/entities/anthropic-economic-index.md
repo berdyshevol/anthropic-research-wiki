@@ -4,13 +4,15 @@ title: Anthropic Economic Index
 slug: anthropic-economic-index
 created: 2026-05-10
 updated: 2026-05-10
-sources: [the-anthropic-economic-index, economic-index-survey-announcement, anthropic-institute-agenda, 81k-economics, how-australia-uses-claude, economic-index-march-2026-report, labor-market-impacts, india-brief-economic-index, anthropic-economic-index-january-2026-report, estimating-productivity-gains, economic-policy-responses, economic-index-geography, impact-software-development, anthropic-economic-index-insights-from-claude-sonnet-3-7]
+sources: [clio, the-anthropic-economic-index, economic-index-survey-announcement, anthropic-institute-agenda, 81k-economics, how-australia-uses-claude, economic-index-march-2026-report, labor-market-impacts, india-brief-economic-index, anthropic-economic-index-january-2026-report, estimating-productivity-gains, economic-policy-responses, economic-index-geography, impact-software-development, anthropic-economic-index-insights-from-claude-sonnet-3-7]
 tags: [program, economic-research, anthropic]
 ---
 
 # Anthropic Economic Index
 
 A recurring measurement program (abbreviated **AEI**) run by Anthropic's Economic Research team that aims to track AI's effects on work and the economy. As of 2026-05, the AEI is the flagship measurement initiative inside [The Anthropic Institute](the-anthropic-institute.md)'s **Economic Diffusion** pillar ([anthropic-institute-agenda](../sources/anthropic-institute-agenda.md)).
+
+The conversation-derived stream of AEI reports is built on **[Clio](../concepts/clio.md)** — Anthropic's privacy-preserving Claude-driven conversation-analysis pipeline, introduced ~2 months before the inaugural AEI report in [Clio: A system for privacy-preserving insights into real-world AI use](../sources/clio.md) (2024-12-12) ([clio](../sources/clio.md)).
 
 ## What we know
 

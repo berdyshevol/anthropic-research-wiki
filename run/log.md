@@ -627,3 +627,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T14:08:00Z] step-3 | saved raw/2024-12-18-alignment-faking.md
 [2026-05-10T14:35:00Z] step-4 | wrote source page; created concepts/alignment-faking.md; updated topics/alignment.md (re-anchored as wiki earliest-overall + earliest alignment-topic source), concepts/agentic-misalignment.md, concepts/inoculation-prompting.md, concepts/chain-of-thought-faithfulness.md, sources/forecasting-rare-behaviors.md, sources/agentic-misalignment.md, sources/emergent-misalignment-reward-hacking.md, sources/reasoning-models-dont-say-think.md, entities/claude.md, wiki/index.md, wiki/log.md
 [2026-05-10T14:35:30Z] step-5 | tasks.md updated
+[2026-05-10T14:36:00Z] step-6 | committed 22a43e9
+[2026-05-10T14:36:01Z] step-7 | done Alignment faking in large language models
+[2026-05-10T14:21:12Z] step-0 | setup ok
+[2026-05-10T14:21:13Z] step-1 | picked 2024-12-12 Clio: A system for privacy-preserving insights into real-world AI use
+[2026-05-10T14:21:14Z] step-2 | slug=clio
+[2026-05-10T14:23:00Z] step-3 | saved raw/2024-12-12-clio.md
+[2026-05-10T14:30:00Z] step-4 | wrote source page; created concepts/clio.md; updated topics/societal-impacts.md (re-anchored as topic's earliest), topics/alignment.md (fixed earliest-overall claim), entities/anthropic-economic-index.md, entities/claude.md, wiki/index.md (new source + concept entries; chronology updates on alignment-faking/building-effective-agents/constitutional-classifiers/the-anthropic-economic-index), wiki/log.md
+[2026-05-10T14:30:30Z] step-5 | tasks.md updated
