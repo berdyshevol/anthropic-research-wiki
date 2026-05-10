@@ -368,3 +368,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T09:30:00Z] step-3 | saved raw/2025-10-14-economic-policy-responses.md
 [2026-05-10T09:48:00Z] step-4 | wrote source page; updated topics/policy.md, topics/economic-research.md, entities/the-anthropic-institute.md, entities/anthropic-economic-index.md, entities/claude.md, index.md, wiki log
 [2026-05-10T09:48:30Z] step-5 | tasks.md updated
+[2026-05-10T09:49:00Z] step-6 | committed 2ab1f0e
+[2026-05-10T09:49:01Z] step-7 | done Preparing for AI's economic impact: exploring policy responses
+[2026-05-10T09:36:18Z] step-0 | setup ok
+[2026-05-10T09:36:19Z] step-1 | picked 2025-10-09 A small number of samples can poison LLMs of any size
+[2026-05-10T09:36:20Z] step-2 | slug=small-samples-poison
+[2026-05-10T09:37:00Z] step-3 | saved raw/2025-10-09-small-samples-poison.md
+[2026-05-10T09:48:00Z] step-4 | wrote source page + concept + entity; updated topics/alignment.md, sources/donating-open-source-petri.md, index.md, wiki log
+[2026-05-10T09:48:05Z] step-5 | tasks.md updated

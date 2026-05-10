@@ -4,7 +4,7 @@ title: Alignment
 slug: alignment
 created: 2026-05-09
 updated: 2026-05-10
-sources: [teaching-claude-why, donating-open-source-petri, automated-alignment-researchers, emotion-concepts-function, deprecation-updates-opus-3, persona-selection-model, ai-assistance-coding-skills, disempowerment-patterns, claude-new-constitution, next-generation-constitutional-classifiers, bloom, emergent-misalignment-reward-hacking, deprecation-commitments]
+sources: [teaching-claude-why, donating-open-source-petri, automated-alignment-researchers, emotion-concepts-function, deprecation-updates-opus-3, persona-selection-model, ai-assistance-coding-skills, disempowerment-patterns, claude-new-constitution, next-generation-constitutional-classifiers, bloom, emergent-misalignment-reward-hacking, deprecation-commitments, small-samples-poison]
 tags: [alignment]
 ---
 
@@ -101,6 +101,14 @@ This is the **second ingested deployable safety lever derived from a named-direc
 
 The paper names two persistent attack categories that survive the new system: **reconstruction** (fragmenting harmful info into benign-looking pieces, then reassembling) and **output obfuscation** (substitution/metaphor — e.g., chemical reagents framed as "food flavorings"). Under jailbreak attempts, GPQA Diamond performance dropped from **74% to as low as 32%**, indicating an attacker tradeoff between bypass success and capability preservation that Anthropic both reports as encouraging current evidence and flags as a forecast risk if attackers develop more capability-preserving bypass strategies ([next-generation-constitutional-classifiers](../sources/next-generation-constitutional-classifiers.md)).
 
+## Adversarial training-data threats
+
+A separate ingested line of alignment-relevant work studies attacks that operate **upstream of training**, not on the deployed model. [A small number of samples can poison LLMs of any size](../sources/small-samples-poison.md) (2025-10-09; UK AISI + Anthropic + Alan Turing Institute + Oxford OATML + ETH Zurich) shows that **as few as 250 malicious documents** can install a denial-of-service [backdoor](../concepts/data-poisoning.md) (trigger: `<SUDO>` → gibberish) in models from 600M to 13B parameters, and the threshold is **near-constant in absolute count** across that range. Because the largest model was trained on ~20× more tokens than the smallest, 250 documents at the 13B scale represents only ~**0.00016% of training tokens** — directly contradicting the prior intuition that frontier-scale training automatically dilutes any feasible adversarial dataset to negligibility ([small-samples-poison](../sources/small-samples-poison.md)).
+
+The result is established for a *simple denial-of-service backdoor*; the authors explicitly do not claim the same ~250-document threshold applies to harmful behaviors (code-generation backdoors, safety-rule circumvention, jailbreak triggers, exfiltration). It is also the **complementary upstream threat** to the runtime-safeguard line described above: a pretraining-time backdoor that produces benign-looking output unless triggered is upstream of any classifier and would not be caught by deployment-time content scanning ([next-generation-constitutional-classifiers](../sources/next-generation-constitutional-classifiers.md), [small-samples-poison](../sources/small-samples-poison.md)). And it is the **complementary external-injection threat** to [inoculation prompting](../concepts/inoculation-prompting.md): inoculation addresses *intentional* training of an undesired behavior by reframing it as sanctioned, but does not defend against externally-injected poisoned pretraining data ([emergent-misalignment-reward-hacking](../sources/emergent-misalignment-reward-hacking.md), [small-samples-poison](../sources/small-samples-poison.md)).
+
+This is also the **second ingested instance of UK AISI doing alignment-relevant work alongside Anthropic** (the first being external integration of [Petri](../entities/petri.md) for sabotage-propensity assessment, [donating-open-source-petri](../sources/donating-open-source-petri.md)).
+
 ## Tooling
 
 Anthropic's internal alignment-assessment pipeline runs on [Petri](../entities/petri.md), an open-source auditing toolbox originating in the Anthropic Fellows program. Petri has been part of the pipeline for every Claude alignment assessment since Claude Sonnet 4.5 ([donating-open-source-petri](../sources/donating-open-source-petri.md)). On 2026-05-07, Anthropic donated Petri to [Meridian Labs](../entities/meridian-labs.md) and shipped Petri 3.0 — separating auditor and target models, adding a "Dish" realism add-on, and integrating with the [Bloom](../entities/bloom.md) evaluation tool ([donating-open-source-petri](../sources/donating-open-source-petri.md)). External adopters include the UK AI Security Institute, which uses Petri as a major part of its sabotage-propensity methodology ([donating-open-source-petri](../sources/donating-open-source-petri.md)).
@@ -109,6 +117,7 @@ The complementary measurement-side tool is [**Bloom**](../entities/bloom.md) (re
 
 ## Sources contributing to this topic
 
+- [A small number of samples can poison LLMs of any size](../sources/small-samples-poison.md) — 2025-10-09 — UK AISI + Anthropic + Alan Turing Institute + Oxford OATML + ETH Zurich; **~250 malicious documents** install a denial-of-service `<SUDO>`-trigger backdoor across 600M / 2B / 7B / 13B models — i.e., the [data-poisoning](../concepts/data-poisoning.md) attack budget is **near-constant in absolute count** rather than proportional to training-data size (~**0.00016% of tokens** at 13B); 100 documents are insufficient, 250+ succeed; result demonstrated only for the simple denial-of-service trigger, not harmful behaviors. Complementary upstream threat to [Constitutional Classifiers++](../concepts/constitutional-classifiers.md) (which acts at deployment) and to [inoculation prompting](../concepts/inoculation-prompting.md) (which addresses intentional training, not external injection).
 - [Introducing Bloom: an open source tool for automated behavioral evaluations](../sources/bloom.md) — 2025-12-19 — open-source agentic framework that takes a defined behavior and measures its frequency × severity across automatically generated scenarios; complementary to Petri (discovery vs. measurement); 9/10 model-organism separation against baseline; Claude Opus 4.1 judge correlates with humans at Spearman 0.86; reasoning effort reduces self-preferential bias in Sonnet 4; realism-filtering raises elicitation rates; integrated into Petri 3.0 in May 2026.
 - [Claude's new constitution](../sources/claude-new-constitution.md) — 2026-01-22 — publication of the updated foundational values document for Claude (CC0 1.0); shifts from standalone principles to reasoned explanations to enable generalization; four prioritized properties (safe → ethical → compliant → helpful), three-principal hierarchy (Anthropic > operators > users), bioweapons hard constraint cited; functions as both ideals and training artifact.
 - [Next-generation Constitutional Classifiers: More efficient protection against universal jailbreaks](../sources/next-generation-constitutional-classifiers.md) — 2026-01-09 — second-generation [Constitutional Classifiers](../concepts/constitutional-classifiers.md): two-stage cascade plus internal-probe classifiers that read Claude's activations; matches first-generation robustness (86% → 4.4% jailbreak success) at **~1% compute overhead** (vs. 23.7%) and **0.05% harmless-query refusal** (vs. 0.38%); 1,700 hours of red-teaming surfaced no universal jailbreak; residual attack categories are reconstruction and output obfuscation. Second ingested deployable safety lever from a named-direction interpretability artifact (sibling to [activation capping along the Assistant Axis](../concepts/assistant-axis.md)).
@@ -137,9 +146,11 @@ The complementary measurement-side tool is [**Bloom**](../entities/bloom.md) (re
 - [Inoculation prompting](../concepts/inoculation-prompting.md)
 - [Disempowerment patterns](../concepts/disempowerment-patterns.md)
 - [Constitutional Classifiers](../concepts/constitutional-classifiers.md)
+- [Data poisoning](../concepts/data-poisoning.md)
 
 ## Related entities
 
 - [Claude](../entities/claude.md)
 - [Petri](../entities/petri.md)
 - [Meridian Labs](../entities/meridian-labs.md)
+- [UK AI Security Institute](../entities/uk-ai-security-institute.md)
