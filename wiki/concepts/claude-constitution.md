@@ -4,7 +4,7 @@ title: Claude's Constitution
 slug: claude-constitution
 created: 2026-05-10
 updated: 2026-05-10
-sources: [claude-new-constitution, teaching-claude-why, persona-selection-model]
+sources: [claude-new-constitution, teaching-claude-why, persona-selection-model, claude-character]
 tags: [alignment, constitution, character, training-artifact]
 ---
 
@@ -13,6 +13,8 @@ tags: [alignment, constitution, character, training-artifact]
 The foundational document specifying [Claude](../entities/claude.md)'s values, prioritization, and intended behavior. Written "primarily for Claude" (i.e., addressed to the model itself) and used both as an abstract statement of ideals and as a practical training artifact: Anthropic uses the constitution to construct synthetic conversations and response rankings that train future Claude versions ([claude-new-constitution](../sources/claude-new-constitution.md)).
 
 The version announced 2026-01-22 in [Claude's new constitution](../sources/claude-new-constitution.md) is published in full under **Creative Commons CC0 1.0** and is described as "a living document and a continuous work in progress." It evolved from Anthropic's 2023 Constitutional AI work.
+
+The wiki's earliest ingested **announcement-side predecessor** to this concept is [Claude's Character](../sources/claude-character.md) (2024-06-08, also the wiki's earliest ingested Claude source overall) — which announced [character training](character-training.md) as a deliberate alignment intervention and named **Claude 3 as the first model where Anthropic integrated character training into alignment finetuning**. The 2026-01-22 constitution generalizes the per-trait-list pipeline described there to a **structured natural-language values document** under CC0 1.0; the "explain *why* rather than what" headline shift in the new constitution is consistent with the founding article's preference for **dispositions over rigid rules** ([claude-character](../sources/claude-character.md), [claude-new-constitution](../sources/claude-new-constitution.md)).
 
 ## What we know
 
@@ -81,10 +83,12 @@ Under this framing, principled / fictional admirable-AI data outperforms honeypo
 - [Claude's new constitution](../sources/claude-new-constitution.md)
 - [Teaching Claude why](../sources/teaching-claude-why.md)
 - [The persona selection model](../sources/persona-selection-model.md)
+- [Claude's Character](../sources/claude-character.md) — 2024-06-08 — wiki's earliest ingested announcement-side predecessor; introduces [character training](character-training.md) and announces Claude 3 as the first model with the technique applied; the per-trait-list pipeline described there is the methodological ancestor of the natural-language-values-document approach the new constitution generalizes.
 
 ## Related
 
 - Topic: [Alignment](../topics/alignment.md)
+- Concept: [Character training](character-training.md) — the founding-article concept this constitution operationalizes.
 - Concept: [Agentic misalignment](agentic-misalignment.md) — the failure mode constitutional training is designed to suppress.
 - Concept: [Persona selection model](persona-selection-model.md) — proposed theoretical channel by which constitutional/admirable-AI data shifts the inferred Assistant persona.
 - Entity: [Claude](../entities/claude.md)

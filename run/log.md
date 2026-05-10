@@ -732,3 +732,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T16:38:00Z] step-3 | saved raw/2024-06-13-engineering-challenges-interpretability.md
 [2026-05-10T16:50:00Z] step-4 | wrote source page; updated topics/interpretability.md (re-anchored as wiki earliest), concepts/sparse-autoencoders.md (engineering-side citation), index.md (new source entry + re-anchored reward-tampering + circuits-updates-june-2024), wiki log
 [2026-05-10T16:50:30Z] step-5 | tasks.md updated
+[2026-05-10T16:51:00Z] step-6 | committed b39de28
+[2026-05-10T16:51:01Z] step-7 | done The engineering challenges of scaling interpretability
+[2026-05-10T16:41:37Z] step-0 | setup ok
+[2026-05-10T16:41:38Z] step-1 | picked 2024-06-08 Claude's Character
+[2026-05-10T16:41:39Z] step-2 | slug=claude-character
+[2026-05-10T16:43:00Z] step-3 | saved raw/2024-06-08-claude-character.md
+[2026-05-10T17:35:00Z] step-4 | wrote source page + new character-training concept page; updated topics/alignment.md (re-anchored as wiki earliest), concepts/sycophancy.md (new earliest-description bullet), concepts/claude-constitution.md, concepts/persona-selection-model.md, concepts/assistant-axis.md, entities/claude.md (re-anchored as wiki earliest Claude source; new Claude 3 family entry), index.md (re-anchored alignment topic + earliest source claims; new concept entry), wiki log
+[2026-05-10T17:35:30Z] step-5 | tasks.md updated

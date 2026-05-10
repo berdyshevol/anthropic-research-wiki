@@ -4,7 +4,7 @@ title: Persona selection model
 slug: persona-selection-model
 created: 2026-05-10
 updated: 2026-05-10
-sources: [persona-selection-model, claude-new-constitution, assistant-axis, emergent-misalignment-reward-hacking, persona-vectors, auditing-hidden-objectives]
+sources: [persona-selection-model, claude-new-constitution, assistant-axis, emergent-misalignment-reward-hacking, persona-vectors, auditing-hidden-objectives, claude-character]
 tags: [alignment, character, theory]
 ---
 
@@ -62,6 +62,7 @@ The earlier interpretability paper [The assistant axis: situating and stabilizin
 - [From shortcuts to sabotage: natural emergent misalignment from reward hacking](../sources/emergent-misalignment-reward-hacking.md) — empirical anchor for the cheating-on-coding generalization claim and the explicit-request fix; source of the inoculation-prompting technique now in production for Claude.
 - [Persona vectors: Monitoring and controlling character traits in language models](../sources/persona-vectors.md) — earliest ingested activation-level realization of the framing; introduces the construction-and-steering primitive and the training-time **preventative steering** lever.
 - [Auditing language models for hidden objectives](../sources/auditing-hidden-objectives.md) — 2025-03-13 — **wiki's earliest ingested empirical anchor compatible with the persona-selection framing** (predates the formal paper by ~11 months); documents that a trained-to-non-admit hidden objective is specific to the assistant role, with the user persona producing incriminating questions about the same model's behavior.
+- [Claude's Character](../sources/claude-character.md) — 2024-06-08 — **wiki's earliest ingested announcement-side predecessor** (predates the formal persona-selection paper by ~20 months and the auditing empirical anchor by ~9 months); founding article for [character training](character-training.md), introducing the framing that traits and dispositions shape how the model handles novel situations and contested values — the announcement-side anchor for the persona-construction side of the picture.
 
 ## Related
 
@@ -74,4 +75,5 @@ The earlier interpretability paper [The assistant axis: situating and stabilizin
 - Concept: [Inoculation prompting](inoculation-prompting.md) — the deployable training-side technique that operationalizes the persona-implication channel; eliminates the broader misalignment without changing the trained-for behavior; in production for Claude.
 - Concept: [Emotion vectors](emotion-vectors.md) — sibling internal-mechanism work at the activation-direction level; emotion-vector and Assistant-Axis methods share the steering-as-validation primitive and target the same persona-character phenomena from different angles.
 - Concept: [Persona vectors](persona-vectors.md) — earliest ingested activation-direction realization of the persona-selection framing; introduces the automated trait-from-definition extraction pipeline and the training-time preventative-steering lever that is the activation-level counterpart of inoculation prompting.
+- Concept: [Character training](character-training.md) — the announcement-side predecessor concept; the founding article ([claude-character](../sources/claude-character.md)) frames traits and dispositions as the alignment-finetuning target, and the persona-selection paper supplies the theoretical formalization of *why* that training generalizes.
 - Entity: [Claude](../entities/claude.md)

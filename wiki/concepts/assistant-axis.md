@@ -4,7 +4,7 @@ title: Assistant Axis
 slug: assistant-axis
 created: 2026-05-10
 updated: 2026-05-10
-sources: [assistant-axis, persona-vectors]
+sources: [assistant-axis, persona-vectors, claude-character]
 tags: [interpretability, alignment, persona, steering, character, mechanistic]
 ---
 
@@ -76,10 +76,10 @@ The intervention proposed and validated in the source paper:
 
 The source paper frames the Assistant Axis work as evidence for two distinct alignment-relevant problems ([assistant-axis](../sources/assistant-axis.md)):
 
-1. **Persona construction** — making sure the Assistant persona is well-formed during pre- and post-training (the focus of [the persona selection model](persona-selection-model.md) and [Claude's Constitution](claude-constitution.md)).
+1. **Persona construction** — making sure the Assistant persona is well-formed during pre- and post-training (the focus of [the persona selection model](persona-selection-model.md), [character training](character-training.md), and [Claude's Constitution](claude-constitution.md)).
 2. **Persona stabilization** — keeping the model at the Assistant end of the axis across long, challenging interactions, where the *natural* drift is *away* from Assistant.
 
-Activation capping addresses (2) without rebuilding the model.
+Activation capping addresses (2) without rebuilding the model. The wiki's **earliest ingested announcement-side anchor** for the persona-construction side is [Claude's Character](../sources/claude-character.md) (2024-06-08, also the wiki's earliest ingested Claude source overall) — Anthropic's first ingested public statement that traits and dispositions are a deliberate alignment-finetuning target, and that **Claude 3 was the first model with character training applied** ([claude-character](../sources/claude-character.md)).
 
 ## Open questions
 
@@ -93,6 +93,7 @@ Activation capping addresses (2) without rebuilding the model.
 
 - [The assistant axis: situating and stabilizing the character of large language models](../sources/assistant-axis.md)
 - [Persona vectors: Monitoring and controlling character traits in language models](../sources/persona-vectors.md) — predecessor (2025-08-01); introduces the construction-and-steering primitive that the Assistant Axis specializes to a single, leading-PC direction.
+- [Claude's Character](../sources/claude-character.md) — 2024-06-08 — **wiki's earliest ingested announcement-side predecessor** for the persona-construction side of the shaping-character problem this paper splits in two; founding article for [character training](character-training.md).
 
 ## Related
 
@@ -101,4 +102,5 @@ Activation capping addresses (2) without rebuilding the model.
 - Concept: [Emotion vectors](emotion-vectors.md) — sibling named-direction interpretability method on a different family of directions; same steering-as-validation primitive; both report internal state shifts behavior without surface markers.
 - Concept: [Persona vectors](persona-vectors.md) — predecessor; same construction-and-steering primitive on character traits, with **preventative training-time steering** as the training-side lever sibling to the Assistant Axis's **deployment-side activation capping**.
 - Concept: [Claude's Constitution](claude-constitution.md) — operates on the *persona-construction* side of the same shaping-character problem the Assistant Axis work splits in two.
+- Concept: [Character training](character-training.md) — the announcement-side predecessor concept on the persona-construction side; founding article ([claude-character](../sources/claude-character.md), 2024-06-08) is the wiki's earliest ingested Claude source overall.
 - Concept: [Sycophancy](sycophancy.md) — drift-driven harmful compliance is a cousin failure mode to in-deployment sycophancy; both involve the model accommodating the user away from the Assistant's intended stance.
