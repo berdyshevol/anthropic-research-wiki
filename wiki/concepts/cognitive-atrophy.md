@@ -4,13 +4,24 @@ title: Cognitive atrophy
 slug: cognitive-atrophy
 created: 2026-05-10
 updated: 2026-05-10
-sources: [81k-interviews, ai-assistance-coding-skills, disempowerment-patterns, anthropic-interviewer, how-ai-is-transforming-work-at-anthropic, anthropic-education-report-how-educators-use-claude]
+sources: [81k-interviews, ai-assistance-coding-skills, disempowerment-patterns, anthropic-interviewer, how-ai-is-transforming-work-at-anthropic, anthropic-education-report-how-educators-use-claude, anthropic-education-report-how-university-students-use-claude]
 tags: [societal-impacts, user-concern, education, alignment]
 ---
 
 # Cognitive atrophy
 
 A user-named concern that prolonged delegation of cognitive tasks to AI degrades the user's own skills — memory, judgment, problem-solving, technical fluency, or domain expertise. Distinct from "dependency" (which is about emotional/practical reliance) and from "loss of meaning" (which is about purpose), though all three commonly co-occur in the same individual respondents.
+
+## Earliest behavioral observation: students delegate Bloom's higher tiers to Claude (2025-04-08)
+
+The wiki's *earliest behavioral anchor* for the cognitive-delegation hypothesis is the founding [Anthropic Education Report: How University Students Use Claude](../sources/anthropic-education-report-how-university-students-use-claude.md) (2025-04-08, ~13 days before [Values in the Wild](../sources/values-wild.md) and the *earliest ingested Anthropic Clio paper across the wiki*). On 574,740 student-relevant Claude.ai conversations from `.edu` / `.ac.uk` accounts, Anthropic applied **Bloom's Taxonomy** to *Claude's cognitive role* in each conversation and found:
+
+- **Creating 39.8% / Analyzing 30.2% / Applying 10.9% / Understanding 10.0% / Remembering 1.8%.**
+- The **two highest tiers (Creating + Analyzing) account for ~70%** of delegated cognitive work; the lowest tier (Remembering) is ~2%.
+
+Anthropic frames this as the principal **skill-formation concern**: students are most often delegating exactly the cognitive operations higher education is supposed to develop. Concrete academic-integrity examples surfaced in the same report (machine-learning exam answers, English-language test solutions, plagiarism-detection evasion). The 2025-04-08 report also names **Learning Mode** — Anthropic's experimental Claude.ai feature emphasizing the Socratic method — as the prescribed product-side intervention against this over-delegation pattern ([anthropic-education-report-how-university-students-use-claude](../sources/anthropic-education-report-how-university-students-use-claude.md)).
+
+This is the **earliest** wiki-tracked observation in the cognitive-atrophy chain: it predates the [81k-interviews](../sources/81k-interviews.md) self-report measurement (Dec 2024 fieldwork, March 2026 publication), the [ai-assistance-coding-skills](../sources/ai-assistance-coding-skills.md) RCT (Jan 2026), the educator-side qualitative anchor in [How Educators Use Claude](../sources/anthropic-education-report-how-educators-use-claude.md) (Aug 2025), and the Anthropic-on-Anthropic engineer study in [How AI is transforming work at Anthropic](../sources/how-ai-is-transforming-work-at-anthropic.md) (Dec 2025). The 2025-04-08 report cannot establish causation (it's observational and single-window), but it supplies the *what is being delegated* leg of the chain that the later studies supply the *self-reported concern*, *experimental skill-loss*, and *internal-engineer behavioral correlate* legs of.
 
 ## What we know
 
@@ -53,6 +64,7 @@ The [Anthropic Interviewer launch study](../sources/anthropic-interviewer.md) (2
 - [Introducing Anthropic Interviewer: What 1,250 professionals told us about working with AI](../sources/anthropic-interviewer.md) — scientist-context anchor for cognitive atrophy alongside trust/reliability concerns.
 - [How AI is transforming work at Anthropic](../sources/how-ai-is-transforming-work-at-anthropic.md) — internal-Anthropic-engineer observational anchor; coining source for the [paradox of supervision](paradox-of-supervision.md).
 - [Anthropic Education Report: How Educators Use Claude](../sources/anthropic-education-report-how-educators-use-claude.md) — supply-side qualitative anchor: faculty name "the cognitive offloading issue" as an explicit driver of curriculum and assignment redesign.
+- [Anthropic Education Report: How University Students Use Claude](../sources/anthropic-education-report-how-university-students-use-claude.md) — *earliest ingested behavioral observation* of student-side cognitive delegation under Bloom's Taxonomy (Creating 39.8% / Analyzing 30.2% — top two tiers ~70% of Claude's delegated cognitive role); 2025-04-08, predates every other source on this page chronologically.
 
 ## Related
 

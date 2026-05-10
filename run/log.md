@@ -519,3 +519,12 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T11:51:40Z] step-3 | saved raw/2025-04-21-values-wild.md
 [2026-05-10T11:58:20Z] step-4 | wrote source page + concepts/values-in-the-wild.md; updated topics/societal-impacts.md, entities/claude.md, concepts/sycophancy.md, sources/claude-personal-guidance.md, sources/how-people-use-claude-for-support-advice-and-companionship.md, index.md, wiki log
 [2026-05-10T11:58:34Z] step-5 | tasks.md updated
+[2026-05-10T11:58:46Z] step-6 | committed 012abf5
+[2026-05-10T11:58:47Z] step-7 | done Values in the wild: Discovering and analyzing values in real-world language model interactions
+
+[2026-05-10T11:59:27Z] step-0 | setup ok
+[2026-05-10T11:59:28Z] step-1 | picked 2025-04-08 Anthropic Education Report: How university students use Claude
+[2026-05-10T11:59:29Z] step-2 | slug=anthropic-education-report-how-university-students-use-claude
+[2026-05-10T12:00:28Z] step-3 | saved raw/2025-04-08-anthropic-education-report-how-university-students-use-claude.md
+[2026-05-10T12:09:50Z] step-4 | wrote source page; updated topics/societal-impacts.md, entities/claude.md, concepts/cognitive-atrophy.md, concepts/ai-fluency.md, sources/anthropic-education-report-how-educators-use-claude.md, sources/ai-fluency-index.md, index.md, wiki log
+[2026-05-10T12:10:11Z] step-5 | tasks.md updated

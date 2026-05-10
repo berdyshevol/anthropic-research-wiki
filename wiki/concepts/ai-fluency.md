@@ -58,7 +58,7 @@ The Fluency Index measures *behaviors* in deployed Claude.ai conversations (in-t
 ## Related
 
 - Concept: [Sycophancy](sycophancy.md) — the artifact-creation paradox describes a *user-side* failure to push back on polished output; sycophancy describes the *model-side* failure to push back on the user. Two halves of a low-friction interaction loop.
-- Concept: [Cognitive atrophy](cognitive-atrophy.md) — independently named user concern (16.3% of 81k-interviews respondents) about skill loss from prolonged AI delegation; the artifact-creation paradox is a behavioral pattern that could plausibly contribute.
+- Concept: [Cognitive atrophy](cognitive-atrophy.md) — independently named user concern (16.3% of 81k-interviews respondents) about skill loss from prolonged AI delegation; the artifact-creation paradox is a behavioral pattern that could plausibly contribute. Earliest wiki-tracked behavioral anchor for the same delegation-degrades-skill pathway is the founding [Anthropic Education Report: How University Students Use Claude](../sources/anthropic-education-report-how-university-students-use-claude.md) (2025-04-08), which observes Bloom's Taxonomy on Claude's role distributing as Creating 39.8% / Analyzing 30.2% (top-two tiers ~70%) on student conversations.
 - Concept: [Learning curves](learning-curves.md) — companion AEI cut measuring user *skill development* via tenure-success correlation; AI fluency measures the same construct via behavioral catalog.
 - Concept: [Light and Shade](light-and-shade.md) — the artifact-creation paradox is a behavioral correlate of the *Time-Saving vs. Illusory Productivity* "treadmill effect" in the Light-and-Shade framework.
 - Entity: [Claude](../entities/claude.md)

@@ -247,3 +247,7 @@ Format: `## [YYYY-MM-DD] op | Title` followed by one or more bullet lines.
 ## [2025-09-15] ingest (alias) | Anthropic Economic Index: Tracking AI's role in the US and global economy
 - Created: sources/anthropic-economic-index-september-2025-report.md (alias of canonical sources/economic-index-geography.md; second URL Anthropic publishes the same Sep 15 2025 report under)
 - Updated: sources/economic-index-geography.md (alias note + authors backfill from new fetch), index.md (alias source entry inserted at 2025-09-15 reverse-chron position)
+
+## [2025-04-08] ingest | Anthropic Education Report: How University Students Use Claude
+- Created: sources/anthropic-education-report-how-university-students-use-claude.md (founding "Anthropic Education Report"; earliest ingested Anthropic Clio paper across the wiki)
+- Updated: topics/societal-impacts.md (now earliest member of the topic), entities/claude.md, concepts/cognitive-atrophy.md (earliest behavioral observation of student-side cognitive delegation), concepts/ai-fluency.md, sources/anthropic-education-report-how-educators-use-claude.md, sources/ai-fluency-index.md, index.md
