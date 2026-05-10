@@ -600,3 +600,12 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T13:35:00Z] step-3 | saved raw/2025-02-10-the-anthropic-economic-index.md
 [2026-05-10T13:55:00Z] step-4 | wrote source page; re-anchored entities/anthropic-economic-index.md, topics/economic-research.md, topics/societal-impacts.md as earliest ingested AEI source; updated sources/anthropic-economic-index-insights-from-claude-sonnet-3-7.md, sources/economic-index-geography.md, entities/claude.md, index.md, wiki log
 [2026-05-10T13:55:30Z] step-5 | tasks.md updated
+[2026-05-10T13:56:00Z] step-6 | committed dc3e71d
+[2026-05-10T13:56:01Z] step-7 | done The Anthropic Economic Index
+
+[2026-05-10T13:42:36Z] step-0 | setup ok
+[2026-05-10T13:42:37Z] step-1 | picked 2025-02-03 Constitutional Classifiers: Defending against universal jailbreaks
+[2026-05-10T13:42:38Z] step-2 | slug=constitutional-classifiers
+[2026-05-10T13:44:15Z] step-3 | saved raw/2025-02-03-constitutional-classifiers.md
+[2026-05-10T13:51:41Z] step-4 | wrote source page; re-grounded concepts/constitutional-classifiers.md as foundational source; updated topics/alignment.md, sources/next-generation-constitutional-classifiers.md, entities/claude.md, index.md, wiki log
+[2026-05-10T13:51:59Z] step-5 | tasks.md updated

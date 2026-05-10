@@ -4,7 +4,7 @@ title: Constitutional Classifiers
 slug: constitutional-classifiers
 created: 2026-05-10
 updated: 2026-05-10
-sources: [next-generation-constitutional-classifiers, prompt-injection-defenses]
+sources: [constitutional-classifiers, next-generation-constitutional-classifiers, prompt-injection-defenses]
 tags: [alignment, safeguards, jailbreaks, classifiers, interpretability]
 ---
 
@@ -12,10 +12,20 @@ tags: [alignment, safeguards, jailbreaks, classifiers, interpretability]
 
 Anthropic's family of safeguards that monitor inputs and outputs of [Claude](../entities/claude.md) for harmful content, trained on synthetic data generated from natural-language constitutional rules. Two generations are tracked here:
 
-- **First generation (Feb 2025, not yet ingested into the wiki).** Reduced jailbreak success rates from **86% → 4.4%** but added a **23.7%** compute overhead and refused **0.38%** of harmless queries ([next-generation-constitutional-classifiers](../sources/next-generation-constitutional-classifiers.md)).
-- **Constitutional Classifiers++ (2026-01-09).** A two-stage cascade with internal-probe classifiers and an exchange classifier added; achieves similar robustness at **~1%** compute and **0.05%** harmless-query refusal — an 87% relative drop ([next-generation-constitutional-classifiers](../sources/next-generation-constitutional-classifiers.md)).
+- **First generation (2025-02-03, [constitutional-classifiers](../sources/constitutional-classifiers.md)).** Foundational source; reduced jailbreak success rate from **86% → 4.4%** in automated evaluation against [Claude](../entities/claude.md) 3.5 Sonnet (October 2024) at **+23.7%** compute and **+0.38%** harmless-query refusal. Survived **3,000+ collective hours** of human red-teaming against the prototype with no universal jailbreak discovered (closed bug bounty, 183 active participants, $15K reward); the live public demo (Feb 3-10, 2025) ran 339 jailbreakers across ~3,700 hours and 300,000+ interactions, eventually surfacing one universal jailbreak with $55K total bounty payout ([constitutional-classifiers](../sources/constitutional-classifiers.md)).
+- **Constitutional Classifiers++ (2026-01-09).** A two-stage cascade with internal-probe classifiers and an exchange classifier added; achieves similar robustness at **~1%** compute and **0.05%** harmless-query refusal — an 87% relative drop in refusal rate, ~24× cheaper compute, vs. the first-generation system ([next-generation-constitutional-classifiers](../sources/next-generation-constitutional-classifiers.md)).
 
 ## What we know
+
+### Architecture (first generation)
+
+The first-generation system, introduced 2025-02-03, is the simpler ancestor of the cascade described below:
+
+1. A **constitutional framework** defines categories of allowed and disallowed content in natural language. This is the same artifact-shape that [Claude's Constitution](claude-constitution.md) later generalizes for model training itself ([constitutional-classifiers](../sources/constitutional-classifiers.md)).
+2. **Synthetic prompt/completion generation** with deliberate style and language variations expands the data the classifier sees beyond what natural-language rules state directly ([constitutional-classifiers](../sources/constitutional-classifiers.md)).
+3. **Input and output classifiers** are trained on the synthetic data plus benign queries and deployed alongside the model as runtime safeguards ([constitutional-classifiers](../sources/constitutional-classifiers.md)).
+
+This generation already achieved the **86% → 4.4%** jailbreak-success reduction that the second-generation system preserves, and survived the **3,000+ collective hours** of closed-bounty red-teaming that established Constitutional Classifiers as a viable defense category. The cost was the **+23.7%** compute and **+0.38%** harmless-query refusal that motivated the second-generation redesign ([constitutional-classifiers](../sources/constitutional-classifiers.md)).
 
 ### Architecture (second generation)
 
@@ -34,9 +44,10 @@ A two-stage cascade with three component innovations layered into it:
 | Jailbreak success rate | 86% → 4.4% | "Similar robustness" + no universal jailbreak in 1,700h red-teaming |
 | Compute overhead | 23.7% | ~1% |
 | Refusal on harmless queries | 0.38% | 0.05% |
+| Closed-bounty red-team hours | 3,000+ (no universal jailbreak surfaced); live public demo +3,700h with one universal jailbreak surfaced | 1,700 (no universal jailbreak surfaced) |
 | Detected high-risk vulnerability rate | not stated | 0.005 / 1,000 queries (one vulnerability) |
 
-([next-generation-constitutional-classifiers](../sources/next-generation-constitutional-classifiers.md))
+([constitutional-classifiers](../sources/constitutional-classifiers.md), [next-generation-constitutional-classifiers](../sources/next-generation-constitutional-classifiers.md))
 
 ### Residual attack surface
 
@@ -75,6 +86,7 @@ Constitutional Classifiers++ is the second ingested example of converting a name
 
 ## Sources
 
+- [Constitutional Classifiers: Defending against universal jailbreaks](../sources/constitutional-classifiers.md) — 2025-02-03 — **founding source** of the Constitutional Classifiers family; introduces the input/output-classifier-on-synthetic-constitutional-data design; first-generation system delivered 86% → 4.4% jailbreak-success at +23.7% compute / +0.38% over-refusal; 3,000+ hours of closed-bounty red-teaming surfaced no universal jailbreak; live public demo (Feb 3-10, 2025; 339 jailbreakers, ~3,700 hours, 300,000+ interactions) eventually surfaced one universal jailbreak with $55K total bounty payout. Companion paper: arXiv 2501.18837.
 - [Next-generation Constitutional Classifiers: More efficient protection against universal jailbreaks](../sources/next-generation-constitutional-classifiers.md) — 2026-01-09 — second-generation system; ~1% compute overhead, 0.05% harmless refusal, no universal jailbreak in 1,700h red-teaming.
 - [Mitigating the risk of prompt injections in browser use](../sources/prompt-injection-defenses.md) — 2025-11-24 — first ingested *agent-surface* deployment of runtime classifiers from the Constitutional Classifiers family; scans untrusted browser content across hidden-text / manipulated-image / deceptive-UI attack families as one of three defense layers behind Claude for Chrome's 1% Best-of-N ASR.
 
