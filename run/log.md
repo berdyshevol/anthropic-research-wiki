@@ -25,3 +25,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T04:15:48Z] step-3 | raw exists, skipping
 [2026-05-10T04:18:38Z] step-4 | wrote source page + 2 entity pages; updated topics/alignment.md, entities/claude.md, index.md, wiki log
 [2026-05-10T04:18:50Z] step-5 | tasks.md updated
+[2026-05-10T04:19:06Z] step-6 | committed 25eff3d
+[2026-05-10T04:19:07Z] step-7 | done Donating our open-source alignment tool
+[2026-05-10T04:21:22Z] step-0 | setup ok
+[2026-05-10T04:21:23Z] step-1 | picked 2026-05-07 Focus areas for The Anthropic Institute
+[2026-05-10T04:21:24Z] step-2 | slug=anthropic-institute-agenda
+[2026-05-10T04:21:25Z] step-3 | raw exists, skipping
+[2026-05-10T04:24:23Z] step-4 | wrote source page + topic + 2 entity pages; updated entities/petri.md, index.md, wiki log
+[2026-05-10T04:24:30Z] step-5 | tasks.md updated

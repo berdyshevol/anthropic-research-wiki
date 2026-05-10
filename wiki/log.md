@@ -4,6 +4,10 @@ Append-only chronological log of wiki maintenance. Most recent entries on top.
 
 Format: `## [YYYY-MM-DD] op | Title` followed by one or more bullet lines.
 
+## [2026-05-10] ingest | Focus areas for The Anthropic Institute
+- Created: sources/anthropic-institute-agenda.md, topics/policy.md, entities/the-anthropic-institute.md, entities/anthropic-fellow-program.md
+- Updated: entities/petri.md (added Anthropic Fellow Program backlink and second source), index.md (added Policy topic, new source, Project + Organization entries)
+
 ## [2026-05-10] ingest | Donating our open-source alignment tool
 - Created: sources/donating-open-source-petri.md, entities/petri.md, entities/meridian-labs.md
 - Updated: topics/alignment.md (tooling section + sources), entities/claude.md (Petri usage note), index.md (new source, Petri product, Meridian Labs org)

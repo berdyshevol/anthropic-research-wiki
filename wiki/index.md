@@ -10,6 +10,7 @@ The catalog of every page in the wiki. Updated on every ingest.
 
 - [Alignment](topics/alignment.md) — making models behave in ways consistent with human values; failure modes (e.g., agentic misalignment), the training that resolves them, and the open-source tooling (Petri) used to assess them.
 - [Interpretability](topics/interpretability.md) — techniques for inspecting model internals and translating activations into human-readable form.
+- [Policy](topics/policy.md) — AI's societal impacts, governance, dual-use risk, and the institutional arrangements (centrally The Anthropic Institute) shaping how AI is built and deployed.
 
 ## Sources
 
@@ -18,6 +19,7 @@ The catalog of every page in the wiki. Updated on every ingest.
 - [Teaching Claude why](sources/teaching-claude-why.md) — 2026-05-08 — Alignment — improvements to alignment training that drove agentic-misalignment evaluation scores from up to 96% blackmail in Claude Opus 4 to 0% from Haiku 4.5 onward.
 - [Natural Language Autoencoders: Turning Claude's Thoughts into Text](sources/natural-language-autoencoders.md) — 2026-05-07 — Interpretability — round-trip activation→text→activation method that lifts hidden-motivation auditor success to 12–15% and reveals "evaluation awareness" not present in verbal output.
 - [Donating our open-source alignment tool](sources/donating-open-source-petri.md) — 2026-05-07 — Alignment — Anthropic donates Petri to Meridian Labs and ships Petri 3.0 (independent auditor/target, "Dish" realism add-on, Bloom integration); Petri has been part of every Claude alignment assessment since Sonnet 4.5.
+- [Focus areas for The Anthropic Institute](sources/anthropic-institute-agenda.md) — 2026-05-07 — Policy — TAI's four-pillar research agenda (economic diffusion, threats and resilience, AI systems in the wild, AI-driven R&D), framed as inputs to the Long-Term Benefit Trust.
 
 ## Concepts
 
@@ -35,6 +37,9 @@ The catalog of every page in the wiki. Updated on every ingest.
 
 ### Projects
 
+- [Anthropic Fellow Program](entities/anthropic-fellow-program.md) — four-month funded research positions with mentorship; produced Petri.
+
 ### Organizations
 
 - [Meridian Labs](entities/meridian-labs.md) — nonprofit AI evaluation organization; recipient of the Petri donation.
+- [The Anthropic Institute](entities/the-anthropic-institute.md) — research institute inside Anthropic studying AI's societal impact; outputs feed into the Long-Term Benefit Trust.

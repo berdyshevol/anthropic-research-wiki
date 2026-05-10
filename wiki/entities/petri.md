@@ -4,7 +4,7 @@ title: Petri
 slug: petri
 created: 2026-05-10
 updated: 2026-05-10
-sources: [donating-open-source-petri]
+sources: [donating-open-source-petri, anthropic-institute-agenda]
 tags: [tool, alignment, open-source, evaluations]
 ---
 
@@ -16,7 +16,7 @@ Open-source alignment-testing toolbox originally built by Anthropic and donated 
 
 ### Origin
 
-- Originated in the Anthropic Fellows program ([donating-open-source-petri](../sources/donating-open-source-petri.md)).
+- Originated in the [Anthropic Fellow Program](anthropic-fellow-program.md) ([donating-open-source-petri](../sources/donating-open-source-petri.md); program also named in [anthropic-institute-agenda](../sources/anthropic-institute-agenda.md)).
 - Anthropic donated Petri to [Meridian Labs](meridian-labs.md) on 2026-05-07, framed as following the precedent of donating Model Context Protocol (MCP) to the Linux Foundation ([donating-open-source-petri](../sources/donating-open-source-petri.md)).
 
 ### Architecture
@@ -40,10 +40,12 @@ Petri 3.0 (released alongside the donation):
 ## Sources
 
 - [Donating our open-source alignment tool](../sources/donating-open-source-petri.md)
+- [Focus areas for The Anthropic Institute](../sources/anthropic-institute-agenda.md) (mentions the originating Anthropic Fellow Program)
 
 ## Related
 
 - Organization: [Meridian Labs](meridian-labs.md)
+- Project: [Anthropic Fellow Program](anthropic-fellow-program.md)
 - Product: [Claude](claude.md)
 - Concept: [Agentic misalignment](../concepts/agentic-misalignment.md) — among the failure modes Petri is used to detect.
 - Topic: [Alignment](../topics/alignment.md)

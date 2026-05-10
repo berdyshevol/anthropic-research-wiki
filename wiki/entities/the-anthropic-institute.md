@@ -1,0 +1,49 @@
+---
+type: entity
+title: The Anthropic Institute
+slug: the-anthropic-institute
+created: 2026-05-10
+updated: 2026-05-10
+sources: [anthropic-institute-agenda]
+tags: [organization, anthropic, policy, research-institute]
+---
+
+# The Anthropic Institute
+
+A research institute (abbreviated **TAI**) operating inside Anthropic, studying AI's impact on the world from a position of "close contact with frontier AI systems" ([anthropic-institute-agenda](../sources/anthropic-institute-agenda.md)).
+
+## What we know
+
+### Mission and positioning
+
+- TAI's premise is that effective research on AI's societal impacts requires direct contact with frontier model development; this is given as the reason the institute is housed inside Anthropic rather than spun out ([anthropic-institute-agenda](../sources/anthropic-institute-agenda.md)).
+- Outputs are framed as "important inputs" to Anthropic's Long-Term Benefit Trust (LTBT); the article does not specify the governance mechanics of that relationship ([anthropic-institute-agenda](../sources/anthropic-institute-agenda.md)).
+
+### Research agenda (four pillars)
+
+Documented in [Focus areas for The Anthropic Institute](../sources/anthropic-institute-agenda.md):
+
+1. **Economic Diffusion** — AI adoption, firm-level effects, labor markets, sectoral modulation. Tool: Anthropic Economic Index Survey.
+2. **Threats and Resilience** — dual-use risk, offense-defense balance, market-based pricing of AI risk, geopolitical crisis infrastructure.
+3. **AI Systems in the Wild** — group epistemology, critical thinking degradation, human-AI team management, system values, autonomous agent governance, agent-to-agent norms.
+4. **AI-Driven R&D** — governance of autonomous AI development, fire-drill scenarios, telemetry for AI R&D speed, "recursive self-improvement" intervention points, the "jagged frontier" problem.
+
+The agenda is explicitly "living, rather than fixed" ([anthropic-institute-agenda](../sources/anthropic-institute-agenda.md)).
+
+### Affiliated initiatives and tools
+
+Named in the agenda as TAI-related ([anthropic-institute-agenda](../sources/anthropic-institute-agenda.md)):
+
+- **Anthropic Economic Index** — recurring measurement program for AI's economic effects.
+- **[Anthropic Fellow Program](anthropic-fellow-program.md)** — four-month funded research positions with mentorship.
+- **Frontier Red Team** — drives the threat-assessment research agenda.
+- **Project Glasswing** — cyber threat analysis initiative.
+
+## Sources
+
+- [Focus areas for The Anthropic Institute](../sources/anthropic-institute-agenda.md)
+
+## Related
+
+- Topic: [Policy](../topics/policy.md)
+- Project: [Anthropic Fellow Program](anthropic-fellow-program.md)
