@@ -465,3 +465,12 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T11:04:30Z] step-3 | saved raw/2025-06-20-agentic-misalignment.md
 [2026-05-10T11:18:00Z] step-4 | wrote source page; re-grounded concepts/agentic-misalignment.md as foundational source; updated topics/alignment.md, entities/claude.md, index.md, wiki log
 [2026-05-10T11:18:30Z] step-5 | tasks.md updated
+[2026-05-10T11:19:00Z] step-6 | committed 916c340
+[2026-05-10T11:19:01Z] step-7 | done Agentic Misalignment: How LLMs could be insider threats
+
+[2026-05-10T11:11:18Z] step-0 | setup ok
+[2026-05-10T11:11:19Z] step-1 | picked 2025-06-18 Confidential Inference via Trusted Virtual Machines
+[2026-05-10T11:11:20Z] step-2 | slug=confidential-inference-trusted-vms
+[2026-05-10T11:12:10Z] step-3 | saved raw/2025-06-18-confidential-inference-trusted-vms.md
+[2026-05-10T11:18:07Z] step-4 | wrote source page + concepts/confidential-inference.md; updated topics/policy.md, entities/claude.md, index.md, wiki log
+[2026-05-10T11:18:21Z] step-5 | tasks.md updated
