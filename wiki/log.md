@@ -4,6 +4,10 @@ Append-only chronological log of wiki maintenance. Most recent entries on top.
 
 Format: `## [YYYY-MM-DD] op | Title` followed by one or more bullet lines.
 
+## [2025-09-15] ingest | Anthropic Economic Index report: Uneven geographic and enterprise AI adoption
+- Created: sources/economic-index-geography.md
+- Updated: entities/anthropic-economic-index.md (added third report to conversation-derived stream; "Five ingested" → "Six ingested"; new published-findings bullet for Aug 2025 baseline; new sources entry; updated background-not-from-sources caveat), concepts/anthropic-ai-usage-index.md (earliest cross-country leaderboard, first US-state leaderboard with DC AUI 3.82, within-US income elasticity +1.8%, GDP-elasticity stability across Aug → Nov 2025), topics/economic-research.md (replaces stale "earlier reports pending ingest" sentence with full ingest synthesis; new sources-list entry), sources/anthropic-economic-index-january-2026-report.md (corrected Aug 2025 numbers to 47%/49.1% per primary source; cross-link to economic-index-geography in body and table), index.md (new reverse-chron source entry between Oct 2025 and earlier dates; AUI concept and AEI entity lines updated).
+
 ## [2025-10-03] ingest | Building AI for cyber defenders
 - Created: sources/building-ai-cyber-defenders.md
 - Updated: concepts/ai-vulnerability-research.md (added Sonnet 4.5 benchmark numbers + strategic-position section), entities/frontier-red-team.md (added benchmark-evaluation methodology class + red.anthropic.com publication note), entities/claude.md (Sonnet 4.5 cybersecurity profile + expanded Cybersecurity capability section), topics/policy.md (added benchmark→deployment arc framing under Threats and Resilience pillar), sources/mozilla-firefox-security.md (Connections updated with benchmark predecessor), index.md (new source entry; updated Policy topic + AI vulnerability research concept one-liners), wiki/log.md

@@ -59,7 +59,7 @@ See also the new dedicated concept page: [Economic primitives](../concepts/econo
 ### Automation vs. augmentation (a partial reversal)
 
 - **November 2025: 52% augmented (collaborative), 45% automated.**
-- **August 2025: 48% augmented, 49% automated** (the prior September 2025 AEI report's headline).
+- **August 2025: 47% augmented, 49.1% automated** — the prior September 2025 AEI report's headline, **now ingested separately** at [economic-index-geography](economic-index-geography.md), which also documents the directive-automation surge from 27% (Dec 2024) to 39% (Sep 2025) that this report's Nov 2025 numbers partially reverse.
 - **Directive conversations (minimal back-and-forth) fell from 39% to 32%.**
 - The report attributes the shift to product changes that make collaboration more practical: file creation, persistent memory, and Skills ([anthropic-economic-index-january-2026-report](anthropic-economic-index-january-2026-report.md)).
 
@@ -109,7 +109,7 @@ What this report adds to the wiki, beyond what prior AEI sources establish:
 | Empirical anchor | This report | Cross-reference |
 |---|---|---|
 | Top-10 task share, Claude.ai (Nov 2025) | **24%** | Baseline for [Learning Curves](economic-index-march-2026-report.md) (→ 19% Feb 2026) |
-| Augmented vs. automated, Nov 2025 | **52% / 45%** | First reversal of August 2025's 48% / 49% automation lead |
+| Augmented vs. automated, Nov 2025 | **52% / 45%** | First reversal of August 2025's **47% / 49.1%** automation lead, the baseline measured in [economic-index-geography](economic-index-geography.md) |
 | Directive conversations | **39% → 32%** | Attributed to file creation / memory / Skills |
 | Cross-country GDP elasticity of usage | **0.7% per 1% GDP/capita** | First ingested global elasticity |
 | US state convergence | **Gini 0.37 → 0.32 (Aug → Nov 2025)** | Sub-national convergence; companion to [Learning Curves](economic-index-march-2026-report.md)'s top-5-state finding |

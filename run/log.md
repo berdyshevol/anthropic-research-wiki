@@ -394,3 +394,12 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T09:51:30Z] step-3 | saved raw/2025-10-03-building-ai-cyber-defenders.md
 [2026-05-10T10:05:00Z] step-4 | wrote source page; updated concepts/ai-vulnerability-research.md, entities/frontier-red-team.md, entities/claude.md, topics/policy.md, sources/mozilla-firefox-security.md, index.md, wiki log
 [2026-05-10T10:05:30Z] step-5 | tasks.md updated
+[2026-05-10T10:06:00Z] step-6 | committed e309219
+[2026-05-10T10:06:01Z] step-7 | done Building AI for cyber defenders
+
+[2026-05-10T10:00:30Z] step-0 | setup ok
+[2026-05-10T10:00:31Z] step-1 | picked 2025-09-15 Anthropic Economic Index report: Uneven geographic and enterprise AI adoption
+[2026-05-10T10:00:32Z] step-2 | slug=economic-index-geography
+[2026-05-10T10:01:30Z] step-3 | saved raw/2025-09-15-economic-index-geography.md
+[2026-05-10T10:08:00Z] step-4 | wrote source page; updated entities/anthropic-economic-index.md, concepts/anthropic-ai-usage-index.md, topics/economic-research.md, sources/anthropic-economic-index-january-2026-report.md, index.md, wiki log
+[2026-05-10T10:08:30Z] step-5 | tasks.md updated
