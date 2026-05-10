@@ -1050,3 +1050,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T23:42:30Z] step-3 | saved raw/2022-02-15-predictability-and-surprise-in-large-generative-models.md
 [2026-05-10T23:50:00Z] step-4 | wrote source page + concept page; updated topics/societal-impacts.md, index.md, wiki log
 [2026-05-10T23:50:30Z] step-5 | tasks.md updated
+[2026-05-10T23:51:30Z] step-6 | committed 3427116
+[2026-05-10T23:51:31Z] step-7 | done Predictability and Surprise in Large Generative Models
+[2026-05-10T23:49:27Z] step-0 | setup ok
+[2026-05-10T23:49:27Z] step-1 | picked 2021-12-22 A Mathematical Framework for Transformer Circuits
+[2026-05-10T23:49:27Z] step-2 | slug=a-mathematical-framework-for-transformer-circuits
+[2026-05-10T23:49:27Z] step-3 | saved raw/2021-12-22-a-mathematical-framework-for-transformer-circuits.md
+[2026-05-10T23:49:27Z] step-4 | wrote source page + 5 topic/concept/index/log updates (induction-heads concept, in-context-learning source, interpretability topic, index.md, wiki/log.md)
+[2026-05-10T23:49:27Z] step-5 | tasks.md updated
