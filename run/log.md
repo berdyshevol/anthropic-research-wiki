@@ -1006,3 +1006,12 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T22:53:02Z] step-3 | saved raw/2022-07-11-language-models-mostly-know-what-they-know.md
 [2026-05-10T22:58:13Z] step-4 | wrote source page + concept page (self-evaluation); updated topics/alignment.md, topics/societal-impacts.md, sources/red-teaming-..., sources/measuring-progress-..., sources/toy-models-of-superposition.md, index.md, wiki log
 [2026-05-10T22:58:21Z] step-5 | tasks.md updated
+[2026-05-10T22:58:33Z] step-6 | committed e16519c
+[2026-05-10T22:58:33Z] step-7 | done Language Models (Mostly) Know What They Know
+
+[2026-05-10T22:58:56Z] step-0 | setup ok
+[2026-05-10T22:58:56Z] step-1 | picked 2022-06-17 Softmax Linear Units
+[2026-05-10T22:58:56Z] step-2 | slug=softmax-linear-units
+[2026-05-10T23:00:00Z] step-3 | saved raw/2022-06-17-softmax-linear-units.md
+[2026-05-10T23:08:00Z] step-4 | wrote source page; updated topics/interpretability.md, concepts/superposition.md, concepts/privileged-basis.md, sources/toy-models-of-superposition.md, sources/language-models-mostly-know-what-they-know.md, sources/red-teaming-..., index.md, wiki log
+[2026-05-10T23:11:10Z] step-5 | tasks.md updated

@@ -133,7 +133,7 @@ The agent (see [process_link.md](process_link.md)) picks the topmost `[ ]` entry
 - [x] 2022-09-14 | Interpretability | Toy Models of Superposition | https://www.anthropic.com/research/toy-models-of-superposition
 - [x] 2022-08-22 | Societal Impacts | Red Teaming Language Models to Reduce Harms: Methods, Scaling Behaviors, and Lessons Learned | https://www.anthropic.com/research/red-teaming-language-models-to-reduce-harms-methods-scaling-behaviors-and-lessons-learned
 - [x] 2022-07-11 | Alignment | Language Models (Mostly) Know What They Know | https://www.anthropic.com/research/language-models-mostly-know-what-they-know
-- [ ] 2022-06-17 | Interpretability | Softmax Linear Units | https://www.anthropic.com/research/softmax-linear-units
+- [x] 2022-06-17 | Interpretability | Softmax Linear Units | https://www.anthropic.com/research/softmax-linear-units
 - [ ] 2022-05-21 | Interpretability | Scaling Laws and Interpretability of Learning from Repeated Data | https://www.anthropic.com/research/scaling-laws-and-interpretability-of-learning-from-repeated-data
 - [ ] 2022-04-12 | Alignment | Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback | https://www.anthropic.com/research/training-a-helpful-and-harmless-assistant-with-reinforcement-learning-from-human-feedback
 - [ ] 2022-03-08 | Interpretability | In-context Learning and Induction Heads | https://www.anthropic.com/research/in-context-learning-and-induction-heads
