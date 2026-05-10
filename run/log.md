@@ -668,3 +668,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T15:08:30Z] step-3 | saved raw/2024-10-22-developing-computer-use.md
 [2026-05-10T15:25:00Z] step-4 | wrote source page + new concept (computer-use); updated topics/product.md, concepts/prompt-injection.md, concepts/agents.md, entities/claude.md, sources/evaluating-feature-steering.md, index.md, wiki log
 [2026-05-10T15:25:10Z] step-5 | tasks.md updated
+[2026-05-10T15:25:30Z] step-6 | committed 0aad29d
+[2026-05-10T15:25:31Z] step-7 | done Developing a computer use model
+[2026-05-10T15:30:00Z] step-0 | setup ok
+[2026-05-10T15:30:01Z] step-1 | picked 2024-10-18 Sabotage evaluations for frontier models
+[2026-05-10T15:30:02Z] step-2 | slug=sabotage-evaluations
+[2026-05-10T15:35:00Z] step-3 | saved raw/2024-10-18-sabotage-evaluations.md
+[2026-05-10T15:55:00Z] step-4 | wrote source page + new concept (sabotage-evaluations); updated topics/alignment.md, concepts/shade-arena.md, concepts/scalable-oversight.md, sources/forecasting-rare-behaviors.md, entities/claude.md, index.md, wiki log
+[2026-05-10T15:56:00Z] step-5 | tasks.md updated
