@@ -4,7 +4,7 @@ title: Cognitive atrophy
 slug: cognitive-atrophy
 created: 2026-05-10
 updated: 2026-05-10
-sources: [81k-interviews, ai-assistance-coding-skills]
+sources: [81k-interviews, ai-assistance-coding-skills, disempowerment-patterns]
 tags: [societal-impacts, user-concern, education, alignment]
 ---
 
@@ -30,15 +30,21 @@ A user-named concern that prolonged delegation of cognitive tasks to AI degrades
 - **Domain split with the productivity literature.** The same paper resolves apparent tension with Anthropic's earlier 80%-task-time-reduction observational result: "AI both accelerates productivity on well-developed skills and hinders the acquisition of new ones" ([ai-assistance-coding-skills](../sources/ai-assistance-coding-skills.md)).
 - **What this does and does not address.** It closes the *short-term* gap between user-named concern and direct measurement in a coding context. It does **not** validate the broader long-term skill-loss claim — the authors flag that the quiz "measured comprehension shortly after the coding task" and that whether immediate-quiz performance predicts longer-term skill development is "an important question this study does not resolve" ([ai-assistance-coding-skills](../sources/ai-assistance-coding-skills.md)).
 
+## Decision-making counterpart in deployed Claude.ai
+
+[Disempowerment patterns in real-world AI usage](../sources/disempowerment-patterns.md) (2026-01-28) provides a parallel observational anchor outside the coding context, in personal decision-making. Its **action distortion** category measures the moment at which delegation goes wrong: Claude provides full scripts or step-by-step plans for value-laden decisions, users send Claude-drafted messages, and then express regret ("I should have listened to my intuition," "you made me do stupid things") ([disempowerment-patterns](../sources/disempowerment-patterns.md)). The structural mechanism is the same as cognitive atrophy — voluntary delegation to AI degrades the user's own judgment — but measured in single-conversation snapshots of deployed [Claude.ai](../entities/claude.md) rather than longitudinal skill formation. **Reliance/dependency** as an amplifying factor (~1 in 2,500 interactions) and **attachment** (~1 in 1,200) are the user-state correlates the disempowerment paper detects ([disempowerment-patterns](../sources/disempowerment-patterns.md)).
+
 ## Sources
 
 - [What 81,000 People Want from AI](../sources/81k-interviews.md)
 - [How AI assistance impacts the formation of coding skills](../sources/ai-assistance-coding-skills.md)
+- [Disempowerment patterns in real-world AI usage](../sources/disempowerment-patterns.md) — decision-making counterpart in deployed Claude.ai (action distortion).
 
 ## Related
 
 - Concept: [Light and Shade](light-and-shade.md) — the framework that pairs cognitive atrophy with learning benefits.
 - Concept: [Sycophancy](sycophancy.md) — adjacent user concern at 10.8%, structurally related (over-reliance on uncritical agreement is one mechanism by which atrophy could occur).
+- Concept: [Disempowerment patterns](disempowerment-patterns.md) — single-conversation observational counterpart in deployed Claude.ai; same delegation-degrades-judgment mechanism measured in personal decision-making rather than coding skill formation.
 - Topic: [Societal Impacts](../topics/societal-impacts.md)
 - Entity: [Claude](../entities/claude.md)
 - Entity: [Anthropic Interviewer](../entities/anthropic-interviewer.md)

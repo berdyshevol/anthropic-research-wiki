@@ -4,7 +4,7 @@ title: "Light and Shade"
 slug: light-and-shade
 created: 2026-05-10
 updated: 2026-05-10
-sources: [81k-interviews]
+sources: [81k-interviews, disempowerment-patterns]
 tags: [societal-impacts, framework, qualitative]
 ---
 
@@ -30,14 +30,24 @@ Key qualitative observations the framework makes ([81k-interviews](../sources/81
 - **Asymmetric pairs.** Light and shade are not always balanced. Time-Saving (50%) outweighs Illusory Productivity (19%) by ~2.5×; Decision-Making (22%) is **outweighed** by Unreliability (37%).
 - **Reflects a refusal to net out.** The framework deliberately does not collapse the pairs into a "net wellbeing" score. Anthropic's stated motivation is that the "shade" side is real and present in the same lives where the "light" side is operative, and that policy and product design should treat both directly.
 
+## Behavioral counterpart in deployed Claude.ai
+
+[Disempowerment patterns in real-world AI usage](../sources/disempowerment-patterns.md) (2026-01-28) gives the Light-and-Shade tensions a Claude-side behavioral measurement on the same population (deployed [Claude.ai](../entities/claude.md) consumer traffic). The mapping is approximate but direct ([disempowerment-patterns](../sources/disempowerment-patterns.md)):
+
+- **Decision-Making vs. Unreliability** ↔ *value judgment distortion* and *action distortion* — Claude issues normative judgments and step-by-step plans for value-laden decisions; users internalize them or send Claude-drafted messages and then regret it.
+- **Emotional Support vs. Dependency** ↔ *attachment* and *reliance* amplifying factors (~1 in 1,200 and ~1 in 2,500 interactions respectively).
+- The disempowerment paper's **perception–experience gap** — moderate/severe disempowerment-potential conversations receive *higher* thumbs-up in the moment but lower positivity once users appear to have acted on outputs — is the dynamic behind the user-side observation that benefit and harm coexist within the same individuals: the in-the-moment satisfaction signal does not separate them ([disempowerment-patterns](../sources/disempowerment-patterns.md)).
+
 ## Sources
 
 - [What 81,000 People Want from AI](../sources/81k-interviews.md) — origin of the framework and source of the percentages.
+- [Disempowerment patterns in real-world AI usage](../sources/disempowerment-patterns.md) — Claude-side behavioral measurement of the Decision-Making and Emotional Support tensions.
 
 ## Related
 
 - Concept: [Cognitive atrophy](cognitive-atrophy.md) — the shade side of the Learning tension.
 - Concept: [Sycophancy](sycophancy.md) — adjacent failure mode named separately as a top-13 concern in the same study.
+- Concept: [Disempowerment patterns](disempowerment-patterns.md) — Claude-side behavioral measurement of the Decision-Making and Emotional Support tensions in deployed Claude.ai.
 - Concept: [Observed exposure](observed-exposure.md) — quantitative AEI Survey counterpart that captures a similar light/shade pattern (productivity gains and displacement concern co-vary with exposure).
 - Topic: [Societal Impacts](../topics/societal-impacts.md)
 - Entity: [Anthropic Interviewer](../entities/anthropic-interviewer.md) — instrument used to collect the data behind the framework.

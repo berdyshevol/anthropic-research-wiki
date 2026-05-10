@@ -217,3 +217,12 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T06:54:30Z] step-3 | saved raw/2026-01-29-ai-assistance-coding-skills.md
 [2026-05-10T07:00:40Z] step-4 | wrote source page; updated topics/alignment.md, concepts/cognitive-atrophy.md, concepts/ai-fluency.md, entities/claude.md, entities/anthropic-fellow-program.md, index.md, wiki log
 [2026-05-10T07:00:55Z] step-5 | tasks.md updated
+[2026-05-10T07:01:10Z] step-6 | committed d7be965
+[2026-05-10T07:01:11Z] step-7 | done How AI assistance impacts the formation of coding skills
+
+[2026-05-10T07:01:46Z] step-0 | setup ok
+[2026-05-10T07:01:46Z] step-1 | picked 2026-01-28 Disempowerment patterns in real-world AI usage
+[2026-05-10T07:01:46Z] step-2 | slug=disempowerment-patterns
+[2026-05-10T07:03:07Z] step-3 | saved raw/2026-01-28-disempowerment-patterns.md
+[2026-05-10T07:09:10Z] step-4 | wrote source page + concepts/disempowerment-patterns.md; updated topics/alignment.md, concepts/sycophancy.md, concepts/cognitive-atrophy.md, concepts/light-and-shade.md, index.md, wiki log
+[2026-05-10T07:09:16Z] step-5 | tasks.md updated
