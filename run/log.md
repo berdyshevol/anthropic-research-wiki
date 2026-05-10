@@ -555,3 +555,12 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T12:38:30Z] step-3 | saved raw/2025-03-27-tracing-thoughts-language-model.md
 [2026-05-10T12:48:00Z] step-4 | wrote source page; re-grounded concepts/circuit-tracing.md as foundational source; updated topics/interpretability.md, concepts/chain-of-thought-faithfulness.md, sources/reasoning-models-dont-say-think.md, sources/open-source-circuit-tracing.md, entities/claude.md, index.md, wiki log
 [2026-05-10T12:48:30Z] step-5 | tasks.md updated
+[2026-05-10T12:49:00Z] step-6 | committed 5361135
+[2026-05-10T12:49:01Z] step-7 | done Tracing the thoughts of a large language model
+
+[2026-05-10T12:52:10Z] step-0 | setup ok
+[2026-05-10T12:52:11Z] step-1 | picked 2025-03-13 Auditing language models for hidden objectives
+[2026-05-10T12:52:12Z] step-2 | slug=auditing-hidden-objectives
+[2026-05-10T12:53:08Z] step-3 | saved raw/2025-03-13-auditing-hidden-objectives.md
+[2026-05-10T13:02:50Z] step-4 | wrote source page + concepts/alignment-audits.md; updated topics/alignment.md, topics/interpretability.md, concepts/sycophancy.md, concepts/persona-selection-model.md, concepts/natural-language-autoencoders.md, entities/petri.md, entities/claude.md, index.md, wiki log
+[2026-05-10T13:03:03Z] step-5 | tasks.md updated
