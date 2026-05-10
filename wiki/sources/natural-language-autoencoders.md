@@ -10,7 +10,7 @@ updated: 2026-05-10
 category: Interpretability
 authors: not listed
 sources: [natural-language-autoencoders]
-tags: [interpretability, activation-explanations, auditing, evaluation-awareness]
+tags: [interpretability, activation-explanations, auditing, evaluation-awareness, introspection]
 ---
 
 # Natural Language Autoencoders: Turning Claude's Thoughts into Text
@@ -51,4 +51,5 @@ Anthropic introduces [Natural Language Autoencoders](../concepts/natural-languag
 - Sits inside the broader [Interpretability](../topics/interpretability.md) topic.
 - Applied to [Claude](../entities/claude.md) Opus 4.6, Mythos Preview, and Haiku 3.5.
 - The 16%/26% "evaluation awareness" gap between NLA traces and verbal output is relevant to the [Alignment](../topics/alignment.md) topic — particularly to auditing methodology limitations flagged in [Teaching Claude why](teaching-claude-why.md), which notes that current auditing methodology is "insufficient to rule out scenarios where Claude might take catastrophic autonomous action."
+- **Sibling probe of hidden internal state from the opposite direction.** [Signs of introspection in large language models](introspection.md) (2025-10-29) reads internal Claude state by *asking the model itself*: inject a concept's activation pattern into an unrelated context, then ask the model whether it notices. NLAs read activations from outside; introspection asks the model to read them from inside. NLAs work where the model never verbalizes the state (16%/26% evaluation awareness vs. <1% verbal); introspection works only ~20% of the time on Claude Opus 4.1 even with the activation injected and the prompt explicitly asking — together they bracket how much hidden Claude state can be surfaced through verbalization, with NLAs the cheaper and more reliable upper bound today.
 - Released artifacts: research paper at transformer-circuits.pub, training code and trained NLAs for open models on GitHub, interactive demo on Neuronpedia.

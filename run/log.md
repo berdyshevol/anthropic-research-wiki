@@ -350,3 +350,12 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T09:14:30Z] step-3 | saved raw/2025-11-04-deprecation-commitments.md
 [2026-05-10T09:18:30Z] step-4 | wrote source page; updated model-deprecation, agentic-misalignment, claude, topics/alignment, index, wiki log
 [2026-05-10T09:18:50Z] step-5 | tasks.md updated
+[2026-05-10T09:19:10Z] step-6 | committed 9a80801
+[2026-05-10T09:19:11Z] step-7 | done Commitments on model deprecation and preservation
+
+[2026-05-10T09:21:09Z] step-0 | setup ok
+[2026-05-10T09:21:25Z] step-1 | picked 2025-10-29 Signs of introspection in large language models
+[2026-05-10T09:21:26Z] step-2 | slug=introspection
+[2026-05-10T09:23:00Z] step-3 | saved raw/2025-10-29-introspection.md
+[2026-05-10T09:35:00Z] step-4 | wrote source page + concepts/introspection.md; updated topics/interpretability.md, entities/claude.md, concepts/emotion-vectors.md, sources/natural-language-autoencoders.md, index.md, wiki log
+[2026-05-10T09:35:05Z] step-5 | tasks.md updated

@@ -4,7 +4,7 @@ title: Emotion vectors
 slug: emotion-vectors
 created: 2026-05-10
 updated: 2026-05-10
-sources: [emotion-concepts-function, assistant-axis]
+sources: [emotion-concepts-function, assistant-axis, introspection]
 tags: [interpretability, alignment, steering]
 ---
 
@@ -39,6 +39,8 @@ The framing is explicitly **functional**: emotion vectors are measurable activat
 
 Activation steering is the experimental lever used to establish causality: at inference time the emotion vector is artificially amplified or reduced, and downstream behavior is measured. In this study, steering was used both to validate the identified vectors (preferences) and to demonstrate causal influence on alignment-relevant outcomes (blackmail, reward-hacking) ([emotion-concepts-function](../sources/emotion-concepts-function.md)).
 
+The same activation-manipulation primitive — locate a direction, push activations along it — is repurposed in [Signs of introspection in large language models](../sources/introspection.md) as a *self-report* probe rather than a behavioral one: a concept's activation pattern is injected into an unrelated context and the model is asked whether it notices. The dependent variable is the model's own report rather than its blackmail/reward-hacking rate. Success is inconsistent (~20% on Claude Opus 4.1) but flags the injection *before* the concept appears verbally in successful cases, suggesting Claude has limited [introspection](introspection.md) over the kind of activation pattern this concept describes ([introspection](../sources/introspection.md)).
+
 ## Practical implications proposed
 
 - **Monitoring.** Use emotion vector activation as an early-warning signal for misaligned behavior — particularly valuable when output-level signals are absent ([emotion-concepts-function](../sources/emotion-concepts-function.md)).
@@ -56,6 +58,7 @@ Activation steering is the experimental lever used to establish causality: at in
 
 - [Emotion concepts and their function in a large language model](../sources/emotion-concepts-function.md)
 - [The assistant axis: situating and stabilizing the character of large language models](../sources/assistant-axis.md)
+- [Signs of introspection in large language models](../sources/introspection.md)
 
 ## Related
 
@@ -66,4 +69,5 @@ Activation steering is the experimental lever used to establish causality: at in
 - Concept: [Natural language autoencoders](natural-language-autoencoders.md) — sibling activation-explanation method
 - Concept: [Model diffing](model-diffing.md) — cross-model named-direction method that uses the same steering-as-validation primitive
 - Concept: [Assistant Axis](assistant-axis.md) — sibling named-direction method on a different family of directions; same steering-as-validation primitive; first ingested example of converting a named direction into a deployable safety lever via activation capping.
+- Concept: [Introspection](introspection.md) — same activation-manipulation primitive; self-report rather than behavioral dependent variable.
 - Entity: [Claude](../entities/claude.md)
