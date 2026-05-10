@@ -528,3 +528,12 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T12:00:28Z] step-3 | saved raw/2025-04-08-anthropic-education-report-how-university-students-use-claude.md
 [2026-05-10T12:09:50Z] step-4 | wrote source page; updated topics/societal-impacts.md, entities/claude.md, concepts/cognitive-atrophy.md, concepts/ai-fluency.md, sources/anthropic-education-report-how-educators-use-claude.md, sources/ai-fluency-index.md, index.md, wiki log
 [2026-05-10T12:10:11Z] step-5 | tasks.md updated
+[2026-05-10T12:10:26Z] step-6 | committed ee6f153
+[2026-05-10T12:10:27Z] step-7 | done Anthropic Education Report: How university students use Claude
+
+[2026-05-10T12:11:24Z] step-0 | setup ok
+[2026-05-10T12:11:30Z] step-1 | picked 2025-04-03 Reasoning models don't always say what they think
+[2026-05-10T12:11:31Z] step-2 | slug=reasoning-models-dont-say-think
+[2026-05-10T12:13:30Z] step-3 | saved raw/2025-04-03-reasoning-models-dont-say-think.md
+[2026-05-10T12:23:00Z] step-4 | wrote source page + concepts/chain-of-thought-faithfulness.md; updated topics/alignment.md, concepts/reward-hacking.md, concepts/agentic-misalignment.md, concepts/shade-arena.md, entities/claude.md, index.md, wiki log
+[2026-05-10T12:23:30Z] step-5 | tasks.md updated
