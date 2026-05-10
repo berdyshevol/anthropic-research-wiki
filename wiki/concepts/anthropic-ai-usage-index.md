@@ -4,7 +4,7 @@ title: Anthropic AI Usage Index
 slug: anthropic-ai-usage-index
 created: 2026-05-10
 updated: 2026-05-10
-sources: [how-australia-uses-claude]
+sources: [how-australia-uses-claude, india-brief-economic-index]
 tags: [economic-research, anthropic-economic-index, metric, adoption]
 ---
 
@@ -24,6 +24,7 @@ The denominator uses working-age population (rather than total population) so th
 
 - **Australia (country level): AUI ≈ 4.1**, 7th globally — behind Singapore, Israel, Luxembourg, Switzerland, the United States, and Canada ([how-australia-uses-claude](../sources/how-australia-uses-claude.md)).
 - **Australian state-level dispersion (Feb 2026 sample):** New South Wales and Victoria sit at **~1.19–1.20**; Western Australia at **0.68**; Tasmania at **0.32**; Northern Territory at **0.12**. The state-level AUI distribution does *not* track aggregate state income — high-GSP WA and NT have low AUI, while slightly-below-average-income NSW and Victoria lead — and the brief attributes this to workforce composition rather than wealth ([how-australia-uses-claude](../sources/how-australia-uses-claude.md)).
+- **India (country level, Nov 2025 sample): no published AUI value, but the absolute-vs-per-capita inversion is reported qualitatively.** India is **2nd globally on absolute Claude.ai usage at 5.8% of conversations** but ranks **101st of 116 countries on per-capita adoption** — the same kind of large-country, geographically-concentrated profile the AUI metric was designed to surface, here described in narrative rather than numerical AUI form ([india-brief-economic-index](../sources/india-brief-economic-index.md)). The cross-country contrast with Australia (small population, AUI ≈ 4.1, broad workforce-composition adoption) and India (large population, low per-capita rank, adoption concentrated in IT-sector states) is the cleanest empirical anchor in the wiki for the metric's intended interpretation: AUI separates *intensity* of adoption per worker from absolute traffic volume.
 
 ### Interpretation caveats
 
@@ -36,6 +37,7 @@ The denominator uses working-age population (rather than total population) so th
 ## Sources
 
 - [How Australia Uses Claude: Findings from the Anthropic Economic Index](../sources/how-australia-uses-claude.md)
+- [India Country Brief: The Anthropic Economic Index](../sources/india-brief-economic-index.md) — does not publish a numerical AUI but describes the same absolute-vs-per-capita inversion (2nd globally on absolute share, 101st of 116 per-capita) the metric was built to surface.
 
 ## Related
 

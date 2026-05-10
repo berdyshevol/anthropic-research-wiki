@@ -201,3 +201,13 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T06:36:30Z] step-3 | saved raw/2026-02-18-measuring-agent-autonomy.md
 [2026-05-10T06:42:39Z] step-4 | wrote source page; updated concepts/agents.md, concepts/long-running-agents.md, topics/societal-impacts.md, entities/claude.md, sources/trustworthy-agents.md, index.md, wiki log
 [2026-05-10T06:42:50Z] step-5 | tasks.md updated
+[2026-05-10T06:43:00Z] step-6 | committed 16e56d2
+[2026-05-10T06:43:01Z] step-7 | done Measuring AI agent autonomy in practice
+[2026-05-10T06:43:32Z] step-0 | setup ok
+[2026-05-10T06:43:33Z] step-1 | picked 2026-02-16 India Country Brief: The Anthropic Economic Index
+[2026-05-10T06:43:34Z] step-2 | slug=india-brief-economic-index
+[2026-05-10T06:44:19Z] step-3 | saved raw/2026-02-16-india-brief-economic-index.md
+[2026-05-10T06:50:00Z] step-4 | wrote source page; updated concepts/anthropic-ai-usage-index.md, entities/anthropic-economic-index.md, topics/economic-research.md, entities/claude.md, sources/how-australia-uses-claude.md, index.md, wiki log
+[2026-05-10T06:50:12Z] step-5 | tasks.md updated
+[2026-05-10T06:50:24Z] step-6 | committed 2be6d7b
+[2026-05-10T06:50:25Z] step-7 | done India Country Brief: The Anthropic Economic Index
