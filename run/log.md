@@ -748,3 +748,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T16:56:10Z] step-3 | saved raw/2024-06-06-testing-and-mitigating-elections-related-risks.md
 [2026-05-10T17:06:30Z] step-4 | wrote source page + 2 new concepts (PVT, election-integrity) + 7 cross-ref updates (claude-character, clio source/concept, developing-computer-use source, computer-use concept, policy topic, index, log)
 [2026-05-10T17:06:30Z] step-5 | tasks.md updated
+[2026-05-10T17:06:51Z] step-6 | committed 55751e1
+[2026-05-10T17:06:51Z] step-7 | done Testing and mitigating elections-related risks
+[2026-05-10T17:07:39Z] step-0 | setup ok
+[2026-05-10T17:07:40Z] step-1 | picked 2024-05-21 Mapping the Mind of a Large Language Model
+[2026-05-10T17:07:41Z] step-2 | slug=mapping-mind-language-model
+[2026-05-10T17:08:30Z] step-3 | saved raw/2024-05-21-mapping-mind-language-model.md
+[2026-05-10T17:30:00Z] step-4 | wrote source page; re-anchored interp topic + sparse-autoencoders + feature-steering + sycophancy + claude entity (new earliest Claude+test-subject source) + neuronpedia (new earliest mention); demoted prior earliest-source claims on engineering-challenges-interpretability, claude-character, testing-and-mitigating-elections-related-risks, evaluating-feature-steering across topics/alignment, topics/policy, sources/claude-character, sources/testing-and-mitigating-elections-related-risks, concepts/character-training, concepts/claude-constitution, concepts/assistant-axis; index.md (new source entry at chronological floor + Interpretability/Alignment topic blurbs re-anchored + Character training concept blurb demoted + claude-character source-list bullet demoted + testing-and-mitigating-elections-related-risks source-list bullet demoted); wiki log entry
+[2026-05-10T17:30:30Z] step-5 | tasks.md updated

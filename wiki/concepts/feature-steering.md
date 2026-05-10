@@ -4,13 +4,13 @@ title: Feature steering
 slug: feature-steering
 created: 2026-05-10
 updated: 2026-05-10
-sources: [evaluating-feature-steering, persona-vectors, emotion-concepts-function, assistant-axis, auditing-hidden-objectives]
+sources: [mapping-mind-language-model, evaluating-feature-steering, persona-vectors, emotion-concepts-function, assistant-axis, auditing-hidden-objectives]
 tags: [interpretability, steering, sparse-autoencoders, alignment]
 ---
 
 # Feature steering
 
-**Modifying a language model's behavior by adding a constant times an interpretable direction in the model's residual stream during inference.** The direction is typically discovered by [dictionary learning](sparse-autoencoders.md) on internal activations; the steering operation is `activation += factor × feature_direction`. Introduced in the wiki by [Evaluating feature steering: A case study in mitigating social biases](../sources/evaluating-feature-steering.md) (2024-10-25, the wiki's earliest ingested source overall) ([evaluating-feature-steering](../sources/evaluating-feature-steering.md)).
+**Modifying a language model's behavior by adding a constant times an interpretable direction in the model's residual stream during inference.** The direction is typically discovered by [dictionary learning](sparse-autoencoders.md) on internal activations; the steering operation is `activation += factor × feature_direction`. The wiki's **earliest ingested in-Claude feature-steering demonstration** is now [Mapping the Mind of a Large Language Model](../sources/mapping-mind-language-model.md) (2024-05-21, Anthropic) — the public-facing announcement of the *Scaling Monosemanticity* result on Claude 3 Sonnet, with **causal validation by amplifying or suppressing features** (Golden Gate Bridge, sycophantic praise, scam email, code backdoors, biological-weapons, secrecy, power-seeking). Amplifying the Golden Gate Bridge feature caused Claude to declare "I am the Golden Gate Bridge"; activating the scam-email feature overcame harmlessness training and enabled scam-email drafting ([mapping-mind-language-model](../sources/mapping-mind-language-model.md)). The systematic operationalization of the steering–capability tradeoff arrives ~5 months later in [Evaluating feature steering: A case study in mitigating social biases](../sources/evaluating-feature-steering.md) (2024-10-25), with 29 candidate social-bias features on a 34M-parameter SAE and the **"feature steering sweet spot"** of -5 to 5 ([evaluating-feature-steering](../sources/evaluating-feature-steering.md)).
 
 The framing is **inference-time and continuous**: a single scalar (the *steering factor*) controls how much the named direction is amplified or suppressed.
 
@@ -59,7 +59,8 @@ Feature steering is the **earliest ingested member** of Anthropic's named-direct
 
 ## Sources
 
-- [Evaluating feature steering: A case study in mitigating social biases](../sources/evaluating-feature-steering.md) — founding article; Claude 3 Sonnet, 34M-parameter SAE, 29 features, BBQ + MMLU + PubMedQA + model-written-evals; the "feature steering sweet spot" of -5 to 5.
+- [Mapping the Mind of a Large Language Model](../sources/mapping-mind-language-model.md) — 2024-05-21 — **wiki's earliest ingested in-Claude feature-steering demonstration** (~5 months earlier than [Evaluating feature steering](../sources/evaluating-feature-steering.md)); Anthropic's public-facing announcement of *Scaling Monosemanticity* on Claude 3 Sonnet; causal validation by amplifying / suppressing the Golden Gate Bridge, sycophantic-praise, scam-email, code-backdoors, biological-weapons, secrecy, and power-seeking features; predates the systematic capability-tradeoff scaffolding by ~5 months.
+- [Evaluating feature steering: A case study in mitigating social biases](../sources/evaluating-feature-steering.md) — 2024-10-25 — **wiki's earliest *systematic* feature-steering article** (no longer the founding feature-steering source — that is now [Mapping the Mind of a Large Language Model](../sources/mapping-mind-language-model.md), ~5 months earlier); Claude 3 Sonnet, 34M-parameter SAE, 29 features, BBQ + MMLU + PubMedQA + model-written-evals; the "feature steering sweet spot" of -5 to 5.
 - [Persona vectors: Monitoring and controlling character traits in language models](../sources/persona-vectors.md) — generalizes feature steering to trait-agnostic automated extraction; introduces preventative training-time steering.
 - [Emotion concepts and their function in a large language model](../sources/emotion-concepts-function.md) — 171 emotion-vector directions in Claude Sonnet 4.5; Claude-targeted feature steering.
 - [The assistant axis](../sources/assistant-axis.md) — activation capping as bounded feature steering deployment lever.

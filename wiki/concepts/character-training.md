@@ -87,7 +87,7 @@ Activation capping addresses (2) without rebuilding the model. Character trainin
 
 ## Sources
 
-- [Claude's Character](../sources/claude-character.md) — 2024-06-08 — founding article; **wiki's earliest ingested Claude source overall**; introduces character training as Anthropic's term-of-art and announces Claude 3 as the first model with the technique applied.
+- [Claude's Character](../sources/claude-character.md) — 2024-06-08 — founding article (no longer the wiki's earliest ingested Claude source overall — that is now [Mapping the Mind of a Large Language Model](../sources/mapping-mind-language-model.md), 2024-05-21, on Claude 3 Sonnet specifically); introduces character training as Anthropic's term-of-art and announces Claude 3 as the first model with the technique applied.
 - [Claude's new constitution](../sources/claude-new-constitution.md) — 2026-01-22 — textual generalization from per-trait list to CC0-licensed values document.
 - [Exploring model welfare](../sources/exploring-model-welfare.md) — 2025-04-24 — names Claude's Character as one of four cross-cutting research lenses for model welfare.
 - [The persona selection model](../sources/persona-selection-model.md) — 2026-02-23 — theoretical formalization of why character training generalizes (behavior implies persona).
