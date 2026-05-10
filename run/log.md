@@ -716,3 +716,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T16:18:00Z] step-3 | saved raw/2024-06-28-circuits-updates-june-2024.md
 [2026-05-10T16:32:00Z] step-4 | wrote source page; updated concepts/sparse-autoencoders.md, concepts/sae-evals.md, topics/interpretability.md, sources/circuits-updates-july-2024.md, sources/circuits-updates-august-2024.md, index.md (re-anchored as wiki earliest-overall + earliest SAE-related), wiki log
 [2026-05-10T16:32:30Z] step-5 | tasks.md updated
+[2026-05-10T16:32:50Z] step-6 | committed cfeda07
+[2026-05-10T16:32:51Z] step-7 | done Circuits Updates – June 2024
+[2026-05-10T16:25:20Z] step-0 | setup ok
+[2026-05-10T16:25:21Z] step-1 | picked 2024-06-17 Sycophancy to subterfuge: Investigating reward tampering in language models
+[2026-05-10T16:25:22Z] step-2 | slug=reward-tampering
+[2026-05-10T16:26:00Z] step-3 | saved raw/2024-06-17-reward-tampering.md
+[2026-05-10T16:35:00Z] step-4 | wrote source page + new reward-tampering concept page; updated reward-hacking, sycophancy, alignment-faking concepts, topics/alignment.md, index.md, wiki log
+[2026-05-10T16:35:30Z] step-5 | tasks.md updated
