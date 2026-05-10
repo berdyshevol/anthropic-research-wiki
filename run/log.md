@@ -756,3 +756,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T17:08:30Z] step-3 | saved raw/2024-05-21-mapping-mind-language-model.md
 [2026-05-10T17:30:00Z] step-4 | wrote source page; re-anchored interp topic + sparse-autoencoders + feature-steering + sycophancy + claude entity (new earliest Claude+test-subject source) + neuronpedia (new earliest mention); demoted prior earliest-source claims on engineering-challenges-interpretability, claude-character, testing-and-mitigating-elections-related-risks, evaluating-feature-steering across topics/alignment, topics/policy, sources/claude-character, sources/testing-and-mitigating-elections-related-risks, concepts/character-training, concepts/claude-constitution, concepts/assistant-axis; index.md (new source entry at chronological floor + Interpretability/Alignment topic blurbs re-anchored + Character training concept blurb demoted + claude-character source-list bullet demoted + testing-and-mitigating-elections-related-risks source-list bullet demoted); wiki log entry
 [2026-05-10T17:30:30Z] step-5 | tasks.md updated
+[2026-05-10T17:31:00Z] step-6 | committed 147e729
+[2026-05-10T17:31:01Z] step-7 | done Mapping the Mind of a Large Language Model
+[2026-05-10T17:23:32Z] step-0 | setup ok
+[2026-05-10T17:23:33Z] step-1 | picked 2024-04-26 Circuits Updates – April 2024
+[2026-05-10T17:23:34Z] step-2 | slug=circuits-updates-april-2024
+[2026-05-10T17:32:30Z] step-3 | saved raw/2024-04-26-circuits-updates-april-2024.md
+[2026-05-10T17:55:00Z] step-4 | wrote source page; updated topics/interpretability.md (re-anchored as wiki earliest), concepts/sparse-autoencoders.md (re-anchored as wiki earliest SAE source), sources/circuits-updates-june-2024.md (April update as direct predecessor; cited-by-name framing), sources/mapping-mind-language-model.md (demoted from earliest overall to second-earliest), index.md (Interpretability topic one-liner re-anchored, Mapping the Mind demoted, new April source list entry, Sparse autoencoders concept one-liner re-anchored), wiki log entry
+[2026-05-10T17:55:30Z] step-5 | tasks.md updated
