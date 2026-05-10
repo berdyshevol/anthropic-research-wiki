@@ -501,3 +501,12 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T11:37:13Z] step-3 | saved raw/2025-04-28-impact-software-development.md
 [2026-05-10T11:42:07Z] step-4 | wrote source page; updated entities/anthropic-economic-index.md, topics/economic-research.md, index.md, wiki log (now earliest ingested AEI report)
 [2026-05-10T11:42:27Z] step-5 | tasks.md updated
+[2026-05-10T11:42:49Z] step-6 | committed c5e5075
+[2026-05-10T11:42:50Z] step-7 | done Anthropic Economic Index: AI's impact on software development
+
+[2026-05-10T11:43:38Z] step-0 | setup ok
+[2026-05-10T11:43:39Z] step-1 | picked 2025-04-24 Exploring model welfare
+[2026-05-10T11:43:40Z] step-2 | slug=exploring-model-welfare
+[2026-05-10T11:45:16Z] step-3 | saved raw/2025-04-24-exploring-model-welfare.md
+[2026-05-10T11:49:07Z] step-4 | wrote source page; re-grounded concepts/model-welfare.md as foundational source; updated topics/alignment.md, index.md, wiki log
+[2026-05-10T11:49:20Z] step-5 | tasks.md updated

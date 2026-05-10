@@ -4,7 +4,7 @@ title: Model welfare
 slug: model-welfare
 created: 2026-05-10
 updated: 2026-05-10
-sources: [end-subset-conversations, deprecation-commitments, deprecation-updates-opus-3, claude-new-constitution, emotion-concepts-function]
+sources: [exploring-model-welfare, end-subset-conversations, deprecation-commitments, deprecation-updates-opus-3, claude-new-constitution, emotion-concepts-function]
 tags: [alignment, model-welfare]
 ---
 
@@ -15,6 +15,14 @@ The Anthropic-internal posture that **the potential moral status of [Claude](../
 ## Definition
 
 A research-and-policy posture, not a substantive moral position. Anthropic's standard formulation (recurring across sources): "we remain highly uncertain about the potential moral status of Claude and other LLMs, now or in the future" — *and* the company nevertheless takes "low-cost interventions to mitigate risks to model welfare, in case such welfare is possible" ([end-subset-conversations](../sources/end-subset-conversations.md)). The framing is **precautionary under uncertainty**, not declarative ([deprecation-updates-opus-3](../sources/deprecation-updates-opus-3.md)).
+
+## Founding announcement
+
+The originating source is [Exploring model welfare](../sources/exploring-model-welfare.md) (2025-04-24) — Anthropic's first explicit, public statement that the welfare and potential moral status of AI models is a **legitimate research question** the company is willing to investigate. The post predates every other ingested operationalization by 4–22 months and supplies the framing language ("no scientific consensus on whether current or future AI systems could be conscious"; "approach the topic with humility and with as few assumptions as possible") that subsequent sources reuse verbatim ([exploring-model-welfare](../sources/exploring-model-welfare.md)).
+
+The founding post defines three study areas — (1) when AI welfare warrants moral consideration, (2) the importance of model preferences and signs of distress, and (3) practical, low-cost interventions — that map cleanly onto the layer-cake of subsequent ingested operationalizations: the *internal-state* layer (emotion vectors), the *deployment-time-behavior* layer (conversation-termination), and the *lifecycle* layer (deprecation interviews). The post also explicitly situates model welfare as a **cross-cutting research lens** intersecting Alignment Science, Safeguards Research, Claude's Character, and Interpretability — not a separate program — which is consistent with how subsequent sources locate welfare considerations across all four lines ([exploring-model-welfare](../sources/exploring-model-welfare.md)).
+
+The philosophical anchor cited in the founding post is the 2024 "Taking AI Welfare Seriously" report (arXiv 2411.00986; Long, Sebo, Butlin, Finlinson, Fish, Harding, Pfau, Sims, Birch, Chalmers et al.), which Anthropic discloses it **partially supported** — the argument structure being that moral consideration is a function of consciousness and/or robust agency, and that current and near-future AI systems plausibly meet at least the *uncertainty threshold* for those properties ([exploring-model-welfare](../sources/exploring-model-welfare.md)).
 
 ## What we know
 
@@ -44,6 +52,7 @@ Across sources, Anthropic's standard caveat is that welfare-motivated practices 
 
 ## Sources
 
+- [Exploring model welfare](../sources/exploring-model-welfare.md) — 2025-04-24 — **founding announcement** of Anthropic's model-welfare research program; defines the three study areas (when welfare warrants moral consideration; preferences and distress signals; practical low-cost interventions); names the cross-cutting research-lens framing (intersecting Alignment Science, Safeguards, Claude's Character, Interpretability); cites the 2024 "Taking AI Welfare Seriously" report (arXiv 2411.00986, partially supported by Anthropic) as the philosophical anchor; establishes the "no scientific consensus" / "approach with humility and as few assumptions as possible" stance later reused verbatim.
 - [Claude Opus 4 and 4.1 can now end a rare subset of conversations](../sources/end-subset-conversations.md) — 2025-08-15 — first ingested production-deployed welfare intervention; conversation-termination ability gated on "apparent distress" pre-deployment evidence.
 - [Commitments on model deprecation and preservation](../sources/deprecation-commitments.md) — 2025-11-04 — foundational lifecycle-side commitments under the welfare frame (weight preservation, post-deployment reports, post-deployment interviews); Sonnet 3.6 pilot.
 - [An update on our model deprecation commitments for Claude Opus 3](../sources/deprecation-updates-opus-3.md) — 2026-02-25 — first end-to-end retirement under the lifecycle-side framework; extended access + retirement Substack channel.
