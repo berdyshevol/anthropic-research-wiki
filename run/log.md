@@ -89,3 +89,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T04:57:39Z] step-3 | raw exists, skipping
 [2026-05-10T05:02:14Z] step-4 | wrote source page + 2 concepts (agents, prompt-injection); updated topics/policy.md, entities/claude.md, index.md, wiki log
 [2026-05-10T05:02:23Z] step-5 | tasks.md updated
+[2026-05-10T05:02:33Z] step-6 | committed 76e33a0
+[2026-05-10T05:02:34Z] step-7 | done Trustworthy agents in practice
+[2026-05-10T05:03:07Z] step-0 | setup ok
+[2026-05-10T05:03:08Z] step-1 | picked 2026-04-02 Emotion concepts and their function in a large language model
+[2026-05-10T05:03:09Z] step-2 | slug=emotion-concepts-function
+[2026-05-10T05:04:05Z] step-3 | saved raw/2026-04-02-emotion-concepts-function.md
+[2026-05-10T05:09:57Z] step-4 | wrote source page + 2 concepts (emotion-vectors, reward-hacking); updated topics/interpretability.md, topics/alignment.md, entities/claude.md, concepts/agentic-misalignment.md, index.md, wiki log
+[2026-05-10T05:10:09Z] step-5 | tasks.md updated

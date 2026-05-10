@@ -4,6 +4,10 @@ Append-only chronological log of wiki maintenance. Most recent entries on top.
 
 Format: `## [YYYY-MM-DD] op | Title` followed by one or more bullet lines.
 
+## [2026-05-10] ingest | Emotion concepts and their function in a large language model
+- Created: sources/emotion-concepts-function.md, concepts/emotion-vectors.md, concepts/reward-hacking.md
+- Updated: topics/interpretability.md (new sibling-method comparison NLA vs. emotion-vector, source list, related concepts), topics/alignment.md (new "Internal mechanisms behind misalignment" section, source list, related concepts), entities/claude.md (Sonnet 4.5 emotion-vector findings, new "Functional emotion representations" bullet under interpretability, new source, related concepts), concepts/agentic-misalignment.md (new internal-mechanism bullet, second source, related concepts), index.md (new source, two new concepts, refreshed Interpretability topic one-liner)
+
 ## [2026-05-10] ingest | Trustworthy agents in practice
 - Created: sources/trustworthy-agents.md, concepts/agents.md, concepts/prompt-injection.md
 - Updated: topics/policy.md (new "Engineering side: trustworthy agents" section, source list, related concepts), entities/claude.md (self-check-calibration + Plan Mode bullets under "Behavior in real usage", new source, agents/prompt-injection in Related), index.md (new source, two new concepts, refreshed Policy topic one-liner)
