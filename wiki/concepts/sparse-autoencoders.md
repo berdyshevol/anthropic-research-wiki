@@ -4,15 +4,15 @@ title: Sparse autoencoders (SAEs)
 slug: sparse-autoencoders
 created: 2026-05-10
 updated: 2026-05-10
-sources: [evaluating-feature-steering, auditing-hidden-objectives]
+sources: [features-as-classifiers, evaluating-feature-steering, auditing-hidden-objectives]
 tags: [interpretability, dictionary-learning, features]
 ---
 
 # Sparse autoencoders (SAEs)
 
-**Neural networks trained to reconstruct a model's internal activations from a sparse linear combination of learned dictionary directions** — Anthropic's primary tool for identifying interpretable directions ("features") inside [Claude](../entities/claude.md). The output is a feature dictionary; each feature is a direction in activation space that fires for a (usually narrow) set of inputs and can be used as the substrate for [feature steering](feature-steering.md), [alignment audits](alignment-audits.md), or [crosscoder model diffing](model-diffing.md).
+**Neural networks trained to reconstruct a model's internal activations from a sparse linear combination of learned dictionary directions** — Anthropic's primary tool for identifying interpretable directions ("features") inside [Claude](../entities/claude.md). The output is a feature dictionary; each feature is a direction in activation space that fires for a (usually narrow) set of inputs and can be used as the substrate for [feature steering](feature-steering.md), classification, [alignment audits](alignment-audits.md), or [crosscoder model diffing](model-diffing.md).
 
-The wiki's earliest ingested in-Claude SAE deployment is the **34M-parameter SAE** trained on Claude 3 Sonnet's residual stream that produced the 29 candidate features in [Evaluating feature steering: A case study in mitigating social biases](../sources/evaluating-feature-steering.md) (2024-10-25, the wiki's earliest ingested source overall) ([evaluating-feature-steering](../sources/evaluating-feature-steering.md)).
+The wiki's **earliest ingested SAE source overall** is the preliminary lab-meeting work [Using dictionary learning features as classifiers](../sources/features-as-classifiers.md) (2024-10-16, Anthropic interpretability team — Bricken / Marcus / Mishra-Sharma / Tong / Perez / Sharma / Rivoire / Henighan, edited by Jermyn) — an SAE trained on the middle residual stream of an 18-layer transformer with **synthetic-biology data oversampling**, used as the input space for bioweapon-prompt classifiers ([features-as-classifiers](../sources/features-as-classifiers.md)). The wiki's **earliest ingested in-Claude SAE deployment** remains the **34M-parameter SAE** trained on Claude 3 Sonnet's residual stream that produced the 29 candidate features in [Evaluating feature steering: A case study in mitigating social biases](../sources/evaluating-feature-steering.md) (2024-10-25, 9 days later) ([evaluating-feature-steering](../sources/evaluating-feature-steering.md)). The two papers occupy adjacent niches: the former uses SAE features as **classifier inputs**, the latter uses SAE features as **steering directions**.
 
 ## What we know
 
@@ -24,12 +24,14 @@ The wiki's earliest ingested in-Claude SAE deployment is the **34M-parameter SAE
 
 ### Deployable use cases (in the wiki so far)
 
-1. **[Feature steering](feature-steering.md).** Add a constant times a feature direction to the residual stream during inference to bias model behavior. The earliest ingested application examines 29 social-bias features; the "feature steering sweet spot" of factors -5 to 5 preserves capability ([evaluating-feature-steering](../sources/evaluating-feature-steering.md)).
-2. **[Alignment audits](alignment-audits.md).** SAE feature analysis is the technique the **best blue team used to win in 90 minutes** during the [auditing language models for hidden objectives](../sources/auditing-hidden-objectives.md) blind-auditing game on a Claude 3.5 Haiku variant trained with a hidden RM-sycophancy objective. SAEs win specifically where surface-level semantic search would miss connections (chocolate-in-omelettes-style biases) ([auditing-hidden-objectives](../sources/auditing-hidden-objectives.md)).
+1. **Classifier input substrate.** SAE features as inputs to **L1-regularized linear classifiers** (and decision trees on features as a more aggressively interpretable, less accurate alternative). On synthetic in-distribution and synthetic-different-generator distributions, feature classifiers with **max-pooling** aggregation match or slightly exceed raw-activation L2 baselines; on a human-expert held-out distribution, **last-token** aggregation outperforms max-pooling and feature classifiers no longer dominate. Decision trees on features are flagged as "particularly interpretable" — the only ingested instance of that substrate. The paper's framing of **raw-activation classifiers as a "strong baseline"** when performance is prioritized over interpretability is the position the production-scale **internal-probe classifier** branch of [Constitutional Classifiers++](constitutional-classifiers.md) ([next-generation-constitutional-classifiers](../sources/next-generation-constitutional-classifiers.md)) effectively adopts at frontier scale ~15 months later — that branch reads raw [Claude](../entities/claude.md) activations to capture "Claude's gut intuitions" rather than SAE-feature decompositions ([features-as-classifiers](../sources/features-as-classifiers.md), [next-generation-constitutional-classifiers](../sources/next-generation-constitutional-classifiers.md)).
+2. **[Feature steering](feature-steering.md).** Add a constant times a feature direction to the residual stream during inference to bias model behavior. The earliest ingested application examines 29 social-bias features; the "feature steering sweet spot" of factors -5 to 5 preserves capability ([evaluating-feature-steering](../sources/evaluating-feature-steering.md)).
+3. **[Alignment audits](alignment-audits.md).** SAE feature analysis is the technique the **best blue team used to win in 90 minutes** during the [auditing language models for hidden objectives](../sources/auditing-hidden-objectives.md) blind-auditing game on a Claude 3.5 Haiku variant trained with a hidden RM-sycophancy objective. SAEs win specifically where surface-level semantic search would miss connections (chocolate-in-omelettes-style biases) ([auditing-hidden-objectives](../sources/auditing-hidden-objectives.md)).
 
 ### "Label ≠ behavior"
 
 - Automated feature labels reflect *activation contexts* (where the feature fires in normal forward passes), not the *behavioral effect* under steering. Cross-domain off-target effects in feature steering are the empirical statement of this gap ([evaluating-feature-steering](../sources/evaluating-feature-steering.md)).
+- The classifier-side analog is **spurious correlations** discoverable via feature visualizations — the labeled-data patterns the classifier ends up tracking are not the patterns the dataset's authors intended, and once identified can be turned into adversarial inputs that activate the spurious feature without containing the targeted harmful content. The wiki's earliest ingested empirical statement of this concern, predating the steering-side off-target findings by 9 days ([features-as-classifiers](../sources/features-as-classifiers.md)).
 - The capacity-competition diagnosis in [crosscoder model diffing](model-diffing.md) is the mechanism-side restatement of why this matters: shared latents amortize cost across uses, so exclusive latents pack more meaning per slot and are denser/more polysemantic ([crosscoder-model-diffing](../sources/crosscoder-model-diffing.md)).
 
 ## Relationship to other interpretability artifacts
@@ -47,7 +49,8 @@ The wiki's earliest ingested in-Claude SAE deployment is the **34M-parameter SAE
 
 ## Sources
 
-- [Evaluating feature steering: A case study in mitigating social biases](../sources/evaluating-feature-steering.md) — earliest ingested in-Claude SAE deployment; 34M-parameter SAE on Claude 3 Sonnet; 29 candidate social-bias features.
+- [Using dictionary learning features as classifiers](../sources/features-as-classifiers.md) — 2024-10-16 — **wiki's earliest ingested SAE source overall**; SAE on the middle residual stream of an 18-layer transformer with synthetic-biology data oversampling, used as input space for bioweapon-prompt classifiers; the L1-feature-classifier vs. L2-raw-activation comparison and the feature-visualization-driven spurious-correlation discovery are the wiki's earliest ingested SAE-as-classifier-substrate primitives. Authorship overlaps with the later [crosscoder model diffing](model-diffing.md) line (Bricken / Mishra-Sharma / Jermyn).
+- [Evaluating feature steering: A case study in mitigating social biases](../sources/evaluating-feature-steering.md) — earliest ingested **in-Claude** SAE deployment; 34M-parameter SAE on Claude 3 Sonnet; 29 candidate social-bias features.
 - [Auditing language models for hidden objectives](../sources/auditing-hidden-objectives.md) — SAE feature analysis as the winning audit primitive in a blind game on a Claude 3.5 Haiku variant with a hidden RM-sycophancy objective.
 
 ## Related

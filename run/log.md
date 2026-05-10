@@ -676,3 +676,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T15:35:00Z] step-3 | saved raw/2024-10-18-sabotage-evaluations.md
 [2026-05-10T15:55:00Z] step-4 | wrote source page + new concept (sabotage-evaluations); updated topics/alignment.md, concepts/shade-arena.md, concepts/scalable-oversight.md, sources/forecasting-rare-behaviors.md, entities/claude.md, index.md, wiki log
 [2026-05-10T15:56:00Z] step-5 | tasks.md updated
+[2026-05-10T15:57:00Z] step-6 | committed e483452
+[2026-05-10T15:57:01Z] step-7 | done Sabotage evaluations for frontier models
+[2026-05-10T15:29:53Z] step-0 | setup ok
+[2026-05-10T15:29:54Z] step-1 | picked 2024-10-16 Using dictionary learning features as classifiers
+[2026-05-10T15:29:55Z] step-2 | slug=features-as-classifiers
+[2026-05-10T15:35:00Z] step-3 | saved raw/2024-10-16-features-as-classifiers.md
+[2026-05-10T15:48:00Z] step-4 | wrote source page; updated concepts/sparse-autoencoders.md, topics/interpretability.md, index.md, wiki log
+[2026-05-10T15:48:30Z] step-5 | tasks.md updated
