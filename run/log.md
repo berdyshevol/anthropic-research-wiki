@@ -253,3 +253,12 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T07:32:03Z] step-3 | saved raw/2026-01-15-anthropic-economic-index-january-2026-report.md
 [2026-05-10T07:44:59Z] step-4 | wrote source page + concepts/economic-primitives.md; updated topics/economic-research.md, entities/anthropic-economic-index.md, entities/claude.md, concepts/anthropic-ai-usage-index.md, concepts/observed-exposure.md, concepts/learning-curves.md, sources/economic-index-march-2026-report.md, sources/how-australia-uses-claude.md, index.md, wiki log
 [2026-05-10T07:45:15Z] step-5 | tasks.md updated
+[2026-05-10T07:45:39Z] step-6 | committed 5691bbd
+[2026-05-10T07:45:40Z] step-7 | done Anthropic Economic Index: New building blocks for understanding AI use
+
+[2026-05-10T07:46:35Z] step-0 | setup ok
+[2026-05-10T07:46:36Z] step-1 | picked 2026-01-15 Anthropic Economic Index report: Economic primitives
+[2026-05-10T07:46:37Z] step-2 | slug=economic-index-primitives
+[2026-05-10T07:50:00Z] step-3 | saved raw/2026-01-15-economic-index-primitives.md
+[2026-05-10T07:54:00Z] step-4 | wrote alias source page; updated sources/anthropic-economic-index-january-2026-report.md, index.md, wiki log (no concept/entity/topic edits — full synthesis already integrated under canonical slug on prior task)
+[2026-05-10T07:54:30Z] step-5 | tasks.md updated
