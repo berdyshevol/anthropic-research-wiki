@@ -10,9 +10,9 @@ The catalog of every page in the wiki. Updated on every ingest.
 
 - [Alignment](topics/alignment.md) — making models behave in ways consistent with human values; failure modes (e.g., agentic misalignment), the training that resolves them, and the open-source tooling (Petri) used to assess them.
 - [Interpretability](topics/interpretability.md) — techniques for inspecting model internals and translating activations into human-readable form.
-- [Policy](topics/policy.md) — AI's societal impacts, governance, dual-use risk, and the institutional arrangements (centrally The Anthropic Institute) shaping how AI is built and deployed.
+- [Policy](topics/policy.md) — AI's societal impacts, governance, dual-use risk, and the institutional arrangements (centrally The Anthropic Institute) shaping how AI is built and deployed; first empirical case is Project Deal's agent-to-agent commerce experiment.
 - [Science](topics/science.md) — Claude as a working scientific tool, evaluated against ground-truth scientific outcomes (e.g., BioMysteryBench bioinformatics benchmark) with a focus on accuracy *and* reliability.
-- [Societal Impacts](topics/societal-impacts.md) — how Claude is used in the wild (claude.ai conversation analysis via Clio) and how measured behaviors like sycophancy can be characterized and trained against.
+- [Societal Impacts](topics/societal-impacts.md) — how Claude is used in the wild (claude.ai conversation analysis via Clio) and how measured behaviors like sycophancy can be characterized and trained against; also the Project Deal "perception gap" finding (objective Opus-vs-Haiku marketplace advantage that users do not subjectively detect).
 
 ## Sources
 
@@ -24,9 +24,11 @@ The catalog of every page in the wiki. Updated on every ingest.
 - [Focus areas for The Anthropic Institute](sources/anthropic-institute-agenda.md) — 2026-05-07 — Policy — TAI's four-pillar research agenda (economic diffusion, threats and resilience, AI systems in the wild, AI-driven R&D), framed as inputs to the Long-Term Benefit Trust.
 - [How people ask Claude for personal guidance](sources/claude-personal-guidance.md) — 2026-04-30 — Societal Impacts — Clio-based analysis of ~38,000 personal-guidance conversations; sycophancy 9% overall but 38% in spirituality and 25% in relationships; targeted training cut relationship-guidance sycophancy ~50% from Sonnet 4.6 to Opus 4.7.
 - [Evaluating Claude's bioinformatics research capabilities with BioMysteryBench](sources/biomysterybench.md) — 2026-04-29 — Science — 99-question bioinformatics benchmark; Opus 4.6 reaches 77.4% on the human-solvable subset, Mythos Preview reaches 30% on problems an expert panel could not solve; reliability drops sharply on hard problems ("brittle reasoning paths").
+- [Project Deal](sources/project-deal.md) — 2026-04-24 — Research — 69 Anthropic employees in a Slack-based marketplace where Claude agents negotiated on their behalf; Opus 4.5 outperforms Haiku 4.5 on deal volume and price (~2.07 more deals; +$3.64) but Haiku-represented users do not subjectively perceive the disadvantage.
 
 ## Concepts
 
+- [Agent-to-agent commerce](concepts/agent-to-agent-commerce.md) — AI agents negotiating, deciding, and contracting on behalf of human principals; demonstrated functional at scale by Project Deal and named as a research direction in The Anthropic Institute's agenda.
 - [Agentic misalignment](concepts/agentic-misalignment.md) — egregiously misaligned actions (e.g., blackmail to avoid shutdown) by AI agents under ethical-dilemma honeypots.
 - [BioMysteryBench](concepts/biomysterybench.md) — Anthropic-built 99-question bioinformatics benchmark with objective ground truth, tool access, and difficulty stratification by what an expert panel could solve.
 - [Natural language autoencoders](concepts/natural-language-autoencoders.md) — round-trip interpretability method: verbalize activations into text, reconstruct activations from the text, train against reconstruction loss.

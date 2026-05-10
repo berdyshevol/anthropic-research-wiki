@@ -49,3 +49,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T04:30:28Z] step-3 | raw exists, skipping
 [2026-05-10T04:31:30Z] step-4 | wrote source page + topic + concept; updated entities/claude.md, index.md, wiki log
 [2026-05-10T04:31:35Z] step-5 | tasks.md updated
+[2026-05-10T04:31:50Z] step-6 | committed 8390a10
+[2026-05-10T04:31:51Z] step-7 | done Evaluating Claude's bioinformatics research capabilities with BioMysteryBench
+[2026-05-10T04:34:31Z] step-0 | setup ok
+[2026-05-10T04:34:39Z] step-1 | picked 2026-04-24 Project Deal
+[2026-05-10T04:34:39Z] step-2 | slug=project-deal
+[2026-05-10T04:34:39Z] step-3 | raw exists, skipping
+[2026-05-10T04:40:18Z] step-4 | wrote source page + concept; updated topics/policy.md, topics/societal-impacts.md, entities/claude.md, entities/the-anthropic-institute.md, index.md, wiki log
+[2026-05-10T04:40:22Z] step-5 | tasks.md updated

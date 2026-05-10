@@ -4,6 +4,10 @@ Append-only chronological log of wiki maintenance. Most recent entries on top.
 
 Format: `## [YYYY-MM-DD] op | Title` followed by one or more bullet lines.
 
+## [2026-05-10] ingest | Project Deal
+- Created: sources/project-deal.md, concepts/agent-to-agent-commerce.md
+- Updated: topics/policy.md (added source + AI Systems in the Wild concrete example), topics/societal-impacts.md (added source + perception-gap theme), entities/claude.md (Opus 4.5 / Haiku 4.5 marketplace results, new agent-to-agent commerce real-usage bullet, added concept + Policy topic in Related), entities/the-anthropic-institute.md (Project Deal as concrete instance of pillar 3), index.md (new source, new concept, refreshed Policy + Societal Impacts one-liners)
+
 ## [2026-05-10] ingest | Evaluating Claude's bioinformatics research capabilities with BioMysteryBench
 - Created: sources/biomysterybench.md, topics/science.md, concepts/biomysterybench.md
 - Updated: entities/claude.md (added Opus 4.6 = 77.4% and Mythos Preview = 30% BioMysteryBench results, new "Scientific capability" section, BioMysteryBench in Related, Science topic backlink), index.md (added Science topic, new source, BioMysteryBench concept)

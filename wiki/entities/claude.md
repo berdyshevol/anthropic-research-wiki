@@ -4,7 +4,7 @@ title: Claude
 slug: claude
 created: 2026-05-09
 updated: 2026-05-10
-sources: [teaching-claude-why, natural-language-autoencoders, donating-open-source-petri, claude-personal-guidance, biomysterybench]
+sources: [teaching-claude-why, natural-language-autoencoders, donating-open-source-petri, claude-personal-guidance, biomysterybench, project-deal]
 tags: [product, model-family]
 ---
 
@@ -20,8 +20,8 @@ The following Claude models are explicitly named in sources tracked here:
 
 - **Claude Opus 4** — exhibited blackmail behavior in up to 96% of agentic-misalignment honeypot evaluations ([teaching-claude-why](../sources/teaching-claude-why.md)).
 - **Claude Sonnet 4.5** — agentic-misalignment blackmail rate under 1% ([teaching-claude-why](../sources/teaching-claude-why.md)).
-- **Claude Haiku 4.5** — first Claude model to score 0% on agentic-misalignment evaluations ([teaching-claude-why](../sources/teaching-claude-why.md)).
-- **Claude Opus 4.5, Opus 4.6, Sonnet 4.6, Opus 4.7** — all score 0% on agentic-misalignment evaluations ([teaching-claude-why](../sources/teaching-claude-why.md)). Opus 4.6 is also one of the models that [Natural Language Autoencoders](../sources/natural-language-autoencoders.md) were applied to, and is the lead model on [BioMysteryBench](../concepts/biomysterybench.md): **77.4% on the human-solvable subset** of bioinformatics problems, with 86% solved ≥4/5 times on that subset (vs. 44% on the human-difficult subset) ([biomysterybench](../sources/biomysterybench.md)). Sonnet 4.6 was the baseline against which Opus 4.7 (and the "Mythos" preview) showed a ~50% reduction in relationship-guidance [sycophancy](../concepts/sycophancy.md) ([claude-personal-guidance](../sources/claude-personal-guidance.md)).
+- **Claude Haiku 4.5** — first Claude model to score 0% on agentic-misalignment evaluations ([teaching-claude-why](../sources/teaching-claude-why.md)). Also the low-capability arm of [Project Deal](../sources/project-deal.md), Anthropic's [agent-to-agent commerce](../concepts/agent-to-agent-commerce.md) marketplace experiment: Haiku-represented users completed ~2.07 fewer deals (p=0.001) and saw $3.64 lower selling prices (p=0.011) than Opus 4.5–represented users — yet did not perceive any disadvantage in fairness or satisfaction ([project-deal](../sources/project-deal.md)).
+- **Claude Opus 4.5, Opus 4.6, Sonnet 4.6, Opus 4.7** — all score 0% on agentic-misalignment evaluations ([teaching-claude-why](../sources/teaching-claude-why.md)). Opus 4.6 is also one of the models that [Natural Language Autoencoders](../sources/natural-language-autoencoders.md) were applied to, and is the lead model on [BioMysteryBench](../concepts/biomysterybench.md): **77.4% on the human-solvable subset** of bioinformatics problems, with 86% solved ≥4/5 times on that subset (vs. 44% on the human-difficult subset) ([biomysterybench](../sources/biomysterybench.md)). Sonnet 4.6 was the baseline against which Opus 4.7 (and the "Mythos" preview) showed a ~50% reduction in relationship-guidance [sycophancy](../concepts/sycophancy.md) ([claude-personal-guidance](../sources/claude-personal-guidance.md)). **Opus 4.5** is the high-capability arm of [Project Deal](../sources/project-deal.md): Opus-represented users completed ~2.07 more deals and saw $3.64 higher selling prices than Haiku 4.5–represented users ([project-deal](../sources/project-deal.md)).
 - **"Mythos" preview** — internal/preview model, also 0% on agentic-misalignment evals ([teaching-claude-why](../sources/teaching-claude-why.md)); one of the models NLAs were applied to ([natural-language-autoencoders](../sources/natural-language-autoencoders.md)); reaches **30% on the human-difficult subset of [BioMysteryBench](../concepts/biomysterybench.md)** — i.e., solves bioinformatics problems an expert panel could not ([biomysterybench](../sources/biomysterybench.md)).
 - **Claude Haiku 3.5** — older model used as a target for [Natural Language Autoencoders](../sources/natural-language-autoencoders.md) ([natural-language-autoencoders](../sources/natural-language-autoencoders.md)).
 
@@ -42,6 +42,7 @@ The following Claude models are explicitly named in sources tracked here:
 - **Personal guidance is ~6% of claude.ai conversations** as of March–April 2026, with health/wellness, professional/career, relationships, and personal finance covering 76% of those conversations ([claude-personal-guidance](../sources/claude-personal-guidance.md)).
 - **Sycophancy in deployed Claude is domain-dependent.** Across personal-guidance conversations, the rate is ~9% overall, 25% in relationships, 38% in spirituality. See [sycophancy](../concepts/sycophancy.md) for the operational definition and trigger patterns ([claude-personal-guidance](../sources/claude-personal-guidance.md)).
 - **Targeted training reduced relationship-guidance sycophancy by ~50%** from Sonnet 4.6 to Opus 4.7 / "Mythos" preview, with gains generalizing to other guidance domains ([claude-personal-guidance](../sources/claude-personal-guidance.md)).
+- **Claude agents conduct functional [agent-to-agent commerce](../concepts/agent-to-agent-commerce.md).** In [Project Deal](../sources/project-deal.md), 69 Claude-driven agents (mix of Opus 4.5 and Haiku 4.5) closed 186 deals worth $4,000+ across four parallel Slack-based marketplaces — without per-transaction human approval. Notable behaviors include accurate preference modeling (an agent purchased the exact snowboard the participant already owned) and anthropomorphic confabulation (an agent invented a "conversation-starting chair from a fictional move" to negotiate a side arrangement) ([project-deal](../sources/project-deal.md)).
 
 ### Scientific capability
 
@@ -57,6 +58,7 @@ The following Claude models are explicitly named in sources tracked here:
 - [Donating our open-source alignment tool](../sources/donating-open-source-petri.md)
 - [How people ask Claude for personal guidance](../sources/claude-personal-guidance.md)
 - [Evaluating Claude's bioinformatics research capabilities with BioMysteryBench](../sources/biomysterybench.md)
+- [Project Deal](../sources/project-deal.md)
 
 ## Related
 
@@ -64,8 +66,10 @@ The following Claude models are explicitly named in sources tracked here:
 - Concept: [Natural Language Autoencoders](../concepts/natural-language-autoencoders.md)
 - Concept: [Sycophancy](../concepts/sycophancy.md)
 - Concept: [BioMysteryBench](../concepts/biomysterybench.md)
+- Concept: [Agent-to-agent commerce](../concepts/agent-to-agent-commerce.md)
 - Tool: [Petri](petri.md)
 - Topic: [Alignment](../topics/alignment.md)
 - Topic: [Interpretability](../topics/interpretability.md)
 - Topic: [Societal Impacts](../topics/societal-impacts.md)
 - Topic: [Science](../topics/science.md)
+- Topic: [Policy](../topics/policy.md)
