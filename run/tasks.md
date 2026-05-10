@@ -47,7 +47,7 @@ The agent (see [process_link.md](process_link.md)) picks the topmost `[ ]` entry
 - [x] 2026-01-15 | Economic Research | Anthropic Economic Index: New building blocks for understanding AI use | https://www.anthropic.com/research/anthropic-economic-index-january-2026-report
 - [x] 2026-01-15 | Economic Research | Anthropic Economic Index report: Economic primitives | https://www.anthropic.com/research/economic-index-primitives
 - [x] 2026-01-09 | Alignment | Next-generation Constitutional Classifiers: More efficient protection against universal jailbreaks | https://www.anthropic.com/research/next-generation-constitutional-classifiers
-- [ ] 2025-12-19 | Alignment | Introducing Bloom: an open source tool for automated behavioral evaluations | https://www.anthropic.com/research/bloom
+- [x] 2025-12-19 | Alignment | Introducing Bloom: an open source tool for automated behavioral evaluations | https://www.anthropic.com/research/bloom
 - [ ] 2025-12-18 | Policy | Project Vend: Phase two | https://www.anthropic.com/research/project-vend-2
 - [ ] 2025-12-04 | Societal Impacts | Introducing Anthropic Interviewer: What 1,250 professionals told us about working with AI | https://www.anthropic.com/research/anthropic-interviewer
 - [ ] 2025-12-02 | Societal Impacts | How AI is transforming work at Anthropic | https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic

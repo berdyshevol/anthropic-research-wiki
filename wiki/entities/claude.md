@@ -4,7 +4,7 @@ title: Claude
 slug: claude
 created: 2026-05-09
 updated: 2026-05-10
-sources: [teaching-claude-why, natural-language-autoencoders, donating-open-source-petri, claude-personal-guidance, biomysterybench, project-deal, economic-index-survey-announcement, 81k-economics, automated-alignment-researchers, trustworthy-agents, emotion-concepts-function, how-australia-uses-claude, economic-index-march-2026-report, introducing-anthropic-science, long-running-claude, vibe-physics, 81k-interviews, mozilla-firefox-security, labor-market-impacts, deprecation-updates-opus-3, persona-selection-model, ai-fluency-index, measuring-agent-autonomy, india-brief-economic-index, ai-assistance-coding-skills, claude-new-constitution, anthropic-economic-index-january-2026-report, next-generation-constitutional-classifiers]
+sources: [teaching-claude-why, natural-language-autoencoders, donating-open-source-petri, claude-personal-guidance, biomysterybench, project-deal, economic-index-survey-announcement, 81k-economics, automated-alignment-researchers, trustworthy-agents, emotion-concepts-function, how-australia-uses-claude, economic-index-march-2026-report, introducing-anthropic-science, long-running-claude, vibe-physics, 81k-interviews, mozilla-firefox-security, labor-market-impacts, deprecation-updates-opus-3, persona-selection-model, ai-fluency-index, measuring-agent-autonomy, india-brief-economic-index, ai-assistance-coding-skills, claude-new-constitution, anthropic-economic-index-january-2026-report, next-generation-constitutional-classifiers, bloom]
 tags: [product, model-family]
 ---
 
@@ -71,6 +71,8 @@ The following Claude models are explicitly named in sources tracked here:
 - **What 80,508 users say they want and fear.** A December 2024 [Anthropic Interviewer](anthropic-interviewer.md) study (159 countries, 70 languages, ~1-week field window) reports **67% net-positive sentiment globally with no country below 60%**, **81% of respondents saying AI had moved them toward their stated vision**, and a thirteen-concern map led by **Unreliability (26.7%) and Jobs & Economy (22.3%)**, with **Existential Risk last at 6.7%**. Visions cluster into nine categories topped by Professional Excellence (18.8%); 18.9% of users report "Unmet Expectations" alongside the 32% who report Productivity gains. The same study introduces the [Light-and-Shade](../concepts/light-and-shade.md) framework — five tensions where benefits and harms coexist *in the same individuals*, headlined by Emotional-Support-vs-Dependency at 3× baseline co-occurrence, plus the "treadmill effect" naming of Time-Saving vs. Illusory Productivity. **10.8% of users named [sycophancy](../concepts/sycophancy.md) (over-agreeableness) as a primary concern**, independently confirming the trait Anthropic measures behaviorally ([81k-interviews](../sources/81k-interviews.md)). See [cognitive atrophy](../concepts/cognitive-atrophy.md) for the framework's most-skewed concern (educators 24% vs. 4% for tradespeople).
 - **User-side fluency in Claude.ai conversations.** The [AI Fluency Index](../concepts/ai-fluency.md) (9,830 substantive conversations, Jan 20–26, 2026, scored via Clio) finds that **iteration and refinement appear in 85.7% of conversations** and is the dominant correlate of every other observable fluency behavior — iterating users average 2.67 other fluency behaviors vs. 1.33 for non-iterators (~2×), are 5.6× more likely to question Claude's reasoning, and 4× more likely to identify missing context. Augmentation is the modal stance (users treating Claude as a thought partner rather than fully delegating), but only **30% of conversations** include explicit instructions about how the user wants Claude to interact ([ai-fluency-index](../sources/ai-fluency-index.md)).
 - **Artifact-creation paradox.** When users ask Claude to produce code, documents, or interactive tools (12.3% of conversations), they direct *more* carefully upfront (+14.7pp clarify-goal, +14.5pp specify-format, +13.4pp provide-examples, +9.7pp iterate) but evaluate *less* afterward (−5.2pp identify-missing-context, −3.7pp check-facts, −3.1pp question-reasoning) — a user-side disengagement when output looks finished that complements the model-side [sycophancy](../concepts/sycophancy.md) failure mode ([ai-fluency-index](../sources/ai-fluency-index.md)).
+- **[Bloom](bloom.md) findings — Claude as judge.** In Bloom's launch report (2025-12-19), [Claude](claude.md) **Opus 4.1** had the strongest correlation with human raters across 11 candidate judge models on 40 hand-labeled transcripts (Spearman 0.86), with the strongest agreement at the extremes of the score spectrum — "which matters most" ([bloom](../sources/bloom.md)).
+- **[Bloom](bloom.md) findings — reasoning effort reduces self-preferential bias.** Bloom benchmarking on **[Claude](claude.md) Sonnet 4** shows that increasing reasoning effort reduces self-preferential bias, with the largest improvements occurring between **medium and high thinking levels** ([bloom](../sources/bloom.md)).
 
 ### Scientific capability
 
@@ -119,6 +121,7 @@ The following Claude models are explicitly named in sources tracked here:
 - [Claude's new constitution](../sources/claude-new-constitution.md)
 - [Anthropic Economic Index: New building blocks for understanding AI use](../sources/anthropic-economic-index-january-2026-report.md)
 - [Next-generation Constitutional Classifiers: More efficient protection against universal jailbreaks](../sources/next-generation-constitutional-classifiers.md)
+- [Introducing Bloom: an open source tool for automated behavioral evaluations](../sources/bloom.md)
 
 ## Related
 
@@ -149,6 +152,7 @@ The following Claude models are explicitly named in sources tracked here:
 - Concept: [Constitutional Classifiers](../concepts/constitutional-classifiers.md)
 - Entity: [Frontier Red Team](frontier-red-team.md)
 - Tool: [Petri](petri.md)
+- Tool: [Bloom](bloom.md)
 - Topic: [Alignment](../topics/alignment.md)
 - Topic: [Interpretability](../topics/interpretability.md)
 - Topic: [Societal Impacts](../topics/societal-impacts.md)

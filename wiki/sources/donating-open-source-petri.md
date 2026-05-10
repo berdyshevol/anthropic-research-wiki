@@ -38,7 +38,7 @@ Petri 3.0 additions:
 
 - **Adaptability** — auditor and target are now independent components, allowing custom target models to be plugged in.
 - **Dish** add-on — wraps target models in authentic system prompts and production-style scaffolding so the test environment is harder for the model to recognize as an evaluation.
-- **Bloom integration** — pulls Bloom's automated behavioral evaluations into Petri's pipeline for finer-grained analysis.
+- **[Bloom](../entities/bloom.md) integration** — pulls Bloom's automated behavioral evaluations into Petri's pipeline for finer-grained analysis. Bloom is the **measurement** half of the stack (takes a defined behavior, generates evaluation scenarios, scores frequency × severity); Petri is the **discovery** half (open-ended multi-turn auditing) ([bloom](bloom.md)).
 
 ## Findings
 
