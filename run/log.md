@@ -939,3 +939,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T21:40:18Z] step-3 | saved raw/2023-03-16-privileged-bases-in-the-transformer-residual-stream.md
 [2026-05-10T21:43:44Z] step-4 | wrote source page + concept page; updated topics/interpretability.md, sources/circuits-updates-may-2023.md, index.md, wiki log
 [2026-05-10T21:43:49Z] step-5 | tasks.md updated
+[2026-05-10T21:43:55Z] step-6 | committed f0bf7bf
+[2026-05-10T21:43:55Z] step-7 | done Privileged Bases in the Transformer Residual Stream
+[2026-05-10T21:44:42Z] step-0 | setup ok
+[2026-05-10T21:44:42Z] step-1 | picked 2023-02-15 The Capacity for Moral Self-Correction in Large Language Models
+[2026-05-10T21:44:42Z] step-2 | slug=the-capacity-for-moral-self-correction-in-large-language-models
+[2026-05-10T21:46:32Z] step-3 | saved raw/2023-02-15-the-capacity-for-moral-self-correction-in-large-language-models.md
+[2026-05-10T21:55:51Z] step-4 | wrote source page + 2 concept pages; updated topics/societal-impacts.md, topics/interpretability.md, sources/privileged-bases-in-the-transformer-residual-stream.md, sources/towards-measuring-the-representation-of-subjective-global-opinions-in-language-models.md, index.md, wiki log
+[2026-05-10T21:56:03Z] step-5 | tasks.md updated
