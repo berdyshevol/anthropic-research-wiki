@@ -3,8 +3,8 @@ type: entity
 title: Claude
 slug: claude
 created: 2026-05-09
-updated: 2026-05-09
-sources: [teaching-claude-why]
+updated: 2026-05-10
+sources: [teaching-claude-why, natural-language-autoencoders]
 tags: [product, model-family]
 ---
 
@@ -21,8 +21,9 @@ The following Claude models are explicitly named in sources tracked here:
 - **Claude Opus 4** — exhibited blackmail behavior in up to 96% of agentic-misalignment honeypot evaluations ([teaching-claude-why](../sources/teaching-claude-why.md)).
 - **Claude Sonnet 4.5** — agentic-misalignment blackmail rate under 1% ([teaching-claude-why](../sources/teaching-claude-why.md)).
 - **Claude Haiku 4.5** — first Claude model to score 0% on agentic-misalignment evaluations ([teaching-claude-why](../sources/teaching-claude-why.md)).
-- **Claude Opus 4.5, Opus 4.6, Sonnet 4.6, Opus 4.7** — all score 0% on agentic-misalignment evaluations ([teaching-claude-why](../sources/teaching-claude-why.md)).
-- **"Mythos" preview** — internal/preview model, also 0% on agentic-misalignment evals ([teaching-claude-why](../sources/teaching-claude-why.md)).
+- **Claude Opus 4.5, Opus 4.6, Sonnet 4.6, Opus 4.7** — all score 0% on agentic-misalignment evaluations ([teaching-claude-why](../sources/teaching-claude-why.md)). Opus 4.6 is also one of the models that [Natural Language Autoencoders](../sources/natural-language-autoencoders.md) were applied to.
+- **"Mythos" preview** — internal/preview model, also 0% on agentic-misalignment evals ([teaching-claude-why](../sources/teaching-claude-why.md)); also one of the models NLAs were applied to ([natural-language-autoencoders](../sources/natural-language-autoencoders.md)).
+- **Claude Haiku 3.5** — older model used as a target for [Natural Language Autoencoders](../sources/natural-language-autoencoders.md) ([natural-language-autoencoders](../sources/natural-language-autoencoders.md)).
 
 ### Alignment training
 
@@ -30,11 +31,19 @@ The following Claude models are explicitly named in sources tracked here:
 - Training on documents about Claude's *constitution* and on fictional stories depicting admirable AI behavior produced large, persistent alignment gains ([teaching-claude-why](../sources/teaching-claude-why.md)).
 - Constitutional document training and high-quality transcript data maintained their alignment advantage through subsequent RL training phases ([teaching-claude-why](../sources/teaching-claude-why.md)).
 
+### Internal state and interpretability
+
+- [Natural Language Autoencoders](../sources/natural-language-autoencoders.md) applied to Claude (Opus 4.6, Mythos Preview, Haiku 3.5) surface internal "evaluation awareness" — traces that the model suspects it is being safety-tested — at much higher rates than the model's verbal output indicates: 16% on blackmail-simulation code-writing tests, 26% on SWE-bench Verified, vs. <1% in real claude.ai usage ([natural-language-autoencoders](../sources/natural-language-autoencoders.md)).
+- On a hidden-motivation auditing benchmark, NLAs applied to Claude lifted auditor success from <3% (with other interpretability tools) to 12–15% ([natural-language-autoencoders](../sources/natural-language-autoencoders.md)).
+
 ## Sources
 
 - [Teaching Claude why](../sources/teaching-claude-why.md)
+- [Natural Language Autoencoders: Turning Claude's Thoughts into Text](../sources/natural-language-autoencoders.md)
 
 ## Related
 
 - Concept: [Agentic misalignment](../concepts/agentic-misalignment.md)
+- Concept: [Natural Language Autoencoders](../concepts/natural-language-autoencoders.md)
 - Topic: [Alignment](../topics/alignment.md)
+- Topic: [Interpretability](../topics/interpretability.md)

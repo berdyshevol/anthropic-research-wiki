@@ -9,3 +9,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T04:00:46Z] step-3 | raw exists, skipping
 [2026-05-10T04:01:30Z] step-4 | wrote source page + 3 topic/concept/entity pages + index + wiki log
 [2026-05-10T04:01:35Z] step-5 | tasks.md updated
+[2026-05-10T04:01:50Z] step-6 | committed 1517aa4
+[2026-05-10T04:01:51Z] step-7 | done Teaching Claude why
+[2026-05-10T04:11:55Z] step-0 | setup ok
+[2026-05-10T04:12:00Z] step-1 | picked 2026-05-07 Natural Language Autoencoders: Turning Claude's thoughts into text
+[2026-05-10T04:12:01Z] step-2 | slug=natural-language-autoencoders
+[2026-05-10T04:12:20Z] step-3 | raw exists, skipping
+[2026-05-10T04:14:37Z] step-4 | wrote source page + topic + concept; updated entities/claude.md, index.md, wiki log
+[2026-05-10T04:14:49Z] step-5 | tasks.md updated
