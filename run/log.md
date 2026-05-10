@@ -113,3 +113,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T05:20:02Z] step-3 | saved raw/2026-03-24-economic-index-march-2026-report.md
 [2026-05-10T05:25:56Z] step-4 | wrote source page + 1 concept (learning-curves); updated topics/economic-research.md, entities/anthropic-economic-index.md, entities/claude.md, sources/how-australia-uses-claude.md, sources/81k-economics.md, index.md, wiki log
 [2026-05-10T05:26:07Z] step-5 | tasks.md updated
+[2026-05-10T05:26:17Z] step-6 | committed b07bc63
+[2026-05-10T05:26:18Z] step-7 | done Anthropic Economic Index report: Learning curves
+[2026-05-10T05:26:48Z] step-0 | setup ok
+[2026-05-10T05:26:49Z] step-1 | picked 2026-03-23 Introducing our Science Blog
+[2026-05-10T05:26:50Z] step-2 | slug=introducing-anthropic-science
+[2026-05-10T05:28:00Z] step-3 | saved raw/2026-03-23-introducing-anthropic-science.md
+[2026-05-10T05:35:00Z] step-4 | wrote source page; updated topics/science.md, entities/claude.md, index.md, wiki log
+[2026-05-10T05:35:30Z] step-5 | tasks.md updated

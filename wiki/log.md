@@ -4,6 +4,10 @@ Append-only chronological log of wiki maintenance. Most recent entries on top.
 
 Format: `## [YYYY-MM-DD] op | Title` followed by one or more bullet lines.
 
+## [2026-05-10] ingest | Introducing our Science Blog
+- Created: sources/introducing-anthropic-science.md
+- Updated: topics/science.md (frontmatter sources, "framing artifact" framing in Where-Anthropic's-thinking-stands, new bullets on cognition framing and open institutional questions, new sources entry, new sycophancy under Related concepts), entities/claude.md (frontmatter sources, new "editorial framing of Claude-in-science" bullet under Scientific capability, new source listing), index.md (new source entry in reverse-chron position, refreshed Science topic one-liner)
+
 ## [2026-05-10] ingest | Anthropic Economic Index report: Learning curves
 - Created: sources/economic-index-march-2026-report.md, concepts/learning-curves.md
 - Updated: topics/economic-research.md (companion-report paragraph in conversation-derived section, source list, related concepts), entities/anthropic-economic-index.md (Components rewrite to two-reports list with Learning Curves under Conversation-derived stream, new Published Findings paragraph, new source, learning-curves in Related), entities/claude.md (four new "Behavior in real usage" bullets — diversification + model-selection-by-task + tenure-success + US sub-national convergence — new source, learning-curves in Related), sources/how-australia-uses-claude.md (Connections: companion-same-dataset paragraph, forward-reference resolution), sources/81k-economics.md (Connections: Learning Curves and Australia brief now linked rather than pending), index.md (new source, new learning-curves concept, refreshed Economic Research topic + AEI entity one-liners)

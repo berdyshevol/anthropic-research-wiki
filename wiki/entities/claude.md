@@ -4,7 +4,7 @@ title: Claude
 slug: claude
 created: 2026-05-09
 updated: 2026-05-10
-sources: [teaching-claude-why, natural-language-autoencoders, donating-open-source-petri, claude-personal-guidance, biomysterybench, project-deal, economic-index-survey-announcement, 81k-economics, automated-alignment-researchers, trustworthy-agents, emotion-concepts-function, how-australia-uses-claude, economic-index-march-2026-report]
+sources: [teaching-claude-why, natural-language-autoencoders, donating-open-source-petri, claude-personal-guidance, biomysterybench, project-deal, economic-index-survey-announcement, 81k-economics, automated-alignment-researchers, trustworthy-agents, emotion-concepts-function, how-australia-uses-claude, economic-index-march-2026-report, introducing-anthropic-science]
 tags: [product, model-family]
 ---
 
@@ -62,6 +62,7 @@ The following Claude models are explicitly named in sources tracked here:
 - **Bioinformatics — human-difficult problems.** Claude Mythos Preview reaches **30%** on the 23-problem subset that an expert panel could not solve, i.e., the model occasionally solves problems past the panel's frontier ([biomysterybench](../sources/biomysterybench.md)).
 - **Reliability is uneven by difficulty.** On human-solvable problems Opus 4.6 reproduces its solution ≥4/5 times for 86% of problems; on human-difficult problems this drops to 44% — characterized as "brittle reasoning paths rather than reliably reproducible solutions" ([biomysterybench](../sources/biomysterybench.md)).
 - **Cross-lab corroboration.** Concurrent CompBioBench work (Genentech and Roche) reports Opus 4.6 = 81% overall and 69% on the hardest subset, broadly consistent with BioMysteryBench numbers ([biomysterybench](../sources/biomysterybench.md)).
+- **Anthropic's editorial framing of Claude-in-science.** The [Science Blog announcement](../sources/introducing-anthropic-science.md) positions Claude's scientific contribution as moving from computational tasks to "parts of *cognition*" while conceding the model is "in many ways, still in beta" — capable of superhuman work in some scientific workflows but also of hallucination, [sycophancy](../concepts/sycophancy.md), and brittle behavior on problems "a domain practitioner would find trivial." Names mathematics (new proofs), single-researcher computational analyses, and single-cell biology (functional gene relationships across millions of cells) as current-impact examples ([introducing-anthropic-science](../sources/introducing-anthropic-science.md)).
 
 ## Sources
 
@@ -78,6 +79,7 @@ The following Claude models are explicitly named in sources tracked here:
 - [Automated Alignment Researchers: Using large language models to scale scalable oversight](../sources/automated-alignment-researchers.md)
 - [Trustworthy agents in practice](../sources/trustworthy-agents.md)
 - [Emotion concepts and their function in a large language model](../sources/emotion-concepts-function.md)
+- [Introducing our Science Blog](../sources/introducing-anthropic-science.md)
 
 ## Related
 
