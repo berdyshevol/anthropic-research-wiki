@@ -64,7 +64,7 @@ The agent (see [process_link.md](process_link.md)) picks the topmost `[ ]` entry
 - [x] 2025-09-15 | Economic Research | Anthropic Economic Index report: Uneven geographic and enterprise AI adoption | https://www.anthropic.com/research/economic-index-geography
 - [x] 2025-09-15 | Economic Research | Anthropic Economic Index: Tracking AI's role in the US and global economy | https://www.anthropic.com/research/anthropic-economic-index-september-2025-report
 - [x] 2025-08-27 | Societal Impacts | Anthropic Education Report: How educators use Claude | https://www.anthropic.com/news/anthropic-education-report-how-educators-use-claude
-- [ ] 2025-08-15 | Alignment | Claude Opus 4 and 4.1 can now end a rare subset of conversations | https://www.anthropic.com/research/end-subset-conversations
+- [x] 2025-08-15 | Alignment | Claude Opus 4 and 4.1 can now end a rare subset of conversations | https://www.anthropic.com/research/end-subset-conversations
 - [ ] 2025-08-01 | Interpretability | Persona vectors: Monitoring and controlling character traits in language models | https://www.anthropic.com/research/persona-vectors
 - [ ] 2025-06-27 | Societal Impacts | How people use Claude for support, advice, and companionship | https://www.anthropic.com/news/how-people-use-claude-for-support-advice-and-companionship
 - [ ] 2025-06-27 | Frontier Red Team | Project Vend: Can Claude run a small shop? (And why does that matter?) | https://www.anthropic.com/research/project-vend-1

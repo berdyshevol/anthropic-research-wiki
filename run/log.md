@@ -420,3 +420,12 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T10:16:00Z] step-3 | saved raw/2025-08-27-anthropic-education-report-how-educators-use-claude.md
 [2026-05-10T10:30:00Z] step-4 | wrote source page; updated topics/societal-impacts.md, concepts/cognitive-atrophy.md, entities/claude.md, sources/ai-fluency-index.md, index.md, wiki log
 [2026-05-10T10:30:30Z] step-5 | tasks.md updated
+[2026-05-10T10:31:00Z] step-6 | committed 969339c
+[2026-05-10T10:31:01Z] step-7 | done Anthropic Education Report: How educators use Claude
+
+[2026-05-10T10:21:30Z] step-0 | setup ok
+[2026-05-10T10:21:31Z] step-1 | picked 2025-08-15 Claude Opus 4 and 4.1 can now end a rare subset of conversations
+[2026-05-10T10:21:32Z] step-2 | slug=end-subset-conversations
+[2026-05-10T10:22:30Z] step-3 | saved raw/2025-08-15-end-subset-conversations.md
+[2026-05-10T10:35:00Z] step-4 | wrote source page; created concepts/model-welfare.md; updated topics/alignment.md, entities/claude.md, index.md, wiki log
+[2026-05-10T10:35:30Z] step-5 | tasks.md updated
