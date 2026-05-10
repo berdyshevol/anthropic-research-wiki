@@ -85,7 +85,7 @@ The agent (see [process_link.md](process_link.md)) picks the topmost `[ ]` entry
 - [x] 2025-02-20 | Interpretability | Insights on Crosscoder Model Diffing | https://www.anthropic.com/research/crosscoder-model-diffing
 - [x] 2025-02-10 | Societal Impacts | The Anthropic Economic Index | https://www.anthropic.com/research/the-anthropic-economic-index
 - [x] 2025-02-03 | Alignment | Constitutional Classifiers: Defending against universal jailbreaks | https://www.anthropic.com/research/constitutional-classifiers
-- [ ] 2024-12-19 | Product | Building effective agents | https://www.anthropic.com/research/building-effective-agents
+- [x] 2024-12-19 | Product | Building effective agents | https://www.anthropic.com/research/building-effective-agents
 - [ ] 2024-12-18 | Alignment | Alignment faking in large language models | https://www.anthropic.com/research/alignment-faking
 - [ ] 2024-12-12 | Societal Impacts | Clio: A system for privacy-preserving insights into real-world AI use | https://www.anthropic.com/research/clio
 - [ ] 2024-11-19 | Evaluations | A statistical approach to model evaluations | https://www.anthropic.com/research/statistical-approach-to-model-evals

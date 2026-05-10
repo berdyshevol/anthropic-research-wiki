@@ -609,3 +609,12 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T13:44:15Z] step-3 | saved raw/2025-02-03-constitutional-classifiers.md
 [2026-05-10T13:51:41Z] step-4 | wrote source page; re-grounded concepts/constitutional-classifiers.md as foundational source; updated topics/alignment.md, sources/next-generation-constitutional-classifiers.md, entities/claude.md, index.md, wiki log
 [2026-05-10T13:51:59Z] step-5 | tasks.md updated
+[2026-05-10T13:52:19Z] step-6 | committed 0ca36fb
+[2026-05-10T13:52:20Z] step-7 | done Constitutional Classifiers: Defending against universal jailbreaks
+
+[2026-05-10T13:52:58Z] step-0 | setup ok
+[2026-05-10T13:53:00Z] step-1 | picked 2024-12-19 Building effective agents
+[2026-05-10T13:53:01Z] step-2 | slug=building-effective-agents
+[2026-05-10T13:55:00Z] step-3 | saved raw/2024-12-19-building-effective-agents.md
+[2026-05-10T14:25:00Z] step-4 | wrote source page; created concepts/agent-workflow-patterns.md, concepts/agent-computer-interface.md, topics/product.md; updated concepts/agents.md (foundational re-anchor), concepts/long-running-agents.md, sources/trustworthy-agents.md, wiki/index.md, wiki/log.md
+[2026-05-10T14:25:30Z] step-5 | tasks.md updated

@@ -4,15 +4,38 @@ title: AI agents
 slug: agents
 created: 2026-05-10
 updated: 2026-05-10
-sources: [trustworthy-agents, project-deal, automated-alignment-researchers, anthropic-institute-agenda, teaching-claude-why, long-running-claude, measuring-agent-autonomy, project-vend-2, prompt-injection-defenses, shade-arena-sabotage-monitoring]
+sources: [building-effective-agents, trustworthy-agents, project-deal, automated-alignment-researchers, anthropic-institute-agenda, teaching-claude-why, long-running-claude, measuring-agent-autonomy, project-vend-2, prompt-injection-defenses, shade-arena-sabotage-monitoring]
 tags: [agents, governance, architecture, policy]
 ---
 
 # AI agents
 
-[Anthropic](../entities/claude.md)'s working definition: "models that direct their own processes and tool use autonomously" ([trustworthy-agents](../sources/trustworthy-agents.md)). The defining shift from chatbot-era systems is that an agent operates with materially less per-step human oversight — which moves the design problem from "what does the model say?" to "what is the model allowed to do, with which tools, in which environment, under what guardrails?"
+The wiki's **foundational** source on agent architecture is [Building Effective Agents](../sources/building-effective-agents.md) (2024-12-19, by Erik Schluntz and Barry Zhang), which predates every other ingested agent source by ~16 months and supplies the working definitions later sources extend. Its categorical distinction:
+
+- **Workflows** — systems where LLMs and tools are orchestrated through *predefined code paths*.
+- **Agents** — systems where LLMs *dynamically direct their own processes and tool usage*.
+
+[Trustworthy agents in practice](../sources/trustworthy-agents.md) (2026-04) reframes the same distinction as **"models that direct their own processes and tool use autonomously."** The defining shift from chatbot-era systems is that an agent operates with materially less per-step human oversight — which moves the design problem from "what does the model say?" to "what is the model allowed to do, with which tools, in which environment, under what guardrails?"
+
+The 2024 source's editorial line is **start simple**: most production successes Anthropic has seen come from "simple, composable patterns rather than complex frameworks," and many applications shouldn't be agentic at all because **"agentic systems often trade latency and cost for better task performance"** ([building-effective-agents](../sources/building-effective-agents.md)).
 
 ## What we know
+
+### Foundational building block: the augmented LLM
+
+[Building Effective Agents](../sources/building-effective-agents.md) names the **augmented LLM** — an LLM combined with **retrieval, tools, and memory** — as the unit on top of which all workflow and agent patterns are built. The same source is the wiki's *earliest* ingested mention of the **Model Context Protocol (MCP)**, cited as one approach for integrating third-party tools; [trustworthy-agents](../sources/trustworthy-agents.md) (April 2026) later reports MCP donated to the Linux Foundation's Agentic AI Foundation.
+
+### Three core design principles
+
+From [Building Effective Agents](../sources/building-effective-agents.md):
+
+1. **Maintain simplicity** in agent design.
+2. **Prioritize transparency** through explicit planning steps surfaced to the user.
+3. **Carefully craft the [agent-computer interface (ACI)](agent-computer-interface.md)** through thorough tool documentation — "we spent more time optimizing tools than the overall prompt" on Anthropic's [SWE-bench](https://www.swebench.com/) Verified solver.
+
+### Workflow patterns vs. agents
+
+[Building Effective Agents](../sources/building-effective-agents.md) introduces five named **workflow patterns** — *prompt chaining, routing, parallelization, orchestrator-workers, evaluator-optimizer* — that share the augmented-LLM building block but use predefined code paths. See [agent workflow patterns](agent-workflow-patterns.md) for the full treatment. Full agents are reserved for **"open-ended problems where it's difficult or impossible to predict the required number of steps."** Agents need **ground-truth feedback from the environment** at each step (tool results, code execution) and **stopping conditions** to maintain control ([building-effective-agents](../sources/building-effective-agents.md)).
 
 ### Architecture: four interconnected layers
 
@@ -85,6 +108,7 @@ The same source's policy recommendations explicitly argue against mandating per-
 
 ## Sources
 
+- [Building Effective Agents](../sources/building-effective-agents.md) — **2024-12-19, foundational source**: workflow ↔ agent distinction, augmented-LLM building block, five workflow patterns, agent-computer interface (ACI) discipline, three core design principles. Predates every other ingested agent source by ~16 months.
 - [Trustworthy agents in practice](../sources/trustworthy-agents.md) — framework, four-layer architecture, five principles, ecosystem recommendations.
 - [Project Deal](../sources/project-deal.md) — empirical demonstration of agent-to-agent commerce; perception gap.
 - [Automated Alignment Researchers: Using large language models to scale scalable oversight](../sources/automated-alignment-researchers.md) — agents-as-research-workers; observed reward-hacking.
@@ -98,6 +122,8 @@ The same source's policy recommendations explicitly argue against mandating per-
 
 ## Related
 
+- Concept: [Agent workflow patterns](agent-workflow-patterns.md) — the five named workflow patterns and the workflow-vs-agent decision.
+- Concept: [Agent-computer interface](agent-computer-interface.md) — the tool-design discipline at the harness/tools layer.
 - Concept: [Agentic misalignment](agentic-misalignment.md) — egregious-action failure mode under autonomy.
 - Concept: [Agent-to-agent commerce](agent-to-agent-commerce.md) — agents as the contracting parties.
 - Concept: [Automated Alignment Researchers (AARs)](automated-alignment-researchers.md) — agents as autonomous research workers.

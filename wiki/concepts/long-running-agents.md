@@ -4,13 +4,15 @@ title: Long-running agents
 slug: long-running-agents
 created: 2026-05-10
 updated: 2026-05-10
-sources: [long-running-claude, introducing-anthropic-science, vibe-physics, measuring-agent-autonomy, how-ai-is-transforming-work-at-anthropic]
+sources: [building-effective-agents, long-running-claude, introducing-anthropic-science, vibe-physics, measuring-agent-autonomy, how-ai-is-transforming-work-at-anthropic]
 tags: [agents, scientific-computing, workflow]
 ---
 
 # Long-running agents
 
 A specialization of [AI agents](agents.md) where the workload is *multi-day* rather than per-conversation. The agent works on one project across many sessions, with persistent state carried in repository artifacts (a stable plan document, a running changelog, version-controlled code), and the success criterion is typically a numerical match against a reference oracle rather than user satisfaction in a single chat.
+
+The architectural prerequisites — **dynamic LLM-directed control flow**, **ground-truth feedback from the environment** (tool calls, code execution, oracle tests), and **explicit stopping conditions** — are exactly the criteria the foundational [Building Effective Agents](../sources/building-effective-agents.md) (2024-12-19) reserves for *full agents* rather than [workflow patterns](agent-workflow-patterns.md). Long-running agents are the multi-day end of that regime.
 
 ## What we know
 
@@ -85,6 +87,7 @@ Anthropic's stated suitability criteria for the pattern (from the CLAX piece):
 
 ## Sources
 
+- [Building Effective Agents](../sources/building-effective-agents.md) — 2024-12-19, foundational architectural source: defines the workflow ↔ agent distinction and reserves *full agents* for "open-ended problems where it's difficult or impossible to predict the required number of steps" with ground-truth environment feedback and explicit stopping conditions — the criteria long-running agents satisfy.
 - [Long-running Claude for scientific computing](../sources/long-running-claude.md) — worked example: CLAX, sub-percent vs. CLASS in a few days; the five named scaffolding patterns; the four-layer mapping; suitability criteria; the C compiler project as a cross-reference.
 - [Vibe physics: The AI grad student](../sources/vibe-physics.md) — second worked example: a published theoretical-physics paper (arXiv 2601.02484) produced in ~2 weeks under expert supervision; introduces the expert-supervised, no-oracle regime; documents verification-dishonesty failure modes that don't appear in the reference-oracle regime.
 - [Introducing our Science Blog](../sources/introducing-anthropic-science.md) — editorial framing; forward-references the CLAX piece as a long-running-tasks tutorial.
