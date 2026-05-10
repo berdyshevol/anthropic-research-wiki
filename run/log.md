@@ -385,3 +385,12 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T09:43:03Z] step-3 | saved raw/2025-10-06-petri-open-source-auditing.md
 [2026-05-10T09:49:31Z] step-4 | wrote source page; updated entities/petri.md, entities/anthropic-fellow-program.md, entities/claude.md, entities/uk-ai-security-institute.md, topics/alignment.md, sources/donating-open-source-petri.md, index.md, wiki log
 [2026-05-10T09:49:43Z] step-5 | tasks.md updated
+[2026-05-10T09:49:54Z] step-6 | committed c461c24
+[2026-05-10T09:49:55Z] step-7 | done Petri: An open-source auditing tool to accelerate AI safety research
+
+[2026-05-10T09:50:44Z] step-0 | setup ok
+[2026-05-10T09:50:45Z] step-1 | picked 2025-10-03 Building AI for cyber defenders
+[2026-05-10T09:50:46Z] step-2 | slug=building-ai-cyber-defenders
+[2026-05-10T09:51:30Z] step-3 | saved raw/2025-10-03-building-ai-cyber-defenders.md
+[2026-05-10T10:05:00Z] step-4 | wrote source page; updated concepts/ai-vulnerability-research.md, entities/frontier-red-team.md, entities/claude.md, topics/policy.md, sources/mozilla-firefox-security.md, index.md, wiki log
+[2026-05-10T10:05:30Z] step-5 | tasks.md updated
