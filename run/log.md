@@ -782,3 +782,12 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T18:21:00Z] step-3 | saved raw/2024-04-09-measuring-model-persuasiveness.md
 [2026-05-10T18:35:00Z] step-4 | wrote source page + new persuasion concept page; updated topics/societal-impacts.md (re-anchored as topic's earliest chronological source AND wiki's new earliest source overall), entities/claude.md (new cross-generation Claude family bullet at top of Model versions referenced; new top-of-Sources entry; demoted Claude 2 mention and mapping-mind-language-model from earliest claims), concepts/sycophancy.md (new earliest-chronological-mention bullet in model-as-evaluator self-bias sense), concepts/election-integrity.md (new earliest-AUP-prohibits-election-interference bullet ~2 months pre-founding-stack), sources/probes-catch-sleeper-agents.md (demoted from earliest-overall to earliest-alignment-only), index.md (new source entry at chronological floor; demoted probes and circuits-updates-april-2024 from earliest-overall; refreshed Societal Impacts topic blurb; new persuasion concept entry in alphabetical Concepts list), wiki log entry
 [2026-05-10T18:35:30Z] step-5 | tasks.md updated
+[2026-05-10T18:36:00Z] step-6 | committed a14acbc
+[2026-05-10T18:36:01Z] step-7 | done Measuring the Persuasiveness of Language Models
+
+[2026-05-10T18:31:42Z] step-0 | setup ok
+[2026-05-10T18:31:43Z] step-1 | picked 2024-04-02 Many-shot jailbreaking
+[2026-05-10T18:31:44Z] step-2 | slug=many-shot-jailbreaking
+[2026-05-10T18:34:00Z] step-3 | saved raw/2024-04-02-many-shot-jailbreaking.md
+[2026-05-10T18:50:00Z] step-4 | wrote source page + new many-shot-jailbreaking concept page; updated topics/alignment.md (re-anchored as wiki's new earliest alignment-topic source AND new earliest overall; demoted probes-catch-sleeper-agents to second-earliest alignment-topic; new Sources contributing entry at floor; new Related-concepts entry at top); concepts/constitutional-classifiers.md (added per-attack predecessor framing + new earliest Sources entry + Related link); entities/claude.md (re-anchored Claude 2.0 as earliest test-subject mention + new earliest Sources entry + demoted measuring-model-persuasiveness from earliest-overall + new Related-concepts link); index.md (re-anchored Alignment topic blurb; demoted measuring-model-persuasiveness from earliest-overall + probes-catch-sleeper-agents from earliest-alignment-topic; new source entry at chronological floor; new Many-shot jailbreaking concept entry alphabetically); wiki log entry
+[2026-05-10T18:50:30Z] step-5 | tasks.md updated

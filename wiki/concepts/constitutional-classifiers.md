@@ -4,13 +4,13 @@ title: Constitutional Classifiers
 slug: constitutional-classifiers
 created: 2026-05-10
 updated: 2026-05-10
-sources: [constitutional-classifiers, next-generation-constitutional-classifiers, prompt-injection-defenses]
+sources: [many-shot-jailbreaking, constitutional-classifiers, next-generation-constitutional-classifiers, prompt-injection-defenses]
 tags: [alignment, safeguards, jailbreaks, classifiers, interpretability]
 ---
 
 # Constitutional Classifiers
 
-Anthropic's family of safeguards that monitor inputs and outputs of [Claude](../entities/claude.md) for harmful content, trained on synthetic data generated from natural-language constitutional rules. Two generations are tracked here:
+Anthropic's family of safeguards that monitor inputs and outputs of [Claude](../entities/claude.md) for harmful content, trained on synthetic data generated from natural-language constitutional rules. The wiki's earliest ingested **per-attack predecessor** is [Many-shot jailbreaking](../sources/many-shot-jailbreaking.md) (2024-04-02, ~10 months before the first-generation Constitutional Classifiers paper) — Anthropic's announcement of a [jailbreak class](many-shot-jailbreaking.md) that exploits long context windows via in-context learning, with a prompt-classification mitigation reducing attack success **61% → 2%** in a specific cited case. That per-attack mitigation is the policy the Constitutional Classifiers line generalizes to the **universal-jailbreak** threat model. Two generations of the named system are tracked here:
 
 - **First generation (2025-02-03, [constitutional-classifiers](../sources/constitutional-classifiers.md)).** Foundational source; reduced jailbreak success rate from **86% → 4.4%** in automated evaluation against [Claude](../entities/claude.md) 3.5 Sonnet (October 2024) at **+23.7%** compute and **+0.38%** harmless-query refusal. Survived **3,000+ collective hours** of human red-teaming against the prototype with no universal jailbreak discovered (closed bug bounty, 183 active participants, $15K reward); the live public demo (Feb 3-10, 2025) ran 339 jailbreakers across ~3,700 hours and 300,000+ interactions, eventually surfacing one universal jailbreak with $55K total bounty payout ([constitutional-classifiers](../sources/constitutional-classifiers.md)).
 - **Constitutional Classifiers++ (2026-01-09).** A two-stage cascade with internal-probe classifiers and an exchange classifier added; achieves similar robustness at **~1%** compute and **0.05%** harmless-query refusal — an 87% relative drop in refusal rate, ~24× cheaper compute, vs. the first-generation system ([next-generation-constitutional-classifiers](../sources/next-generation-constitutional-classifiers.md)).
@@ -86,12 +86,14 @@ Constitutional Classifiers++ is the second ingested example of converting a name
 
 ## Sources
 
+- [Many-shot jailbreaking](../sources/many-shot-jailbreaking.md) — 2024-04-02 — **wiki's earliest ingested per-attack predecessor** of the Constitutional Classifiers line (~10 months before the first-generation paper). Anthropic's announcement of a jailbreak class that exploits the long context window by embedding many faux User/Assistant turns (up to 256 tested); effectiveness scales as a power law in shot count and is stronger on larger models. **Prompt classification + modification before model processing** reduced attack success **61% → 2%** in a specific cited case — the per-attack policy the Constitutional Classifiers family later generalizes to the universal-jailbreak threat model. Tested on Claude 2.0; mitigations described as deployed on the Claude 3 family at publication. Also the wiki's new earliest ingested source overall.
 - [Constitutional Classifiers: Defending against universal jailbreaks](../sources/constitutional-classifiers.md) — 2025-02-03 — **founding source** of the Constitutional Classifiers family; introduces the input/output-classifier-on-synthetic-constitutional-data design; first-generation system delivered 86% → 4.4% jailbreak-success at +23.7% compute / +0.38% over-refusal; 3,000+ hours of closed-bounty red-teaming surfaced no universal jailbreak; live public demo (Feb 3-10, 2025; 339 jailbreakers, ~3,700 hours, 300,000+ interactions) eventually surfaced one universal jailbreak with $55K total bounty payout. Companion paper: arXiv 2501.18837.
 - [Next-generation Constitutional Classifiers: More efficient protection against universal jailbreaks](../sources/next-generation-constitutional-classifiers.md) — 2026-01-09 — second-generation system; ~1% compute overhead, 0.05% harmless refusal, no universal jailbreak in 1,700h red-teaming.
 - [Mitigating the risk of prompt injections in browser use](../sources/prompt-injection-defenses.md) — 2025-11-24 — first ingested *agent-surface* deployment of runtime classifiers from the Constitutional Classifiers family; scans untrusted browser content across hidden-text / manipulated-image / deceptive-UI attack families as one of three defense layers behind Claude for Chrome's 1% Best-of-N ASR.
 
 ## Related
 
+- Concept: [Many-shot jailbreaking](many-shot-jailbreaking.md) — earliest ingested per-attack predecessor of this runtime-classifier family.
 - Concept: [Assistant Axis](assistant-axis.md) — sibling deployable safety lever from a named-direction interpretability artifact (activation capping).
 - Concept: [Claude's Constitution](claude-constitution.md) — natural-language rules used as training substrate.
 - Concept: [Emotion vectors](emotion-vectors.md) — internal activations carry information not visible in outputs.

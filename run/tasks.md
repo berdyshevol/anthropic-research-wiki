@@ -106,7 +106,7 @@ The agent (see [process_link.md](process_link.md)) picks the topmost `[ ]` entry
 - [x] 2024-04-26 | Interpretability | Circuits Updates – April 2024 | https://www.anthropic.com/research/circuits-updates-april-2024
 - [x] 2024-04-23 | Alignment | Simple probes can catch sleeper agents | https://www.anthropic.com/research/probes-catch-sleeper-agents
 - [x] 2024-04-09 | Societal Impacts | Measuring the Persuasiveness of Language Models | https://www.anthropic.com/research/measuring-model-persuasiveness
-- [ ] 2024-04-02 | Alignment | Many-shot jailbreaking | https://www.anthropic.com/research/many-shot-jailbreaking
+- [x] 2024-04-02 | Alignment | Many-shot jailbreaking | https://www.anthropic.com/research/many-shot-jailbreaking
 - [ ] 2024-03-08 | Interpretability | Reflections on Qualitative Research | ???
 - [ ] 2024-01-14 | Alignment | Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training | https://www.anthropic.com/research/sleeper-agents-training-deceptive-llms-that-persist-through-safety-training
 - [ ] 2023-12-07 | Societal Impacts | Evaluating and Mitigating Discrimination in Language Model Decisions | https://www.anthropic.com/research/evaluating-and-mitigating-discrimination-in-language-model-decisions
