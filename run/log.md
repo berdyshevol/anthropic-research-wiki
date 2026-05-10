@@ -931,3 +931,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T21:33:00Z] step-3 | saved raw/2023-05-04-distributed-representations-composition-superposition.md
 [2026-05-10T21:48:00Z] step-4 | wrote source page (distributed-representations-composition-superposition, new wiki-overall + Interpretability-topic chronological floor, predates prior co-earliest pair interpretability-dreams + circuits-updates-may-2023 both 2023-05-24 by 20 days; same-author Olah informal-note predecessor of the manifesto + lab-meeting pair); updated topics/interpretability.md (new top earliest-anchor paragraph + new top Sources-contributing entry + may-24 entries demoted to co-second-earliest), concepts/sparse-autoencoders.md (new conceptual-predecessor-paragraph + new top Sources entry + diagnosis-of-why-SAEs-needed framing), concepts/linear-representation-hypothesis.md (new earliest in-prose anchor for features-as-directions + new top Sources entry), concepts/qualitative-interpretability.md (two-piece Olah perspective-essay sequence framing + new top Sources entry), sources/interpretability-dreams.md (earlier-same-author-Olah-informal-note predecessor framing in lead), sources/circuits-updates-may-2023.md (lead re-anchored to co-second-earliest with sections-6-7-8-approach-2 named as methods-side operationalizations), index.md (Interpretability topic blurb re-anchored + new top Sources-list entry below 2023-05-24 entries + may-24 entries demoted), wiki/log.md
 [2026-05-10T21:48:10Z] step-5 | tasks.md updated
+[2026-05-10T21:48:30Z] step-6 | committed 7025170
+[2026-05-10T21:48:31Z] step-7 | done Distributed Representations: Composition & Superposition
+[2026-05-10T21:39:34Z] step-0 | setup ok
+[2026-05-10T21:39:35Z] step-1 | picked 2023-03-16 Privileged Bases in the Transformer Residual Stream
+[2026-05-10T21:39:36Z] step-2 | slug=privileged-bases-in-the-transformer-residual-stream
+[2026-05-10T21:40:18Z] step-3 | saved raw/2023-03-16-privileged-bases-in-the-transformer-residual-stream.md
+[2026-05-10T21:43:44Z] step-4 | wrote source page + concept page; updated topics/interpretability.md, sources/circuits-updates-may-2023.md, index.md, wiki log
+[2026-05-10T21:43:49Z] step-5 | tasks.md updated
