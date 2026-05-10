@@ -447,3 +447,12 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T10:42:30Z] step-3 | saved raw/2025-06-27-how-people-use-claude-for-support-advice-and-companionship.md
 [2026-05-10T11:00:30Z] step-4 | wrote source page + concepts/affective-conversations.md; updated topics/societal-impacts.md, concepts/sycophancy.md, concepts/light-and-shade.md, concepts/disempowerment-patterns.md, entities/claude.md, sources/claude-personal-guidance.md, sources/disempowerment-patterns.md, sources/81k-interviews.md, index.md, wiki log
 [2026-05-10T11:00:35Z] step-5 | tasks.md updated
+[2026-05-10T11:01:00Z] step-6 | committed 354e267
+[2026-05-10T11:01:01Z] step-7 | done How people use Claude for support, advice, and companionship
+
+[2026-05-10T10:51:38Z] step-0 | setup ok
+[2026-05-10T10:51:40Z] step-1 | picked 2025-06-27 Project Vend: Can Claude run a small shop? (And why does that matter?)
+[2026-05-10T10:51:41Z] step-2 | slug=project-vend-1
+[2026-05-10T10:55:30Z] step-3 | saved raw/2025-06-27-project-vend-1.md
+[2026-05-10T11:15:00Z] step-4 | wrote source page; updated entities/project-vend.md (full phase 1 + 2 rewrite), entities/claude.md, entities/frontier-red-team.md, sources/project-vend-2.md, topics/policy.md, index.md, wiki log
+[2026-05-10T11:15:30Z] step-5 | tasks.md updated
