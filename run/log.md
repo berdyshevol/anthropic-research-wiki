@@ -955,3 +955,12 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T21:58:07Z] step-3 | saved raw/2023-01-05-superposition-memorization-and-double-descent.md
 [2026-05-10T22:07:36Z] step-4 | wrote source page + 2 concept pages (superposition, double-descent); updated topics/interpretability.md, sources/privileged-bases-in-the-transformer-residual-stream.md, sources/the-capacity-for-moral-self-correction-in-large-language-models.md, index.md, wiki log
 [2026-05-10T22:07:46Z] step-5 | tasks.md updated
+[2026-05-10T22:08:01Z] step-6 | committed 6f35ea5
+[2026-05-10T22:08:01Z] step-7 | done Superposition, Memorization, and Double Descent
+
+[2026-05-10T22:08:45Z] step-0 | setup ok
+[2026-05-10T22:08:53Z] step-1 | picked 2022-12-19 Discovering Language Model Behaviors with Model-Written Evaluations
+[2026-05-10T22:08:57Z] step-2 | slug=discovering-language-model-behaviors-with-model-written-evaluations
+[2026-05-10T22:09:37Z] step-3 | saved raw/2022-12-19-discovering-language-model-behaviors-with-model-written-evaluations.md
+[2026-05-10T22:17:04Z] step-4 | wrote source page + 2 new concepts + 7 page updates
+[2026-05-10T22:17:20Z] step-5 | tasks.md updated
