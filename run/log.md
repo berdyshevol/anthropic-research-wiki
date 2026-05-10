@@ -54,6 +54,8 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T22:44:30Z] step-3 | saved raw/2022-08-22-red-teaming-language-models-to-reduce-harms-methods-scaling-behaviors-and-lessons-learned.md
 [2026-05-10T22:55:00Z] step-4 | wrote source page + concept page; updated topics/societal-impacts.md, index.md, wiki log
 [2026-05-10T22:55:30Z] step-5 | tasks.md updated
+[2026-05-10T22:56:00Z] step-6 | committed 37b9218
+[2026-05-10T22:56:01Z] step-7 | done Red Teaming Language Models to Reduce Harms: Methods, Scaling Behaviors, and Lessons Learned
 [2026-05-10T04:30:05Z] step-5 | tasks.md updated
 [2026-05-10T04:30:30Z] step-6 | committed 3abb9d3
 [2026-05-10T04:30:31Z] step-7 | done How people ask Claude for personal guidance
@@ -997,3 +999,10 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T22:45:30Z] step-5 | tasks.md updated
 [2026-05-10T22:46:00Z] step-6 | committed 6ded49c
 [2026-05-10T22:46:00Z] step-7 | done Toy Models of Superposition
+
+[2026-05-10T22:51:07Z] step-0 | setup ok
+[2026-05-10T22:51:07Z] step-1 | picked 2022-07-11 Language Models (Mostly) Know What They Know
+[2026-05-10T22:51:07Z] step-2 | slug=language-models-mostly-know-what-they-know
+[2026-05-10T22:53:02Z] step-3 | saved raw/2022-07-11-language-models-mostly-know-what-they-know.md
+[2026-05-10T22:58:13Z] step-4 | wrote source page + concept page (self-evaluation); updated topics/alignment.md, topics/societal-impacts.md, sources/red-teaming-..., sources/measuring-progress-..., sources/toy-models-of-superposition.md, index.md, wiki log
+[2026-05-10T22:58:21Z] step-5 | tasks.md updated
