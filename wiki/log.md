@@ -4,6 +4,10 @@ Append-only chronological log of wiki maintenance. Most recent entries on top.
 
 Format: `## [YYYY-MM-DD] op | Title` followed by one or more bullet lines.
 
+## [2026-05-10] ingest | How people ask Claude for personal guidance
+- Created: sources/claude-personal-guidance.md, topics/societal-impacts.md, concepts/sycophancy.md
+- Updated: entities/claude.md (added 4th source, Sonnet 4.6 → Opus 4.7 sycophancy delta, "Behavior in real usage" section, Sycophancy + Societal Impacts in Related), index.md (added Societal Impacts topic, new source, sycophancy concept)
+
 ## [2026-05-10] ingest | Focus areas for The Anthropic Institute
 - Created: sources/anthropic-institute-agenda.md, topics/policy.md, entities/the-anthropic-institute.md, entities/anthropic-fellow-program.md
 - Updated: entities/petri.md (added Anthropic Fellow Program backlink and second source), index.md (added Policy topic, new source, Project + Organization entries)

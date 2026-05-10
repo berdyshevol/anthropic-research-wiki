@@ -33,3 +33,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T04:21:25Z] step-3 | raw exists, skipping
 [2026-05-10T04:24:23Z] step-4 | wrote source page + topic + 2 entity pages; updated entities/petri.md, index.md, wiki log
 [2026-05-10T04:24:30Z] step-5 | tasks.md updated
+[2026-05-10T04:24:50Z] step-6 | committed 71afd04
+[2026-05-10T04:24:51Z] step-7 | done Focus areas for The Anthropic Institute
+[2026-05-10T04:25:09Z] step-0 | setup ok
+[2026-05-10T04:25:10Z] step-1 | picked 2026-04-30 How people ask Claude for personal guidance
+[2026-05-10T04:25:11Z] step-2 | slug=claude-personal-guidance
+[2026-05-10T04:25:12Z] step-3 | raw exists, skipping
+[2026-05-10T04:30:00Z] step-4 | wrote source page + topic + concept; updated entities/claude.md, index.md, wiki log
+[2026-05-10T04:30:05Z] step-5 | tasks.md updated

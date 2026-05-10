@@ -18,7 +18,7 @@ The agent (see [process_link.md](process_link.md)) picks the topmost `[ ]` entry
 - [x] 2026-05-07 | Interpretability | Natural Language Autoencoders: Turning Claude's thoughts into text | https://www.anthropic.com/research/natural-language-autoencoders
 - [x] 2026-05-07 | Alignment | Donating our open-source alignment tool | https://www.anthropic.com/research/donating-open-source-petri
 - [x] 2026-05-07 | Policy | Focus areas for The Anthropic Institute | https://www.anthropic.com/research/anthropic-institute-agenda
-- [ ] 2026-04-30 | Societal Impacts | How people ask Claude for personal guidance | https://www.anthropic.com/research/claude-personal-guidance
+- [x] 2026-04-30 | Societal Impacts | How people ask Claude for personal guidance | https://www.anthropic.com/research/claude-personal-guidance
 - [ ] 2026-04-29 | Science | Evaluating Claude's bioinformatics research capabilities with BioMysteryBench | https://www.anthropic.com/research/Evaluating-Claude-For-Bioinformatics-With-BioMysteryBench
 - [ ] 2026-04-24 | Research | Project Deal | https://www.anthropic.com/features/project-deal
 - [ ] 2026-04-22 | Economic Research | Announcing the Anthropic Economic Index Survey | https://www.anthropic.com/research/economic-index-survey-announcement
