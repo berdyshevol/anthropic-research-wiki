@@ -773,3 +773,12 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T17:43:18Z] step-3 | saved raw/2024-04-23-probes-catch-sleeper-agents.md
 [2026-05-10T18:18:25Z] step-4 | wrote source page + new defection-probes concept page; updated linear-representation-hypothesis (new earliest empirical exemplar), entities/claude.md (new Claude 2 bullet), topics/alignment.md (re-anchored as wiki earliest alignment-topic source), index.md (Alignment topic one-liner re-anchored + new Sources bottom entry + new Defection probes concept entry), wiki log entry
 [2026-05-10T18:18:30Z] step-5 | tasks.md updated
+[2026-05-10T18:18:50Z] step-6 | committed 755efe0
+[2026-05-10T18:18:51Z] step-7 | done Simple probes can catch sleeper agents
+
+[2026-05-10T18:19:46Z] step-0 | setup ok
+[2026-05-10T18:19:47Z] step-1 | picked 2024-04-09 Measuring the Persuasiveness of Language Models
+[2026-05-10T18:19:48Z] step-2 | slug=measuring-model-persuasiveness
+[2026-05-10T18:21:00Z] step-3 | saved raw/2024-04-09-measuring-model-persuasiveness.md
+[2026-05-10T18:35:00Z] step-4 | wrote source page + new persuasion concept page; updated topics/societal-impacts.md (re-anchored as topic's earliest chronological source AND wiki's new earliest source overall), entities/claude.md (new cross-generation Claude family bullet at top of Model versions referenced; new top-of-Sources entry; demoted Claude 2 mention and mapping-mind-language-model from earliest claims), concepts/sycophancy.md (new earliest-chronological-mention bullet in model-as-evaluator self-bias sense), concepts/election-integrity.md (new earliest-AUP-prohibits-election-interference bullet ~2 months pre-founding-stack), sources/probes-catch-sleeper-agents.md (demoted from earliest-overall to earliest-alignment-only), index.md (new source entry at chronological floor; demoted probes and circuits-updates-april-2024 from earliest-overall; refreshed Societal Impacts topic blurb; new persuasion concept entry in alphabetical Concepts list), wiki log entry
+[2026-05-10T18:35:30Z] step-5 | tasks.md updated

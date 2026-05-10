@@ -4,7 +4,7 @@ title: Election integrity
 slug: election-integrity
 created: 2026-05-10
 updated: 2026-05-10
-sources: [testing-and-mitigating-elections-related-risks, developing-computer-use, clio]
+sources: [testing-and-mitigating-elections-related-risks, developing-computer-use, clio, measuring-model-persuasiveness]
 tags: [policy, elections, usage-policy, trust-and-safety]
 ---
 
@@ -34,6 +34,7 @@ The founding article frames the stack explicitly: "**no single intervention is g
 
 ### Cross-source carry-through
 
+- **Earliest ingested AUP-prohibits-election-interference statement.** [Measuring the Persuasiveness of Language Models](../sources/measuring-model-persuasiveness.md) (2024-04-09, the wiki's earliest ingested source overall) names *"spam, deceptive content, political campaigning, election interference"* as Acceptable-Use-Policy violations enforced through automated and manual detection systems — predating the [Testing and mitigating elections-related risks](../sources/testing-and-mitigating-elections-related-risks.md) Swiss-cheese mitigation stack by ~2 months. The persuasion paper does not introduce a mitigation stack itself; it sits chronologically *between* the AUP-prohibition baseline and the runtime-classifier + system-prompt + redirects + banner stack the founding article ships ([measuring-model-persuasiveness](../sources/measuring-model-persuasiveness.md)).
 - **[Developing a computer use model](../sources/developing-computer-use.md)** (2024-10-22) names "**election-related activities**" as one of three named risk categories for the public-beta computer-use launch (alongside [prompt injection](prompt-injection.md) and intentional misuse), monitored with **preventive nudges** — a downstream product-launch instance of the broader policy framework introduced ~4.5 months earlier ([developing-computer-use](../sources/developing-computer-use.md)).
 - **[Clio](../sources/clio.md)** (2024-12-12) names the **2024 US General Election** as one of two named operational uses of the Clio conversation-analysis pipeline (alongside the rollout of the computer-use feature) — Anthropic's aggregate-observation lever for election-period monitoring, complementing the per-conversation policy classifier described in the founding article ([clio](../sources/clio.md)).
 
@@ -43,6 +44,7 @@ The founding article frames the stack explicitly: "**no single intervention is g
 
 ## Sources
 
+- [Measuring the Persuasiveness of Language Models](../sources/measuring-model-persuasiveness.md) — 2024-04-09 — wiki's earliest ingested AUP-prohibits-election-interference statement (~2 months before the founding article's mitigation stack); names spam, deceptive content, political campaigning, and election interference as AUP violations enforced through automated + manual detection.
 - [Testing and mitigating elections-related risks](../sources/testing-and-mitigating-elections-related-risks.md) — 2024-06-06 — founding article; PVT framework + Swiss cheese mitigation stack + two intervention case studies.
 - [Developing a computer use model](../sources/developing-computer-use.md) — 2024-10-22 — names election-related activities as one of three risk categories monitored with preventive nudges on the public-beta computer-use launch.
 - [Clio](../sources/clio.md) — 2024-12-12 — names the 2024 US General Election as one of two operational uses of the Clio conversation-analysis pipeline.
