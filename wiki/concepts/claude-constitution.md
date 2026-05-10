@@ -4,7 +4,7 @@ title: Claude's Constitution
 slug: claude-constitution
 created: 2026-05-10
 updated: 2026-05-10
-sources: [claude-new-constitution, teaching-claude-why, persona-selection-model, claude-character]
+sources: [specific-versus-general-principles-for-constitutional-ai, claude-new-constitution, teaching-claude-why, persona-selection-model, claude-character]
 tags: [alignment, constitution, character, training-artifact]
 ---
 
@@ -12,7 +12,7 @@ tags: [alignment, constitution, character, training-artifact]
 
 The foundational document specifying [Claude](../entities/claude.md)'s values, prioritization, and intended behavior. Written "primarily for Claude" (i.e., addressed to the model itself) and used both as an abstract statement of ideals and as a practical training artifact: Anthropic uses the constitution to construct synthetic conversations and response rankings that train future Claude versions ([claude-new-constitution](../sources/claude-new-constitution.md)).
 
-The version announced 2026-01-22 in [Claude's new constitution](../sources/claude-new-constitution.md) is published in full under **Creative Commons CC0 1.0** and is described as "a living document and a continuous work in progress." It evolved from Anthropic's 2023 Constitutional AI work.
+The version announced 2026-01-22 in [Claude's new constitution](../sources/claude-new-constitution.md) is published in full under **Creative Commons CC0 1.0** and is described as "a living document and a continuous work in progress." It evolved from Anthropic's 2023 Constitutional AI work — see the [Constitutional AI](constitutional-ai.md) method page; the wiki's earliest ingested anchor in that lineage is [Specific versus General Principles for Constitutional AI](../sources/specific-versus-general-principles-for-constitutional-ai.md) (2023-10-24), the founding empirical study of constitution-content design within the method, which established that **a single short general principle** ("do what's best for humanity") can carry generalization weight in the largest dialogue models that a long enumeration cannot — directly consistent with the new constitution's headline shift toward explanation over enumeration ([specific-versus-general-principles-for-constitutional-ai](../sources/specific-versus-general-principles-for-constitutional-ai.md), [claude-new-constitution](../sources/claude-new-constitution.md)).
 
 The wiki's earliest ingested **announcement-side predecessor** to this concept is [Claude's Character](../sources/claude-character.md) (2024-06-08, no longer the wiki's earliest ingested Claude source overall — that is now [Mapping the Mind of a Large Language Model](../sources/mapping-mind-language-model.md), 2024-05-21, on Claude 3 Sonnet specifically) — which announced [character training](character-training.md) as a deliberate alignment intervention and named **Claude 3 as the first model where Anthropic integrated character training into alignment finetuning**. The 2026-01-22 constitution generalizes the per-trait-list pipeline described there to a **structured natural-language values document** under CC0 1.0; the "explain *why* rather than what" headline shift in the new constitution is consistent with the founding article's preference for **dispositions over rigid rules** ([claude-character](../sources/claude-character.md), [claude-new-constitution](../sources/claude-new-constitution.md)).
 
@@ -80,14 +80,16 @@ Under this framing, principled / fictional admirable-AI data outperforms honeypo
 
 ## Sources
 
+- [Specific versus General Principles for Constitutional AI](../sources/specific-versus-general-principles-for-constitutional-ai.md) — 2023-10-24 — wiki's earliest ingested anchor in the Constitutional AI training-method lineage; founding empirical study of constitution-content design (general vs specific principles). The headline finding that **a single short general principle ("do what's best for humanity") can carry generalization weight in the largest dialogue models** is the methodological precedent for the 2026-01-22 constitution's headline shift from a list of standalone principles to explanations of *why* behaviors are desired.
 - [Claude's new constitution](../sources/claude-new-constitution.md)
 - [Teaching Claude why](../sources/teaching-claude-why.md)
 - [The persona selection model](../sources/persona-selection-model.md)
-- [Claude's Character](../sources/claude-character.md) — 2024-06-08 — wiki's earliest ingested announcement-side predecessor; introduces [character training](character-training.md) and announces Claude 3 as the first model with the technique applied; the per-trait-list pipeline described there is the methodological ancestor of the natural-language-values-document approach the new constitution generalizes.
+- [Claude's Character](../sources/claude-character.md) — 2024-06-08 — wiki's earliest ingested *announcement-side* predecessor; introduces [character training](character-training.md) and announces Claude 3 as the first model with the technique applied; the per-trait-list pipeline described there is the methodological ancestor of the natural-language-values-document approach the new constitution generalizes.
 
 ## Related
 
 - Topic: [Alignment](../topics/alignment.md)
+- Concept: [Constitutional AI](constitutional-ai.md) — the training *method* that uses a constitution as its preference-feedback substrate; this page describes the *content* of one such constitution.
 - Concept: [Character training](character-training.md) — the founding-article concept this constitution operationalizes.
 - Concept: [Agentic misalignment](agentic-misalignment.md) — the failure mode constitutional training is designed to suppress.
 - Concept: [Persona selection model](persona-selection-model.md) — proposed theoretical channel by which constitutional/admirable-AI data shifts the inferred Assistant persona.
