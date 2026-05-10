@@ -684,3 +684,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T15:35:00Z] step-3 | saved raw/2024-10-16-features-as-classifiers.md
 [2026-05-10T15:48:00Z] step-4 | wrote source page; updated concepts/sparse-autoencoders.md, topics/interpretability.md, index.md, wiki log
 [2026-05-10T15:48:30Z] step-5 | tasks.md updated
+[2026-05-10T15:49:30Z] step-6 | committed 4990a69
+[2026-05-10T15:49:31Z] step-7 | done Using dictionary learning features as classifiers
+[2026-05-10T16:00:00Z] step-0 | setup ok
+[2026-05-10T16:00:30Z] step-1 | picked 2024-10-01 Circuits Updates – September 2024
+[2026-05-10T16:00:31Z] step-2 | slug=circuits-updates-sept-2024
+[2026-05-10T16:05:00Z] step-3 | saved raw/2024-10-01-circuits-updates-sept-2024.md
+[2026-05-10T16:25:00Z] step-4 | wrote source page + new concept (successor-heads); updated topics/interpretability.md, concepts/sparse-autoencoders.md, index.md, wiki log
+[2026-05-10T16:25:30Z] step-5 | tasks.md updated
