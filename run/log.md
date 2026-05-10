@@ -827,3 +827,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T19:17:30Z] step-3 | saved raw/2023-10-24-specific-versus-general-principles-for-constitutional-ai.md
 [2026-05-10T19:25:17Z] step-4 | wrote source page specific-versus-general-principles-for-constitutional-ai.md + new constitutional-ai concept page; updated topics/alignment.md (re-anchored as topic's and wiki's earliest chronological source; demoted Sleeper Agents from earliest-alignment-and-overall to second-earliest; new top-of-Sources-contributing entry; Related concepts gains Constitutional AI at top; frontmatter sources updated), concepts/claude-constitution.md (frontmatter sources prepends new source; opening paragraph cites the lineage anchor; new top-of-Sources entry; Related gains Constitutional AI concept link), index.md (re-anchored Alignment topic blurb; re-anchored Societal Impacts topic blurb to demote Discrimination from earliest-overall to topic-only-earliest; demoted Evaluating and Mitigating Discrimination source-list entry; demoted Sleeper Agents source-list entry; new source entry at chronological floor; new Constitutional AI concept entry alphabetically before Constitutional Classifiers; updated Claude's Constitution concept entry); wiki log entry
 [2026-05-10T19:25:30Z] step-5 | tasks.md updated
+[2026-05-10T19:25:55Z] step-6 | committed 8ab2bc1
+[2026-05-10T19:25:55Z] step-7 | done Specific versus General Principles for Constitutional AI
+[2026-05-10T19:26:20Z] step-0 | setup ok
+[2026-05-10T19:26:20Z] step-1 | picked 2023-10-23 Towards Understanding Sycophancy in Language Models
+[2026-05-10T19:26:20Z] step-2 | slug=towards-understanding-sycophancy-in-language-models
+[2026-05-10T19:26:20Z] step-3 | saved raw/2023-10-23-towards-understanding-sycophancy-in-language-models.md
+[2026-05-10T19:32:34Z] step-4 | wrote source page; updated concepts/sycophancy.md, topics/alignment.md, index.md, wiki/log.md
+[2026-05-10T19:32:34Z] step-5 | tasks.md updated
