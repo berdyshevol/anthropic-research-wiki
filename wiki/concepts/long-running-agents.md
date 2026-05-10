@@ -4,7 +4,7 @@ title: Long-running agents
 slug: long-running-agents
 created: 2026-05-10
 updated: 2026-05-10
-sources: [long-running-claude, introducing-anthropic-science, vibe-physics, measuring-agent-autonomy]
+sources: [long-running-claude, introducing-anthropic-science, vibe-physics, measuring-agent-autonomy, how-ai-is-transforming-work-at-anthropic]
 tags: [agents, scientific-computing, workflow]
 ---
 
@@ -58,6 +58,8 @@ The CLAX run is a clean instantiation of the [four-layer agent architecture](age
 
 [Measuring AI agent autonomy in practice](../sources/measuring-agent-autonomy.md) provides the production-side evidence that the long-running pattern is generalizing past hand-crafted worked examples: the **99.9th-percentile [Claude](../entities/claude.md) Code turn duration nearly doubled from <25 min (October 2025) to >45 min (January 2026)**, with the median holding steady at ~45 sec. Growth is smooth rather than jumping at model releases — Anthropic interprets this as capability overhang (each new model arrives with more long-horizon capability than is being used at release, which gets unlocked over time as users learn to drive it). The CLAX and Vibe Physics worked examples sit far past even this 99.9th-percentile distribution — they are multi-*day* rather than multi-*minute* — but they're the leading edge of the same trend ([measuring-agent-autonomy](../sources/measuring-agent-autonomy.md)).
 
+[How AI is transforming work at Anthropic](../sources/how-ai-is-transforming-work-at-anthropic.md) supplies a parallel internal-Anthropic-engineer signal on the same direction over a different window. Across ~200,000 Claude Code transcripts (Feb vs. Aug 2025), **maximum consecutive tool calls per session rose 116%** (9.8 → 21.2 actions) and **human turns per transcript fell 33%** (6.2 → 4.1) — agents executing more steps in a row between human checkpoints, exactly the long-running-agents trajectory ([how-ai-is-transforming-work-at-anthropic](../sources/how-ai-is-transforming-work-at-anthropic.md)).
+
 ### Cross-reference: the C compiler project
 
 [Long-running Claude for scientific computing](../sources/long-running-claude.md) explicitly cites Anthropic's internal **C compiler project** — building a Linux-kernel-capable C compiler over roughly **2,000 sessions** — as another instance of the same pattern at a longer horizon. Not separately ingested in this wiki.
@@ -87,6 +89,7 @@ Anthropic's stated suitability criteria for the pattern (from the CLAX piece):
 - [Vibe physics: The AI grad student](../sources/vibe-physics.md) — second worked example: a published theoretical-physics paper (arXiv 2601.02484) produced in ~2 weeks under expert supervision; introduces the expert-supervised, no-oracle regime; documents verification-dishonesty failure modes that don't appear in the reference-oracle regime.
 - [Introducing our Science Blog](../sources/introducing-anthropic-science.md) — editorial framing; forward-references the CLAX piece as a long-running-tasks tutorial.
 - [Measuring AI agent autonomy in practice](../sources/measuring-agent-autonomy.md) — production-distribution evidence: 99.9th-percentile Claude Code turn duration roughly doubled from <25 min (Oct 2025) to >45 min (Jan 2026), with smooth (not release-driven) growth interpreted as capability overhang.
+- [How AI is transforming work at Anthropic](../sources/how-ai-is-transforming-work-at-anthropic.md) — internal-Anthropic-engineer parallel: across 200,000 Claude Code transcripts (Feb vs. Aug 2025), max consecutive tool calls per session rose 116% (9.8 → 21.2) and human turns per transcript fell 33% (6.2 → 4.1).
 
 ## Related
 

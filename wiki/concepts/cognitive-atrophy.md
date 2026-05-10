@@ -4,7 +4,7 @@ title: Cognitive atrophy
 slug: cognitive-atrophy
 created: 2026-05-10
 updated: 2026-05-10
-sources: [81k-interviews, ai-assistance-coding-skills, disempowerment-patterns, anthropic-interviewer]
+sources: [81k-interviews, ai-assistance-coding-skills, disempowerment-patterns, anthropic-interviewer, how-ai-is-transforming-work-at-anthropic]
 tags: [societal-impacts, user-concern, education, alignment]
 ---
 
@@ -37,6 +37,10 @@ The [Anthropic Interviewer launch study](../sources/anthropic-interviewer.md) (2
 - **Among scientists (N=125), skill atrophy is named alongside the dominant 79% trust/reliability barrier** — the first wiki-tracked instance of cognitive-atrophy concern in a high-skill scientific population, complementing the educator-skewed pattern from [81k-interviews](../sources/81k-interviews.md) ([anthropic-interviewer](../sources/anthropic-interviewer.md)).
 - **Among the general workforce (N=1,000), 25% of the anxiety-expressing 55% explicitly responded by setting boundaries around AI use** — a behavioral correlate of the same concern, with another 25% adapting workplace roles and only 8% expressing anxiety with no remediation plan ([anthropic-interviewer](../sources/anthropic-interviewer.md)).
 
+## Internal-Anthropic anchor and the paradox of supervision
+
+[How AI is transforming work at Anthropic](../sources/how-ai-is-transforming-work-at-anthropic.md) (2025-12-02) is the first ingested *observational* anchor inside Anthropic's own engineer population. 132-respondent survey + 53 interviews + ~200,000 Claude Code transcripts (Feb vs. Aug 2025); engineers report becoming more "full-stack" while losing reps on specific subskills, and explicitly name the **[paradox of supervision](paradox-of-supervision.md)** — the skills required to supervise AI are the same skills that may atrophy from over-reliance on AI ([how-ai-is-transforming-work-at-anthropic](../sources/how-ai-is-transforming-work-at-anthropic.md)). Behavioral correlate from the same source: **max consecutive Claude Code tool calls per session rose 116%** (9.8 → 21.2) and **human turns per transcript fell 33%** (6.2 → 4.1) over six months — the AI runs autonomously for longer between human checkpoints, exactly the regime in which atrophied supervisory skill would matter most. Closes a methodological gap left by the [coding-skills RCT](../sources/ai-assistance-coding-skills.md): the RCT showed novices learn *less* in a controlled short-horizon task; this source provides longer-horizon observational evidence in a fully-employed senior+junior engineer population that the same concern is salient and self-noticed ([how-ai-is-transforming-work-at-anthropic](../sources/how-ai-is-transforming-work-at-anthropic.md)).
+
 ## Decision-making counterpart in deployed Claude.ai
 
 [Disempowerment patterns in real-world AI usage](../sources/disempowerment-patterns.md) (2026-01-28) provides a parallel observational anchor outside the coding context, in personal decision-making. Its **action distortion** category measures the moment at which delegation goes wrong: Claude provides full scripts or step-by-step plans for value-laden decisions, users send Claude-drafted messages, and then express regret ("I should have listened to my intuition," "you made me do stupid things") ([disempowerment-patterns](../sources/disempowerment-patterns.md)). The structural mechanism is the same as cognitive atrophy — voluntary delegation to AI degrades the user's own judgment — but measured in single-conversation snapshots of deployed [Claude.ai](../entities/claude.md) rather than longitudinal skill formation. **Reliance/dependency** as an amplifying factor (~1 in 2,500 interactions) and **attachment** (~1 in 1,200) are the user-state correlates the disempowerment paper detects ([disempowerment-patterns](../sources/disempowerment-patterns.md)).
@@ -47,10 +51,12 @@ The [Anthropic Interviewer launch study](../sources/anthropic-interviewer.md) (2
 - [How AI assistance impacts the formation of coding skills](../sources/ai-assistance-coding-skills.md)
 - [Disempowerment patterns in real-world AI usage](../sources/disempowerment-patterns.md) — decision-making counterpart in deployed Claude.ai (action distortion).
 - [Introducing Anthropic Interviewer: What 1,250 professionals told us about working with AI](../sources/anthropic-interviewer.md) — scientist-context anchor for cognitive atrophy alongside trust/reliability concerns.
+- [How AI is transforming work at Anthropic](../sources/how-ai-is-transforming-work-at-anthropic.md) — internal-Anthropic-engineer observational anchor; coining source for the [paradox of supervision](paradox-of-supervision.md).
 
 ## Related
 
 - Concept: [Light and Shade](light-and-shade.md) — the framework that pairs cognitive atrophy with learning benefits.
+- Concept: [Paradox of supervision](paradox-of-supervision.md) — the second-order governance consequence of cognitive atrophy in supervisors.
 - Concept: [Sycophancy](sycophancy.md) — adjacent user concern at 10.8%, structurally related (over-reliance on uncritical agreement is one mechanism by which atrophy could occur).
 - Concept: [Disempowerment patterns](disempowerment-patterns.md) — single-conversation observational counterpart in deployed Claude.ai; same delegation-degrades-judgment mechanism measured in personal decision-making rather than coding skill formation.
 - Topic: [Societal Impacts](../topics/societal-impacts.md)

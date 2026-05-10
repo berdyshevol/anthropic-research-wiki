@@ -297,3 +297,12 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T08:16:45Z] step-3 | saved raw/2025-12-04-anthropic-interviewer.md
 [2026-05-10T08:23:39Z] step-4 | wrote source page; re-grounded entities/anthropic-interviewer.md on launch source; updated topics/societal-impacts.md, concepts/cognitive-atrophy.md, concepts/sycophancy.md, entities/claude.md, sources/81k-interviews.md, index.md, wiki log
 [2026-05-10T08:23:55Z] step-5 | tasks.md updated
+[2026-05-10T08:24:24Z] step-6 | committed 48eee10
+[2026-05-10T08:24:25Z] step-7 | done Introducing Anthropic Interviewer: What 1,250 professionals told us about working with AI
+
+[2026-05-10T08:25:10Z] step-0 | setup ok
+[2026-05-10T08:25:11Z] step-1 | picked 2025-12-02 How AI is transforming work at Anthropic
+[2026-05-10T08:25:12Z] step-2 | slug=how-ai-is-transforming-work-at-anthropic
+[2026-05-10T08:27:30Z] step-3 | saved raw/2025-12-02-how-ai-is-transforming-work-at-anthropic.md
+[2026-05-10T08:34:50Z] step-4 | wrote source page + concepts/paradox-of-supervision.md; updated topics/societal-impacts.md, concepts/cognitive-atrophy.md, concepts/long-running-agents.md, entities/claude.md, sources/measuring-agent-autonomy.md, sources/ai-assistance-coding-skills.md, sources/anthropic-interviewer.md, index.md, wiki log
+[2026-05-10T08:35:00Z] step-5 | tasks.md updated
