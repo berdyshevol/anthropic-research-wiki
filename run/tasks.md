@@ -126,7 +126,7 @@ The agent (see [process_link.md](process_link.md)) picks the topmost `[ ]` entry
 - [x] 2023-05-04 | Interpretability | Distributed Representations: Composition & Superposition | https://www.anthropic.com/research/distributed-representations-composition-superposition
 - [x] 2023-03-16 | Interpretability | Privileged Bases in the Transformer Residual Stream | https://www.anthropic.com/research/privileged-bases-in-the-transformer-residual-stream
 - [x] 2023-02-15 | Societal Impacts | The Capacity for Moral Self-Correction in Large Language Models | https://www.anthropic.com/research/the-capacity-for-moral-self-correction-in-large-language-models
-- [ ] 2023-01-05 | Interpretability | Superposition, Memorization, and Double Descent | https://www.anthropic.com/research/superposition-memorization-and-double-descent
+- [x] 2023-01-05 | Interpretability | Superposition, Memorization, and Double Descent | https://www.anthropic.com/research/superposition-memorization-and-double-descent
 - [ ] 2022-12-19 | Alignment | Discovering Language Model Behaviors with Model-Written Evaluations | https://www.anthropic.com/research/discovering-language-model-behaviors-with-model-written-evaluations
 - [ ] 2022-12-15 | Alignment | Constitutional AI: Harmlessness from AI Feedback | https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback
 - [ ] 2022-11-04 | Alignment | Measuring Progress on Scalable Oversight for Large Language Models | https://www.anthropic.com/research/measuring-progress-on-scalable-oversight-for-large-language-models

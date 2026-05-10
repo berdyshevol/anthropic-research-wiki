@@ -947,3 +947,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T21:46:32Z] step-3 | saved raw/2023-02-15-the-capacity-for-moral-self-correction-in-large-language-models.md
 [2026-05-10T21:55:51Z] step-4 | wrote source page + 2 concept pages; updated topics/societal-impacts.md, topics/interpretability.md, sources/privileged-bases-in-the-transformer-residual-stream.md, sources/towards-measuring-the-representation-of-subjective-global-opinions-in-language-models.md, index.md, wiki log
 [2026-05-10T21:56:03Z] step-5 | tasks.md updated
+[2026-05-10T21:56:15Z] step-6 | committed 79937c4
+[2026-05-10T21:56:15Z] step-7 | done The Capacity for Moral Self-Correction in Large Language Models
+[2026-05-10T21:56:57Z] step-0 | setup ok
+[2026-05-10T21:56:57Z] step-1 | picked 2023-01-05 Superposition, Memorization, and Double Descent
+[2026-05-10T21:56:57Z] step-2 | slug=superposition-memorization-and-double-descent
+[2026-05-10T21:58:07Z] step-3 | saved raw/2023-01-05-superposition-memorization-and-double-descent.md
+[2026-05-10T22:07:36Z] step-4 | wrote source page + 2 concept pages (superposition, double-descent); updated topics/interpretability.md, sources/privileged-bases-in-the-transformer-residual-stream.md, sources/the-capacity-for-moral-self-correction-in-large-language-models.md, index.md, wiki log
+[2026-05-10T22:07:46Z] step-5 | tasks.md updated
