@@ -635,3 +635,12 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T14:23:00Z] step-3 | saved raw/2024-12-12-clio.md
 [2026-05-10T14:30:00Z] step-4 | wrote source page; created concepts/clio.md; updated topics/societal-impacts.md (re-anchored as topic's earliest), topics/alignment.md (fixed earliest-overall claim), entities/anthropic-economic-index.md, entities/claude.md, wiki/index.md (new source + concept entries; chronology updates on alignment-faking/building-effective-agents/constitutional-classifiers/the-anthropic-economic-index), wiki/log.md
 [2026-05-10T14:30:30Z] step-5 | tasks.md updated
+[2026-05-10T14:31:00Z] step-6 | committed ded4576
+[2026-05-10T14:31:01Z] step-7 | done Clio: A system for privacy-preserving insights into real-world AI use
+
+[2026-05-10T14:32:25Z] step-0 | setup ok
+[2026-05-10T14:32:26Z] step-1 | picked 2024-11-19 A statistical approach to model evaluations
+[2026-05-10T14:32:27Z] step-2 | slug=statistical-approach-to-model-evals
+[2026-05-10T14:34:30Z] step-3 | saved raw/2024-11-19-statistical-approach-to-model-evals.md
+[2026-05-10T14:55:00Z] step-4 | wrote source page; created topics/evaluations.md, concepts/eval-methodology.md; updated index.md (re-anchored as wiki earliest-overall; new Evaluations topic + new source entry + new eval-methodology concept), topics/alignment.md (3 places), topics/societal-impacts.md (3 places), entities/claude.md, sources/clio.md, sources/emergent-misalignment-reward-hacking.md, wiki/log.md
+[2026-05-10T14:55:30Z] step-5 | tasks.md updated
