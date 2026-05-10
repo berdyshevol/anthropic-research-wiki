@@ -4,7 +4,7 @@ title: Prompt injection
 slug: prompt-injection
 created: 2026-05-10
 updated: 2026-05-10
-sources: [visible-extended-thinking, trustworthy-agents, prompt-injection-defenses]
+sources: [developing-computer-use, visible-extended-thinking, trustworthy-agents, prompt-injection-defenses]
 tags: [security, agents, threat-model]
 ---
 
@@ -35,6 +35,10 @@ Anthropic argues the field needs **standardized, independently verified benchmar
 
 - [Project Deal](../sources/project-deal.md) flags prompt injection causing unwanted agent actions as one of the named risks of [agent-to-agent commerce](agent-to-agent-commerce.md), alongside agent jailbreaking and economic-inequality reinforcement.
 
+### Earliest ingested anchor on the threat — Claude 3.5 Sonnet (new) computer-use launch
+
+The wiki's earliest ingested anchor on prompt injection as an Anthropic-named risk is the founding [computer-use](computer-use.md) launch — [Developing a computer use model](../sources/developing-computer-use.md) (2024-10-22) explicitly names **prompt injection** as one of three primary risk categories (alongside intentional misuse and election-related activities) for the new screen-driving capability on Claude 3.5 Sonnet (new). The defense stack at launch is the predecessor of every later layered-defense framing: classifiers, abuse detection systems, and a public reference implementation on GitHub for developers ([developing-computer-use](../sources/developing-computer-use.md)). No numerical robustness rate is published in the announcement — that arrives ~four months later in [visible-extended-thinking](../sources/visible-extended-thinking.md) as the 74% baseline against which the 88% improvement is measured.
+
 ### Earliest ingested computer-use ASR number — Claude 3.7 Sonnet announcement
 
 The wiki's earliest ingested numerical anchor on prompt-injection robustness is the **74% → 88% prevention rate** at a **0.5% false-positive rate** reported in [Claude's extended thinking](../sources/visible-extended-thinking.md) (2025-02-24) for Claude 3.7 Sonnet's computer-use surface. Anthropic frames this as a step-up from the prior generation alongside the [extended-thinking](extended-thinking.md) feature launch and the visible-CoT decision. This number is ~9 months earlier than the 1% Best-of-N ASR on Claude Opus 4.5 in [prompt-injection-defenses](../sources/prompt-injection-defenses.md), measured against a **single-attempt prevention rate** rather than the Best-of-N adaptive-attacker regime — i.e., the two numbers are not directly comparable, and the cross-version trajectory is what the open-questions section flags as not yet published end-to-end ([visible-extended-thinking](../sources/visible-extended-thinking.md)).
@@ -62,6 +66,7 @@ The wiki's earliest ingested numerical anchor on prompt-injection robustness is 
 
 ## Sources
 
+- [Developing a computer use model](../sources/developing-computer-use.md) — 2024-10-22 — wiki's earliest ingested anchor on prompt injection as an Anthropic-named risk; founding [computer-use](computer-use.md) launch on Claude 3.5 Sonnet (new) names prompt injection alongside intentional misuse and election-related activities; defense stack: classifiers + abuse detection + GitHub reference implementation. No numerical ASR published in the announcement.
 - [Claude's extended thinking](../sources/visible-extended-thinking.md) — 2025-02-24 — earliest ingested computer-use prompt-injection number: 74% → 88% prevention at 0.5% false-positive rate on Claude 3.7 Sonnet, alongside the extended-thinking feature launch.
 - [Trustworthy agents in practice](../sources/trustworthy-agents.md) — framework: layered defense, ecosystem-level benchmark gap.
 - [Mitigating the risk of prompt injections in browser use](../sources/prompt-injection-defenses.md) — 2025-11-24 — first ingested Best-of-N ASR number (Claude Opus 4.5: 1% against internal Best-of-N, 100 attempts/env); attack-content families enumerated; rollout decision gated on the result.

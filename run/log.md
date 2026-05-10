@@ -660,3 +660,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T14:53:30Z] step-3 | saved raw/2024-10-25-evaluating-feature-steering.md
 [2026-05-10T15:06:20Z] step-4 | wrote source page + 2 concept pages; updated topics/societal-impacts.md, topics/interpretability.md, concepts/persona-vectors.md, entities/claude.md, index.md, wiki log
 [2026-05-10T15:06:35Z] step-5 | tasks.md updated
+[2026-05-10T15:06:50Z] step-6 | committed 23b1062
+[2026-05-10T15:06:51Z] step-7 | done Evaluating feature steering: A case study in mitigating social biases
+[2026-05-10T15:07:40Z] step-0 | setup ok
+[2026-05-10T15:07:41Z] step-1 | picked 2024-10-22 Developing a computer use model
+[2026-05-10T15:07:42Z] step-2 | slug=developing-computer-use
+[2026-05-10T15:08:30Z] step-3 | saved raw/2024-10-22-developing-computer-use.md
+[2026-05-10T15:25:00Z] step-4 | wrote source page + new concept (computer-use); updated topics/product.md, concepts/prompt-injection.md, concepts/agents.md, entities/claude.md, sources/evaluating-feature-steering.md, index.md, wiki log
+[2026-05-10T15:25:10Z] step-5 | tasks.md updated
