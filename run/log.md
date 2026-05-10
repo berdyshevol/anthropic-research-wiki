@@ -907,3 +907,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T20:57:30Z] step-3 | saved raw/2023-06-29-towards-measuring-the-representation-of-subjective-global-opinions-in-language-models.md
 [2026-05-10T20:59:00Z] step-4 | wrote source page + concept page; updated topics/societal-impacts.md, concepts/discrimination-eval.md, concepts/constitutional-ai.md, index.md, wiki log
 [2026-05-10T20:59:10Z] step-5 | tasks.md updated
+[2026-05-10T20:59:30Z] step-6 | committed cf758f5
+[2026-05-10T20:59:31Z] step-7 | done Towards Measuring the Representation of Subjective Global Opinions in Language Models
+[2026-05-10T21:06:41Z] step-0 | setup ok
+[2026-05-10T21:06:42Z] step-1 | picked 2023-05-24 Circuits Updates — May 2023
+[2026-05-10T21:06:43Z] step-2 | slug=circuits-updates-may-2023
+[2026-05-10T21:14:00Z] step-3 | saved raw/2023-05-24-circuits-updates-may-2023.md
+[2026-05-10T21:34:00Z] step-4 | wrote source page (circuits-updates-may-2023, new wiki-overall and Interpretability-topic chronological floor; predates prior overall floor towards-measuring-global-opinions 2023-06-29 by 36 days and prior Interpretability-topic co-earliest pair both 2023-10-05 by ~4.4 months; substantively the new earliest SAE-line floor and the new earliest in-prose LRH anchor); updated concepts/sparse-autoencoders.md (new SAE-line floor with Approach-2-declaration + simplest-factorization + SAE-vs-DL-tradeoff + weight-superposition + attention-head-superposition + feature-manifold synthesis), concepts/linear-representation-hypothesis.md (new earliest in-prose LRH anchor with Li/Nanda Othello Popperian validation + Turner et al activation-addition external articulation), topics/interpretability.md (new top earliest-anchor paragraph + new top Sources-contributing entry + LRH Related concepts updated; demoted influence-functions from wiki-earliest-overall to second-earliest), index.md (Interpretability topic blurb re-anchored + 2023-06-29 source-list entry demoted from earliest-overall to Societal-Impacts-topic-only + new circuits-updates-may-2023 source-list entry at floor with full synthesis), wiki/log.md
+[2026-05-10T21:34:30Z] step-5 | tasks.md updated
