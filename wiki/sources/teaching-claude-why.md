@@ -59,5 +59,6 @@ Training approaches tested against agentic-misalignment honeypot evaluations:
 - Cites prior 2025 research that originally identified [agentic misalignment](../concepts/agentic-misalignment.md) as a case study.
 - References the Claude 4 system card.
 - References the "auditing game" paper on persona effects.
-- References research on "persona selection models."
+- References research on "persona selection models." Now ingested as [The persona selection model](persona-selection-model.md).
+- **The "constitutional document training" referenced here is operationalizing [Claude's Constitution](../concepts/claude-constitution.md)**, the foundational values document republished 2026-01-22 under Creative Commons CC0 1.0 in [Claude's new constitution](claude-new-constitution.md). The constitution's headline shift toward *explaining why* rather than listing principles is consistent with this paper's "reasoning beats demonstrations" finding.
 - Sits inside the broader [Alignment](../topics/alignment.md) topic.

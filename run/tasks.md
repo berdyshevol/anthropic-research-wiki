@@ -42,7 +42,7 @@ The agent (see [process_link.md](process_link.md)) picks the topmost `[ ]` entry
 - [x] 2026-02-16 | Economic Research | India Country Brief: The Anthropic Economic Index | https://www.anthropic.com/research/india-brief-economic-index
 - [x] 2026-01-29 | Alignment | How AI assistance impacts the formation of coding skills | https://www.anthropic.com/research/AI-assistance-coding-skills
 - [x] 2026-01-28 | Alignment | Disempowerment patterns in real-world AI usage | https://www.anthropic.com/research/disempowerment-patterns
-- [ ] 2026-01-22 | Announcements | Claude's new constitution | https://www.anthropic.com/news/claude-new-constitution
+- [x] 2026-01-22 | Announcements | Claude's new constitution | https://www.anthropic.com/news/claude-new-constitution
 - [ ] 2026-01-19 | Interpretability | The assistant axis: situating and stabilizing the character of large language models | https://www.anthropic.com/research/assistant-axis
 - [ ] 2026-01-15 | Economic Research | Anthropic Economic Index: New building blocks for understanding AI use | https://www.anthropic.com/research/anthropic-economic-index-january-2026-report
 - [ ] 2026-01-15 | Economic Research | Anthropic Economic Index report: Economic primitives | https://www.anthropic.com/research/economic-index-primitives

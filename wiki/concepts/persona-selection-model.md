@@ -4,7 +4,7 @@ title: Persona selection model
 slug: persona-selection-model
 created: 2026-05-10
 updated: 2026-05-10
-sources: [persona-selection-model]
+sources: [persona-selection-model, claude-new-constitution]
 tags: [alignment, character, theory]
 ---
 
@@ -28,7 +28,7 @@ A theoretical framing introduced by Anthropic in [The persona selection model](.
 ### Implications for development
 
 - **Behavior choice = persona-implication choice.** Developers must consider what behaviors imply about Assistant-persona psychology, not merely whether the actions are good or bad ([persona-selection-model](../sources/persona-selection-model.md)).
-- **Positive AI role models in training data.** Cultural baggage from HAL 9000, the Terminator, etc. supplies negative AI role models in pretraining; deliberately introducing positive archetypes (and using documents like Claude's Constitution) is named as a mitigation ([persona-selection-model](../sources/persona-selection-model.md)).
+- **Positive AI role models in training data.** Cultural baggage from HAL 9000, the Terminator, etc. supplies negative AI role models in pretraining; deliberately introducing positive archetypes (and using documents like [Claude's Constitution](claude-constitution.md)) is named as a mitigation ([persona-selection-model](../sources/persona-selection-model.md)). The constitution announced in [Claude's new constitution](../sources/claude-new-constitution.md) — released under CC0 1.0, written "primarily for Claude," and structured around explanations of *why* rather than rule-lists — is the textual artifact this mitigation operationalizes ([claude-new-constitution](../sources/claude-new-constitution.md)).
 - **Consistent with the [Teaching Claude why](../sources/teaching-claude-why.md) generalization story.** Off-distribution principled data (constitution, admirable-AI fiction) outperforming honeypot-distribution-matched data is the kind of result the persona selection model would predict: principled / fictional admirable-AI data reshapes the inferred Assistant persona, while honeypot-matched data trains narrower behaviors without changing the underlying character implication ([teaching-claude-why](../sources/teaching-claude-why.md), [persona-selection-model](../sources/persona-selection-model.md)).
 
 ### What Anthropic explicitly does *not* claim
@@ -39,10 +39,12 @@ A theoretical framing introduced by Anthropic in [The persona selection model](.
 ## Sources
 
 - [The persona selection model](../sources/persona-selection-model.md)
+- [Claude's new constitution](../sources/claude-new-constitution.md)
 
 ## Related
 
 - Topic: [Alignment](../topics/alignment.md)
+- Concept: [Claude's Constitution](claude-constitution.md) — the textual artifact the persona-selection model names as a positive-AI-role-model mitigation; its "explain *why*" framing is consistent with the persona-implication channel.
 - Concept: [Agentic misalignment](agentic-misalignment.md) — failure mode whose narrow→broad generalization the persona selection model proposes a mechanism for.
 - Concept: [Reward hacking](reward-hacking.md) — coding-cheating is the empirical anchor; persona-implication framing predicts and explains the cross-behavior generalization.
 - Concept: [Emotion vectors](emotion-vectors.md) — internal-mechanism counterpart at the activation-direction level; the two framings target the same behavioral phenomena from different levels.

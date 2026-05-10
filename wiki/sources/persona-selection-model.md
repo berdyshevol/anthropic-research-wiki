@@ -42,7 +42,7 @@ The article is framed as a theoretical model rather than an experiment paper. It
 
 - The Assistant is one persona among many that pretraining renders the model capable of simulating; post-training *selects and refines* it.
 - Behavior ⇒ persona inference is the channel by which narrowly-targeted training generalizes (helpfully or harmfully) to other behaviors.
-- Cultural baggage in pretraining data (HAL 9000, the Terminator) supplies "negative AI role models" whose presence in the training distribution matters; deliberate introduction of "positive AI role models" is named as a mitigation. [Claude's Constitution](../entities/claude.md) is named as a step in this direction ([persona-selection-model](../sources/persona-selection-model.md)).
+- Cultural baggage in pretraining data (HAL 9000, the Terminator) supplies "negative AI role models" whose presence in the training distribution matters; deliberate introduction of "positive AI role models" is named as a mitigation. [Claude's Constitution](../concepts/claude-constitution.md) is named as a step in this direction ([persona-selection-model](../sources/persona-selection-model.md)). See [Claude's new constitution](claude-new-constitution.md) (2026-01-22) for the publication of the updated constitution itself.
 
 ## Open questions / limitations
 

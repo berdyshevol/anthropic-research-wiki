@@ -226,3 +226,12 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T07:03:07Z] step-3 | saved raw/2026-01-28-disempowerment-patterns.md
 [2026-05-10T07:09:10Z] step-4 | wrote source page + concepts/disempowerment-patterns.md; updated topics/alignment.md, concepts/sycophancy.md, concepts/cognitive-atrophy.md, concepts/light-and-shade.md, index.md, wiki log
 [2026-05-10T07:09:16Z] step-5 | tasks.md updated
+[2026-05-10T07:09:22Z] step-6 | committed c17478c
+[2026-05-10T07:09:22Z] step-7 | done Disempowerment patterns in real-world AI usage
+
+[2026-05-10T07:09:51Z] step-0 | setup ok
+[2026-05-10T07:09:52Z] step-1 | picked 2026-01-22 Claude's new constitution
+[2026-05-10T07:09:53Z] step-2 | slug=claude-new-constitution
+[2026-05-10T07:11:30Z] step-3 | saved raw/2026-01-22-claude-new-constitution.md
+[2026-05-10T07:17:04Z] step-4 | wrote source page + concepts/claude-constitution.md; updated topics/alignment.md, entities/claude.md, concepts/agentic-misalignment.md, concepts/persona-selection-model.md, sources/teaching-claude-why.md, sources/persona-selection-model.md, index.md, wiki log
+[2026-05-10T07:17:17Z] step-5 | tasks.md updated

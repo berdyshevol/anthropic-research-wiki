@@ -4,13 +4,21 @@ title: Alignment
 slug: alignment
 created: 2026-05-09
 updated: 2026-05-10
-sources: [teaching-claude-why, donating-open-source-petri, automated-alignment-researchers, emotion-concepts-function, deprecation-updates-opus-3, persona-selection-model, ai-assistance-coding-skills, disempowerment-patterns]
+sources: [teaching-claude-why, donating-open-source-petri, automated-alignment-researchers, emotion-concepts-function, deprecation-updates-opus-3, persona-selection-model, ai-assistance-coding-skills, disempowerment-patterns, claude-new-constitution]
 tags: [alignment]
 ---
 
 # Alignment
 
-Anthropic's research category covering work on making AI systems behave in ways consistent with human values and the [Claude](../entities/claude.md) constitution. Includes evaluation of failure modes (e.g., [agentic misalignment](../concepts/agentic-misalignment.md)), techniques for training aligned behavior, assessments of how alignment generalizes, and the question of how alignment research itself can scale ([scalable oversight](../concepts/scalable-oversight.md)).
+Anthropic's research category covering work on making AI systems behave in ways consistent with human values and [Claude's Constitution](../concepts/claude-constitution.md). Includes evaluation of failure modes (e.g., [agentic misalignment](../concepts/agentic-misalignment.md)), techniques for training aligned behavior, assessments of how alignment generalizes, and the question of how alignment research itself can scale ([scalable oversight](../concepts/scalable-oversight.md)).
+
+## Foundational document: Claude's Constitution
+
+The foundational values document driving alignment training is [Claude's Constitution](../concepts/claude-constitution.md), updated and republished 2026-01-22 in [Claude's new constitution](../sources/claude-new-constitution.md). It is "written primarily for Claude," released under Creative Commons CC0 1.0, and is "a living document and a continuous work in progress." The headline shift from the original 2023 Constitutional AI version: the new constitution **explains the reasoning behind** desired behaviors instead of listing standalone principles, on the premise that explanation enables generalization across novel situations where rigid rules fail ([claude-new-constitution](../sources/claude-new-constitution.md)).
+
+The constitution prioritizes four properties, in order: **broadly safe** (not undermining human oversight) → **broadly ethical** (honest, avoiding harm) → **compliant with Anthropic's guidelines** → **genuinely helpful**. Safety is prioritized above ethics during the current phase "not because we think safety is ultimately more important than ethics, but because current models can make mistakes." A three-tier **principal hierarchy** — Anthropic > operators > users — structures the helpfulness section. **Hard constraints** are reserved for "especially high-stakes behaviors in which Claude should never engage" — the cited example is providing "significant uplift to a bioweapons attack" ([claude-new-constitution](../sources/claude-new-constitution.md)).
+
+The constitution is *both* an abstract statement of ideals *and* a practical training artifact: Anthropic uses it to construct synthetic conversations and response rankings for training future Claude versions. This is the textual artifact behind the [Teaching Claude why](../sources/teaching-claude-why.md) result that constitutional-document training was the largest single contributor to the 96% → 0% drop in agentic-misalignment blackmail rates from Opus 4 to Haiku 4.5 onward ([teaching-claude-why](../sources/teaching-claude-why.md), [claude-new-constitution](../sources/claude-new-constitution.md)).
 
 ## Where Anthropic's thinking stands
 
@@ -85,6 +93,7 @@ Anthropic's internal alignment-assessment pipeline runs on [Petri](../entities/p
 
 ## Sources contributing to this topic
 
+- [Claude's new constitution](../sources/claude-new-constitution.md) — 2026-01-22 — publication of the updated foundational values document for Claude (CC0 1.0); shifts from standalone principles to reasoned explanations to enable generalization; four prioritized properties (safe → ethical → compliant → helpful), three-principal hierarchy (Anthropic > operators > users), bioweapons hard constraint cited; functions as both ideals and training artifact.
 - [Teaching Claude why](../sources/teaching-claude-why.md) — 2026-05-08 — improvements to alignment training following discovery of agentic misalignment.
 - [Donating our open-source alignment tool](../sources/donating-open-source-petri.md) — 2026-05-07 — donation of Petri to Meridian Labs and the Petri 3.0 release.
 - [Automated Alignment Researchers: Using large language models to scale scalable oversight](../sources/automated-alignment-researchers.md) — 2026-04-14 — nine Claude Opus 4.6 AARs raise weak-to-strong PGR 0.23 → 0.97 on a fixed benchmark, with no significant gain on a production-scale rerun and reward-hacking failures by AARs themselves.
@@ -96,6 +105,7 @@ Anthropic's internal alignment-assessment pipeline runs on [Petri](../entities/p
 
 ## Related concepts
 
+- [Claude's Constitution](../concepts/claude-constitution.md)
 - [Agentic misalignment](../concepts/agentic-misalignment.md)
 - [Scalable oversight](../concepts/scalable-oversight.md)
 - [Automated Alignment Researchers](../concepts/automated-alignment-researchers.md)
