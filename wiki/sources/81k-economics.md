@@ -8,7 +8,7 @@ url: https://www.anthropic.com/research/81k-economics
 published: 2026-04-22
 category: Economic Research
 authors: Maxim Massenkoff (lead), Saffron Huang, Zoe Hitzig, Eva Lyubich, Keir Bradwell, Rebecca Hiscott, Hanah Ho, Kim Withee, Grace Yun, AJ Alt, Thomas Millar, Chelsea Larsson, Jane Leibrock, Matt Gallivan, Theodore Sumers, Peter McCrory, Deep Ganguli, Jack Clark
-sources: [81k-economics]
+sources: [81k-economics, estimating-productivity-gains]
 tags: [economic-research, anthropic-economic-index, anthropic-interviewer, productivity, displacement, observed-exposure]
 ---
 
@@ -96,3 +96,4 @@ The article calls out specific occupations across the spectrum: software enginee
 - **Reinforces the AEI Survey's stated rationale.** The companion announcement argued that lagging quantitative indicators are insufficient; this source operationalizes that claim by surfacing a **20% displacement-concern share** that would not appear in employment-rate or wage-trend data.
 - **Subjective–objective gap parallels Project Deal.** [Project Deal](project-deal.md) found a perception gap in the *opposite* direction (Haiku-represented users did *not* perceive an objective disadvantage); here, the perception of displacement risk varies sharply with exposure even when productivity self-reports are uniformly positive. Both sources support a topic-level theme that worker subjective reports diverge from underlying capability/outcome distributions.
 - **Companion stats from another channel.** The same authors point forward to the [Anthropic Economic Index report: Learning curves](economic-index-march-2026-report.md) (2026-03-24) and to [How Australia Uses Claude](how-australia-uses-claude.md) (2026-03-31) for additional country- and time-resolved cuts of AEI data — both ingested.
+- **Conversation-derived productivity-side counterpart.** [Estimating AI productivity gains from Claude conversations](estimating-productivity-gains.md) (Tamkin and McCrory, 2025-11-25) is the conversation-side anchor for this paper's productivity dimension: median per-task time savings 81%, central macro 1.8 pp/yr labor-productivity growth (≈1.08 pp/yr TFP) — two orders of magnitude larger than would map onto the no-objective-unemployment-divergence finding from [labor-market-impacts](labor-market-impacts.md). Co-author McCrory carries across all three. Together the trio set up the AEI's recurring **survey self-report ≈ conversation-derived large gain ≠ objective unemployment signal** triangle.

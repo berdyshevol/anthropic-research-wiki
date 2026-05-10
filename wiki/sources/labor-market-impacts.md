@@ -8,7 +8,7 @@ url: https://www.anthropic.com/research/labor-market-impacts
 published: 2026-03-05
 category: Economic Research
 authors: Maxim Massenkoff, Peter McCrory
-sources: [labor-market-impacts]
+sources: [labor-market-impacts, estimating-productivity-gains]
 tags: [economic-research, anthropic-economic-index, observed-exposure, labor-market]
 ---
 
@@ -94,4 +94,5 @@ Difference-in-differences on Current Population Survey microdata, 2016–2026. C
 - **Uses Anthropic Economic Index data.** The Claude.ai task-usage component is drawn from the same conversation-derived measurement stream described in [How Australia Uses Claude](how-australia-uses-claude.md) and [Anthropic Economic Index report: Learning curves](economic-index-march-2026-report.md) — the underlying data plumbing is shared, but this paper's contribution is the *occupational projection layer* on top of it.
 - **Subjective vs. objective gap.** [81k-economics](81k-economics.md) reports ~20% of survey respondents express displacement *concern*, with concern rising sharply with exposure (~3× top vs. bottom quartile). The labor-market-impacts paper finds **no objective unemployment divergence** over the same window — a head-line subjective/objective gap that future AEI work will need to reconcile (and that this paper itself flags as the right reading: subjective concern can lead, lag, or diverge from objective outcomes).
 - **Methodological lineage.** Cites the offshorability literature (Blinder 2009), industrial-robot adoption studies (Graetz & Michaels 2018; Acemoglu & Restrepo 2020), and the China trade shock framework (Autor et al. 2013) — positions itself as the AI-era counterpart with the methodological twist of bringing actual usage data into the exposure measure.
+- **Same-author conversation-derived predecessor.** [Estimating AI productivity gains from Claude conversations](estimating-productivity-gains.md) (Tamkin and McCrory, 2025-11-25) is co-author McCrory's earlier conversation-derived macro work on the same Claude.ai data plumbing: per-task time-savings estimates aggregated under Hulten's theorem to a central case of **1.8 pp/yr labor-productivity growth** (≈1.08 pp/yr TFP), software developers contributing 19% of the total. The two papers share the Claude.ai-usage × O*NET coupling but answer complementary questions: the predecessor estimates *how productive AI is on the work it does*; this paper estimates *how those gains map onto unemployment risk*. The conversation-derived 81% per-task time-savings median sits in apparent tension with the no-detectable-unemployment-divergence CPS finding and is part of the AEI's recurring subjective-and-conversation-side-vs.-objective gap.
 - **Relevant pillar at TAI.** Sits squarely within The Anthropic Institute's **Economic Diffusion** pillar ([anthropic-institute-agenda](anthropic-institute-agenda.md)).

@@ -306,3 +306,12 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T08:27:30Z] step-3 | saved raw/2025-12-02-how-ai-is-transforming-work-at-anthropic.md
 [2026-05-10T08:34:50Z] step-4 | wrote source page + concepts/paradox-of-supervision.md; updated topics/societal-impacts.md, concepts/cognitive-atrophy.md, concepts/long-running-agents.md, entities/claude.md, sources/measuring-agent-autonomy.md, sources/ai-assistance-coding-skills.md, sources/anthropic-interviewer.md, index.md, wiki log
 [2026-05-10T08:35:00Z] step-5 | tasks.md updated
+[2026-05-10T08:35:30Z] step-6 | committed dbbd376
+[2026-05-10T08:35:31Z] step-7 | done How AI is transforming work at Anthropic
+
+[2026-05-10T08:36:18Z] step-0 | setup ok
+[2026-05-10T08:36:19Z] step-1 | picked 2025-11-25 Estimating AI productivity gains from Claude conversations
+[2026-05-10T08:36:20Z] step-2 | slug=estimating-productivity-gains
+[2026-05-10T08:38:00Z] step-3 | saved raw/2025-11-25-estimating-productivity-gains.md
+[2026-05-10T08:50:00Z] step-4 | wrote source page; updated topics/economic-research.md, entities/anthropic-economic-index.md, entities/claude.md, concepts/observed-exposure.md, sources/labor-market-impacts.md, sources/anthropic-economic-index-january-2026-report.md, sources/81k-economics.md, index.md, wiki log
+[2026-05-10T08:50:30Z] step-5 | tasks.md updated

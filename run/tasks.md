@@ -51,7 +51,7 @@ The agent (see [process_link.md](process_link.md)) picks the topmost `[ ]` entry
 - [x] 2025-12-18 | Policy | Project Vend: Phase two | https://www.anthropic.com/research/project-vend-2
 - [x] 2025-12-04 | Societal Impacts | Introducing Anthropic Interviewer: What 1,250 professionals told us about working with AI | https://www.anthropic.com/research/anthropic-interviewer
 - [x] 2025-12-02 | Societal Impacts | How AI is transforming work at Anthropic | https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic
-- [ ] 2025-11-25 | Economic Research | Estimating AI productivity gains from Claude conversations | https://www.anthropic.com/research/estimating-productivity-gains
+- [x] 2025-11-25 | Economic Research | Estimating AI productivity gains from Claude conversations | https://www.anthropic.com/research/estimating-productivity-gains
 - [ ] 2025-11-24 | Product | Mitigating the risk of prompt injections in browser use | https://www.anthropic.com/research/prompt-injection-defenses
 - [ ] 2025-11-21 | Alignment | From shortcuts to sabotage: natural emergent misalignment from reward hacking | https://www.anthropic.com/research/emergent-misalignment-reward-hacking
 - [ ] 2025-11-12 | Policy | Project Fetch: Can Claude train a robot dog? | https://www.anthropic.com/research/project-fetch-robot-dog
