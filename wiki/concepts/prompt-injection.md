@@ -4,7 +4,7 @@ title: Prompt injection
 slug: prompt-injection
 created: 2026-05-10
 updated: 2026-05-10
-sources: [trustworthy-agents, prompt-injection-defenses]
+sources: [visible-extended-thinking, trustworthy-agents, prompt-injection-defenses]
 tags: [security, agents, threat-model]
 ---
 
@@ -35,6 +35,10 @@ Anthropic argues the field needs **standardized, independently verified benchmar
 
 - [Project Deal](../sources/project-deal.md) flags prompt injection causing unwanted agent actions as one of the named risks of [agent-to-agent commerce](agent-to-agent-commerce.md), alongside agent jailbreaking and economic-inequality reinforcement.
 
+### Earliest ingested computer-use ASR number — Claude 3.7 Sonnet announcement
+
+The wiki's earliest ingested numerical anchor on prompt-injection robustness is the **74% → 88% prevention rate** at a **0.5% false-positive rate** reported in [Claude's extended thinking](../sources/visible-extended-thinking.md) (2025-02-24) for Claude 3.7 Sonnet's computer-use surface. Anthropic frames this as a step-up from the prior generation alongside the [extended-thinking](extended-thinking.md) feature launch and the visible-CoT decision. This number is ~9 months earlier than the 1% Best-of-N ASR on Claude Opus 4.5 in [prompt-injection-defenses](../sources/prompt-injection-defenses.md), measured against a **single-attempt prevention rate** rather than the Best-of-N adaptive-attacker regime — i.e., the two numbers are not directly comparable, and the cross-version trajectory is what the open-questions section flags as not yet published end-to-end ([visible-extended-thinking](../sources/visible-extended-thinking.md)).
+
 ### First ingested empirical robustness number — browser-use surface
 
 [Mitigating the risk of prompt injections in browser use](../sources/prompt-injection-defenses.md) (2025-11-24) is the first ingested source to publish a concrete attack-success-rate (ASR) number for prompt injection on Anthropic's frontier model:
@@ -58,8 +62,9 @@ Anthropic argues the field needs **standardized, independently verified benchmar
 
 ## Sources
 
+- [Claude's extended thinking](../sources/visible-extended-thinking.md) — 2025-02-24 — earliest ingested computer-use prompt-injection number: 74% → 88% prevention at 0.5% false-positive rate on Claude 3.7 Sonnet, alongside the extended-thinking feature launch.
 - [Trustworthy agents in practice](../sources/trustworthy-agents.md) — framework: layered defense, ecosystem-level benchmark gap.
-- [Mitigating the risk of prompt injections in browser use](../sources/prompt-injection-defenses.md) — 2025-11-24 — first ingested ASR number (Claude Opus 4.5: 1% against internal Best-of-N, 100 attempts/env); attack-content families enumerated; rollout decision gated on the result.
+- [Mitigating the risk of prompt injections in browser use](../sources/prompt-injection-defenses.md) — 2025-11-24 — first ingested Best-of-N ASR number (Claude Opus 4.5: 1% against internal Best-of-N, 100 attempts/env); attack-content families enumerated; rollout decision gated on the result.
 
 ## Related
 

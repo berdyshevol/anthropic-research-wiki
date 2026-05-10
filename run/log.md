@@ -573,3 +573,12 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T13:05:30Z] step-3 | saved raw/2025-02-25-forecasting-rare-behaviors.md
 [2026-05-10T13:18:00Z] step-4 | wrote source page + concepts/rare-behavior-forecasting.md; updated topics/alignment.md, concepts/agentic-misalignment.md, entities/claude.md, index.md, wiki log
 [2026-05-10T13:18:30Z] step-5 | tasks.md updated
+[2026-05-10T13:19:30Z] step-6 | committed 37bab08
+[2026-05-10T13:19:31Z] step-7 | done Forecasting rare language model behaviors
+
+[2026-05-10T13:20:00Z] step-0 | setup ok
+[2026-05-10T13:20:01Z] step-1 | picked 2025-02-24 Claude's extended thinking
+[2026-05-10T13:20:02Z] step-2 | slug=visible-extended-thinking
+[2026-05-10T13:22:00Z] step-3 | saved raw/2025-02-24-visible-extended-thinking.md
+[2026-05-10T13:38:00Z] step-4 | wrote source page + concepts/extended-thinking.md; updated topics/alignment.md, topics/interpretability.md, concepts/chain-of-thought-faithfulness.md, concepts/prompt-injection.md, entities/claude.md, sources/reasoning-models-dont-say-think.md, index.md, wiki log
+[2026-05-10T13:38:30Z] step-5 | tasks.md updated
