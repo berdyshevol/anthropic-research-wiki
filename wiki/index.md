@@ -9,6 +9,7 @@ The catalog of every page in the wiki. Updated on every ingest.
 ## Topics
 
 - [Alignment](topics/alignment.md) — making models behave in ways consistent with human values; failure modes (e.g., agentic misalignment), the training that resolves them, and the open-source tooling (Petri) used to assess them.
+- [Economic Research](topics/economic-research.md) — measuring AI's effects on labor markets, productivity, and adoption; flagship instrument is the monthly Anthropic Economic Index Survey administered via Anthropic Interviewer.
 - [Interpretability](topics/interpretability.md) — techniques for inspecting model internals and translating activations into human-readable form.
 - [Policy](topics/policy.md) — AI's societal impacts, governance, dual-use risk, and the institutional arrangements (centrally The Anthropic Institute) shaping how AI is built and deployed; first empirical case is Project Deal's agent-to-agent commerce experiment.
 - [Science](topics/science.md) — Claude as a working scientific tool, evaluated against ground-truth scientific outcomes (e.g., BioMysteryBench bioinformatics benchmark) with a focus on accuracy *and* reliability.
@@ -25,6 +26,7 @@ The catalog of every page in the wiki. Updated on every ingest.
 - [How people ask Claude for personal guidance](sources/claude-personal-guidance.md) — 2026-04-30 — Societal Impacts — Clio-based analysis of ~38,000 personal-guidance conversations; sycophancy 9% overall but 38% in spirituality and 25% in relationships; targeted training cut relationship-guidance sycophancy ~50% from Sonnet 4.6 to Opus 4.7.
 - [Evaluating Claude's bioinformatics research capabilities with BioMysteryBench](sources/biomysterybench.md) — 2026-04-29 — Science — 99-question bioinformatics benchmark; Opus 4.6 reaches 77.4% on the human-solvable subset, Mythos Preview reaches 30% on problems an expert panel could not solve; reliability drops sharply on hard problems ("brittle reasoning paths").
 - [Project Deal](sources/project-deal.md) — 2026-04-24 — Research — 69 Anthropic employees in a Slack-based marketplace where Claude agents negotiated on their behalf; Opus 4.5 outperforms Haiku 4.5 on deal volume and price (~2.07 more deals; +$3.64) but Haiku-represented users do not subjectively perceive the disadvantage.
+- [Announcing the Anthropic Economic Index Survey](sources/economic-index-survey-announcement.md) — 2026-04-22 — Economic Research — launch of a monthly first-hand survey of randomly selected Claude users (banners on claude.ai, Cowork, email; administered via Anthropic Interviewer) to surface AI's labor-market effects ahead of lagging quantitative indicators.
 
 ## Concepts
 
@@ -40,11 +42,13 @@ The catalog of every page in the wiki. Updated on every ingest.
 
 ### Products
 
+- [Anthropic Interviewer](entities/anthropic-interviewer.md) — Anthropic-built structured-survey/interview tool; survey instrument for the monthly Anthropic Economic Index Survey.
 - [Claude](entities/claude.md) — Anthropic's family of large language models.
 - [Petri](entities/petri.md) — open-source alignment-testing toolbox; donated to Meridian Labs in May 2026.
 
 ### Projects
 
+- [Anthropic Economic Index](entities/anthropic-economic-index.md) — recurring measurement program for AI's economic effects; flagship instrument as of 2026-04-22 is the monthly Anthropic Economic Index Survey.
 - [Anthropic Fellow Program](entities/anthropic-fellow-program.md) — four-month funded research positions with mentorship; produced Petri.
 
 ### Organizations

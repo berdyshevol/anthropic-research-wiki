@@ -4,7 +4,7 @@ title: The Anthropic Institute
 slug: the-anthropic-institute
 created: 2026-05-10
 updated: 2026-05-10
-sources: [anthropic-institute-agenda, project-deal]
+sources: [anthropic-institute-agenda, project-deal, economic-index-survey-announcement]
 tags: [organization, anthropic, policy, research-institute]
 ---
 
@@ -23,7 +23,7 @@ A research institute (abbreviated **TAI**) operating inside Anthropic, studying 
 
 Documented in [Focus areas for The Anthropic Institute](../sources/anthropic-institute-agenda.md):
 
-1. **Economic Diffusion** — AI adoption, firm-level effects, labor markets, sectoral modulation. Tool: Anthropic Economic Index Survey.
+1. **Economic Diffusion** — AI adoption, firm-level effects, labor markets, sectoral modulation. Tool: the [Anthropic Economic Index](anthropic-economic-index.md) Survey, a monthly first-hand survey of Claude users administered via [Anthropic Interviewer](anthropic-interviewer.md), launched 2026-04-22 ([economic-index-survey-announcement](../sources/economic-index-survey-announcement.md)).
 2. **Threats and Resilience** — dual-use risk, offense-defense balance, market-based pricing of AI risk, geopolitical crisis infrastructure.
 3. **AI Systems in the Wild** — group epistemology, critical thinking degradation, human-AI team management, system values, autonomous agent governance, agent-to-agent norms. The first ingested empirical instance of this pillar is [Project Deal](../sources/project-deal.md), an in-house [agent-to-agent commerce](../concepts/agent-to-agent-commerce.md) marketplace co-authored by Kevin K. Troy, Dylan Shields, Keir Bradwell, and Peter McCrory ([project-deal](../sources/project-deal.md)).
 4. **AI-Driven R&D** — governance of autonomous AI development, fire-drill scenarios, telemetry for AI R&D speed, "recursive self-improvement" intervention points, the "jagged frontier" problem.
@@ -34,7 +34,7 @@ The agenda is explicitly "living, rather than fixed" ([anthropic-institute-agend
 
 Named in the agenda as TAI-related ([anthropic-institute-agenda](../sources/anthropic-institute-agenda.md)):
 
-- **Anthropic Economic Index** — recurring measurement program for AI's economic effects.
+- **[Anthropic Economic Index](anthropic-economic-index.md)** — recurring measurement program for AI's economic effects; the monthly Anthropic Economic Index Survey is its flagship instrument as of 2026-04-22 ([economic-index-survey-announcement](../sources/economic-index-survey-announcement.md)).
 - **[Anthropic Fellow Program](anthropic-fellow-program.md)** — four-month funded research positions with mentorship.
 - **Frontier Red Team** — drives the threat-assessment research agenda.
 - **Project Glasswing** — cyber threat analysis initiative.
@@ -43,10 +43,14 @@ Named in the agenda as TAI-related ([anthropic-institute-agenda](../sources/anth
 
 - [Focus areas for The Anthropic Institute](../sources/anthropic-institute-agenda.md)
 - [Project Deal](../sources/project-deal.md)
+- [Announcing the Anthropic Economic Index Survey](../sources/economic-index-survey-announcement.md)
 
 ## Related
 
 - Topic: [Policy](../topics/policy.md)
 - Topic: [Societal Impacts](../topics/societal-impacts.md)
+- Topic: [Economic Research](../topics/economic-research.md)
 - Concept: [Agent-to-agent commerce](../concepts/agent-to-agent-commerce.md)
 - Project: [Anthropic Fellow Program](anthropic-fellow-program.md)
+- Program: [Anthropic Economic Index](anthropic-economic-index.md)
+- Tool: [Anthropic Interviewer](anthropic-interviewer.md)

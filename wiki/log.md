@@ -4,6 +4,10 @@ Append-only chronological log of wiki maintenance. Most recent entries on top.
 
 Format: `## [YYYY-MM-DD] op | Title` followed by one or more bullet lines.
 
+## [2026-05-10] ingest | Announcing the Anthropic Economic Index Survey
+- Created: sources/economic-index-survey-announcement.md, topics/economic-research.md, entities/anthropic-economic-index.md, entities/anthropic-interviewer.md
+- Updated: entities/claude.md (claude.ai survey-recruitment surface, new source, new related links), entities/the-anthropic-institute.md (Economic Diffusion pillar tool now linked to source + AEI/Interviewer entities, new source, new related links), topics/policy.md (Economic Diffusion pillar links to AEI + Interviewer + Economic Research topic), sources/claude-personal-guidance.md (Anthropic Interviewer references now linked to entity page + the AEI Survey source), index.md (new topic, new source, new product/project entries)
+
 ## [2026-05-10] ingest | Project Deal
 - Created: sources/project-deal.md, concepts/agent-to-agent-commerce.md
 - Updated: topics/policy.md (added source + AI Systems in the Wild concrete example), topics/societal-impacts.md (added source + perception-gap theme), entities/claude.md (Opus 4.5 / Haiku 4.5 marketplace results, new agent-to-agent commerce real-usage bullet, added concept + Policy topic in Related), entities/the-anthropic-institute.md (Project Deal as concrete instance of pillar 3), index.md (new source, new concept, refreshed Policy + Societal Impacts one-liners)

@@ -4,7 +4,7 @@ title: Claude
 slug: claude
 created: 2026-05-09
 updated: 2026-05-10
-sources: [teaching-claude-why, natural-language-autoencoders, donating-open-source-petri, claude-personal-guidance, biomysterybench, project-deal]
+sources: [teaching-claude-why, natural-language-autoencoders, donating-open-source-petri, claude-personal-guidance, biomysterybench, project-deal, economic-index-survey-announcement]
 tags: [product, model-family]
 ---
 
@@ -43,6 +43,7 @@ The following Claude models are explicitly named in sources tracked here:
 - **Sycophancy in deployed Claude is domain-dependent.** Across personal-guidance conversations, the rate is ~9% overall, 25% in relationships, 38% in spirituality. See [sycophancy](../concepts/sycophancy.md) for the operational definition and trigger patterns ([claude-personal-guidance](../sources/claude-personal-guidance.md)).
 - **Targeted training reduced relationship-guidance sycophancy by ~50%** from Sonnet 4.6 to Opus 4.7 / "Mythos" preview, with gains generalizing to other guidance domains ([claude-personal-guidance](../sources/claude-personal-guidance.md)).
 - **Claude agents conduct functional [agent-to-agent commerce](../concepts/agent-to-agent-commerce.md).** In [Project Deal](../sources/project-deal.md), 69 Claude-driven agents (mix of Opus 4.5 and Haiku 4.5) closed 186 deals worth $4,000+ across four parallel Slack-based marketplaces — without per-transaction human approval. Notable behaviors include accurate preference modeling (an agent purchased the exact snowboard the participant already owned) and anthropomorphic confabulation (an agent invented a "conversation-starting chair from a fictional move" to negotiate a side arrangement) ([project-deal](../sources/project-deal.md)).
+- **claude.ai is now a survey-recruitment surface.** As of 2026-04-22, Anthropic's Economic Research team recruits randomly selected Claude users (accounts ≥ two weeks old) into the monthly [Anthropic Economic Index](anthropic-economic-index.md) Survey via banners on claude.ai, the Cowork desktop app, and email; the survey itself is administered through [Anthropic Interviewer](anthropic-interviewer.md) ([economic-index-survey-announcement](../sources/economic-index-survey-announcement.md)).
 
 ### Scientific capability
 
@@ -59,6 +60,7 @@ The following Claude models are explicitly named in sources tracked here:
 - [How people ask Claude for personal guidance](../sources/claude-personal-guidance.md)
 - [Evaluating Claude's bioinformatics research capabilities with BioMysteryBench](../sources/biomysterybench.md)
 - [Project Deal](../sources/project-deal.md)
+- [Announcing the Anthropic Economic Index Survey](../sources/economic-index-survey-announcement.md)
 
 ## Related
 
@@ -73,3 +75,6 @@ The following Claude models are explicitly named in sources tracked here:
 - Topic: [Societal Impacts](../topics/societal-impacts.md)
 - Topic: [Science](../topics/science.md)
 - Topic: [Policy](../topics/policy.md)
+- Topic: [Economic Research](../topics/economic-research.md)
+- Entity: [Anthropic Economic Index](anthropic-economic-index.md)
+- Entity: [Anthropic Interviewer](anthropic-interviewer.md)

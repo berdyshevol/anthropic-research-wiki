@@ -1,0 +1,33 @@
+---
+type: entity
+title: Anthropic Interviewer
+slug: anthropic-interviewer
+created: 2026-05-10
+updated: 2026-05-10
+sources: [economic-index-survey-announcement, claude-personal-guidance]
+tags: [product, anthropic, survey-tool]
+---
+
+# Anthropic Interviewer
+
+An Anthropic-built tool for conducting structured interviews and surveys with people, used as the data-collection instrument for at least one Anthropic Economic Research program.
+
+## What we know
+
+- **Used to administer the Anthropic Economic Index Survey** — a monthly first-hand labor-impact survey of randomly selected [Claude](claude.md) users. The Survey covers task reassignment, productivity gains, hiring/role shifts, future expectations, and desired economic transitions ([economic-index-survey-announcement](../sources/economic-index-survey-announcement.md)).
+- **Has its own privacy regime** — the source notes a "Supplemental Privacy Policy for Anthropic Interviewer" governing data processing for survey responses, with de-identified responses eligible for inclusion in published findings only with user opt-in ([economic-index-survey-announcement](../sources/economic-index-survey-announcement.md)).
+- **Proposed as the bridge from "what people ask" to "what people then do"** in the personal-guidance study: the authors of [How people ask Claude for personal guidance](../sources/claude-personal-guidance.md) propose Interviewer for post-guidance interviews to measure real-world outcomes ([claude-personal-guidance](../sources/claude-personal-guidance.md)).
+
+> Background (not from sources): A dedicated launch source for Anthropic Interviewer (2025-12-04, "Introducing Anthropic Interviewer: What 1,250 professionals told us about working with AI") appears in `tasks.md` and is pending ingest; this entity page should be re-grounded once that source is ingested.
+
+## Sources
+
+- [Announcing the Anthropic Economic Index Survey](../sources/economic-index-survey-announcement.md)
+- [How people ask Claude for personal guidance](../sources/claude-personal-guidance.md)
+
+## Related
+
+- Entity: [Anthropic Economic Index](anthropic-economic-index.md)
+- Entity: [Claude](claude.md)
+- Topic: [Economic Research](../topics/economic-research.md)
+- Topic: [Societal Impacts](../topics/societal-impacts.md)

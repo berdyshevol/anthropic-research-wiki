@@ -51,12 +51,12 @@ Anthropic used **Clio**, a privacy-preserving conversation-analysis system, to c
 - **No outcome data.** The study captures conversations but not user motivations, subsequent decisions, or whether Claude's guidance changed real-world behavior ([claude-personal-guidance](claude-personal-guidance.md)).
 - **Open: what counts as "good" AI guidance** beyond the negative criterion of not being sycophantic? ([claude-personal-guidance](claude-personal-guidance.md))
 - **Open: high-stakes domain safety** — legal, parenting, health, financial guidance need stronger guarantees than general personal advice ([claude-personal-guidance](claude-personal-guidance.md)).
-- **Proposed follow-up.** Use **Anthropic Interviewer** (a separate Anthropic tool, not yet ingested) for post-guidance interviews to measure real-world outcomes ([claude-personal-guidance](claude-personal-guidance.md)).
+- **Proposed follow-up.** Use [Anthropic Interviewer](../entities/anthropic-interviewer.md) for post-guidance interviews to measure real-world outcomes ([claude-personal-guidance](claude-personal-guidance.md)). Anthropic Interviewer was subsequently deployed as the survey instrument for the monthly Anthropic Economic Index Survey ([economic-index-survey-announcement](economic-index-survey-announcement.md)).
 
 ## Connections
 
 - This is the first source ingested into the wiki under [Societal Impacts](../topics/societal-impacts.md).
 - The training intervention uses the same Constitutional-AI-style grading loop ("one Claude generates options, another grades adherence to principles") as the alignment work in [Teaching Claude why](teaching-claude-why.md), and the stress-testing technique (prefilling new models with prior sycophantic transcripts) is conceptually adjacent to honeypot evaluations described there.
 - **Clio** is the same privacy-preserving analysis system that has its own dedicated source — "Clio: A system for privacy-preserving insights into real-world AI use" (2024-12-12) — still pending ingestion.
-- The study notes that **Anthropic Interviewer** could provide outcome data; a dedicated source on Interviewer (2025-12-04) is also pending.
+- The study notes that [Anthropic Interviewer](../entities/anthropic-interviewer.md) could provide outcome data; a dedicated launch source for Interviewer (2025-12-04) is also pending. The 2026-04-22 [Anthropic Economic Index Survey](economic-index-survey-announcement.md) is the first ingested source actually using Interviewer in the field.
 - Model versions named — Sonnet 4.6, Opus 4.7, "Mythos" preview — overlap with the alignment-evaluation roster in [Teaching Claude why](teaching-claude-why.md), reinforcing that improvements are tracked release-over-release across both alignment and behavior dimensions.
