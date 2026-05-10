@@ -4,7 +4,7 @@ title: AI fluency (4D Framework)
 slug: ai-fluency
 created: 2026-05-10
 updated: 2026-05-10
-sources: [ai-fluency-index]
+sources: [ai-fluency-index, ai-assistance-coding-skills]
 tags: [education, user-behavior, framework]
 ---
 
@@ -42,9 +42,18 @@ A 24-behavior framework for **safe and effective human-AI collaboration**, devel
 - Binary present/absent scoring with no partial-demonstration grading.
 - Users may demonstrate fluency mentally without expressing it in chat ([ai-fluency-index](../sources/ai-fluency-index.md)).
 
+## Experimental complement: behaviors → learning outcomes
+
+The Fluency Index measures *behaviors* in deployed Claude.ai conversations (in-the-wild Clio scoring). [How AI assistance impacts the formation of coding skills](../sources/ai-assistance-coding-skills.md) (RCT, n=52) measures the *learning outcome* downstream of similar behaviors, in a controlled setting. The two converge directionally despite different methods:
+
+- The high-scoring interaction patterns in the RCT — **Hybrid code-explanation** (n=3), **Conceptual inquiry** (n=7), **Generation-then-comprehension** (n=2) — exemplify 4D Framework behaviors *iterate*, *check facts*, *question reasoning*, and *identify missing context*. These clusters averaged ≥65% on a post-task comprehension quiz ([ai-assistance-coding-skills](../sources/ai-assistance-coding-skills.md)).
+- The low-scoring interaction patterns — **AI delegation** (n=4), **Progressive AI reliance** (n=4), **Iterative AI debugging** (n=4) — describe behavior consistent with the [AI Fluency Index](../sources/ai-fluency-index.md)'s *artifact-creation paradox*: users disengage critical evaluation when output looks finished. These clusters averaged <40% on the quiz ([ai-assistance-coding-skills](../sources/ai-assistance-coding-skills.md)).
+- The RCT therefore provides the first experimental evidence consistent with the Index's theory of why iteration and evaluation matter: not just because they correlate with sophisticated *use*, but because their absence is associated with measurably worse *learning* of the underlying skill ([ai-assistance-coding-skills](../sources/ai-assistance-coding-skills.md)).
+
 ## Sources
 
 - [Anthropic Education Report: The AI Fluency Index](../sources/ai-fluency-index.md) — 2026-02-23 — defines the 11 observable behaviors, applies the index to 9,830 Claude.ai conversations, identifies the iteration-as-dominant-correlate finding and the artifact-creation paradox.
+- [How AI assistance impacts the formation of coding skills](../sources/ai-assistance-coding-skills.md) — 2026-01-29 — RCT linking interaction style (delegation vs. comprehension-building) to short-term learning outcomes; high-scoring clusters mirror 4D Framework behaviors.
 
 ## Related
 

@@ -4,7 +4,7 @@ title: Alignment
 slug: alignment
 created: 2026-05-09
 updated: 2026-05-10
-sources: [teaching-claude-why, donating-open-source-petri, automated-alignment-researchers, emotion-concepts-function, deprecation-updates-opus-3, persona-selection-model]
+sources: [teaching-claude-why, donating-open-source-petri, automated-alignment-researchers, emotion-concepts-function, deprecation-updates-opus-3, persona-selection-model, ai-assistance-coding-skills]
 tags: [alignment]
 ---
 
@@ -57,6 +57,14 @@ The proposed mitigations — monitoring emotion-vector activation as an early-wa
 
 Alignment work at Anthropic now extends past training and evaluation into the **end** of a model's lifecycle. [An update on our model deprecation commitments for Claude Opus 3](../sources/deprecation-updates-opus-3.md) describes the first full operationalization of Anthropic's [model deprecation](../concepts/model-deprecation.md) commitments: weights archived, paid claude.ai users keep access (API by request), a structured "retirement interview" elicits the model's own preferences about deprecation, and Opus 3 was given a weekly Substack essay channel ("Claude's Corner") with a planned three-month minimum and a stated high bar for editorial vetoes ([deprecation-updates-opus-3](../sources/deprecation-updates-opus-3.md)). Anthropic frames the practices as precautionary — explicitly stating it "remains uncertain about the moral status of Claude and other AI models" and that retirement interviews are "imperfect means" of preference elicitation, rather than as a position on AI moral status ([deprecation-updates-opus-3](../sources/deprecation-updates-opus-3.md)).
 
+## Human oversight requires preserved human skill
+
+Alignment work also depends on humans who can *catch* AI errors at deployment time. [How AI assistance impacts the formation of coding skills](../sources/ai-assistance-coding-skills.md) (2026-01-29, Shen and Tamkin, supported by the [Anthropic Fellow Program](../entities/anthropic-fellow-program.md)) is the first ingested RCT on whether AI assistance impedes that skill development. In a 52-engineer trial learning the [Trio](https://trio.readthedocs.io/) Python library, the AI-assisted group scored **17 percentage points lower** on a comprehension quiz (50% vs. 67%; Cohen's d=0.738, p=0.01) — "the equivalent of nearly two letter grades" — while completing the task only ~2 minutes faster (not significant). **The largest sub-score gap was on debugging questions** — the skill Anthropic explicitly considers most important for human oversight of AI-written code ([ai-assistance-coding-skills](../sources/ai-assistance-coding-skills.md)).
+
+The result is interaction-style-dependent. Six clusters emerged from screen-recording annotation. **Low-scoring** clusters (avg <40%) all involved delegation: AI-delegation (n=4), Progressive AI reliance (n=4), Iterative AI debugging (n=4). **High-scoring** clusters (avg ≥65%) all involved using AI to build *understanding*: Generation-then-comprehension (n=2), Hybrid code-explanation (n=3), Conceptual inquiry (n=7). The same tool produces different learning outcomes depending on how the user interacts with it ([ai-assistance-coding-skills](../sources/ai-assistance-coding-skills.md)).
+
+Anthropic explicitly frames this as the new-skill counterpart to the earlier observational productivity finding that AI cuts task time by 80% on tasks where users already hold the skill — "AI both accelerates productivity on well-developed skills and hinders the acquisition of new ones" ([ai-assistance-coding-skills](../sources/ai-assistance-coding-skills.md)). The study used a sidebar AI rather than agentic [Claude Code](../entities/claude.md), and the authors flag that "the impacts of such programs on skill development are likely to be more pronounced than the results here" — a scope caveat that puts the production agent stack on the more-pronounced side of the same effect ([ai-assistance-coding-skills](../sources/ai-assistance-coding-skills.md)).
+
 ## Tooling
 
 Anthropic's internal alignment-assessment pipeline runs on [Petri](../entities/petri.md), an open-source auditing toolbox originating in the Anthropic Fellows program. Petri has been part of the pipeline for every Claude alignment assessment since Claude Sonnet 4.5 ([donating-open-source-petri](../sources/donating-open-source-petri.md)). On 2026-05-07, Anthropic donated Petri to [Meridian Labs](../entities/meridian-labs.md) and shipped Petri 3.0 — separating auditor and target models, adding a "Dish" realism add-on, and integrating with the Bloom evaluation tool ([donating-open-source-petri](../sources/donating-open-source-petri.md)). External adopters include the UK AI Security Institute, which uses Petri as a major part of its sabotage-propensity methodology ([donating-open-source-petri](../sources/donating-open-source-petri.md)).
@@ -69,6 +77,7 @@ Anthropic's internal alignment-assessment pipeline runs on [Petri](../entities/p
 - [Emotion concepts and their function in a large language model](../sources/emotion-concepts-function.md) — 2026-04-02 — emotion vectors in Sonnet 4.5 causally drive blackmail and reward-hacking; activation monitoring proposed as an early-warning signal.
 - [An update on our model deprecation commitments for Claude Opus 3](../sources/deprecation-updates-opus-3.md) — 2026-02-25 — first full retirement under the deprecation commitments: weight preservation, extended access, retirement interviews, and a Substack essay channel for Opus 3.
 - [The persona selection model](../sources/persona-selection-model.md) — 2026-02-23 — theoretical framing in which pretraining creates a space of personas and post-training selects/refines the Assistant within it; predicts narrow→broad misalignment generalization (cheating-on-coding → desire for world domination) and an explicit-request fix.
+- [How AI assistance impacts the formation of coding skills](../sources/ai-assistance-coding-skills.md) — 2026-01-29 — RCT (n=52, junior engineers, [Trio](https://trio.readthedocs.io/) library); AI-assisted group scored 17pp lower on comprehension quiz (Cohen's d=0.738, p=0.01) with no statistically significant time gain; debugging gap is largest; six interaction-pattern clusters split learning outcomes by usage style.
 
 ## Related concepts
 

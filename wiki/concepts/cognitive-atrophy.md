@@ -4,8 +4,8 @@ title: Cognitive atrophy
 slug: cognitive-atrophy
 created: 2026-05-10
 updated: 2026-05-10
-sources: [81k-interviews]
-tags: [societal-impacts, user-concern, education]
+sources: [81k-interviews, ai-assistance-coding-skills]
+tags: [societal-impacts, user-concern, education, alignment]
 ---
 
 # Cognitive atrophy
@@ -20,9 +20,20 @@ A user-named concern that prolonged delegation of cognitive tasks to AI degrades
 - **Skewed by region.** **East Asia leads on cognitive atrophy concern (18%).** Same region also leads on personal-transformation visions (19%) and financial-independence visions (15%), while reporting *less* concern about governance and surveillance than Western respondents ([81k-interviews](../sources/81k-interviews.md)).
 - **Largely speculative at the time of measurement.** The source flags that most systemic concerns in the study, including cognitive atrophy, are **speculative rather than experiential** — respondents anticipate the harm rather than report having measurably lost skills. The methodology cannot establish causation ([81k-interviews](../sources/81k-interviews.md)).
 
+## First experimental anchor (coding, short-horizon)
+
+[How AI assistance impacts the formation of coding skills](../sources/ai-assistance-coding-skills.md) (2026-01-29) provides the **first ingested experimental measurement** consistent with the user-named concern, in a coding context and on a short horizon. Specifics:
+
+- **RCT (n=52, mostly junior engineers)** learning the Trio asynchronous-programming library. AI-assisted group scored **17 percentage points lower** on a post-task comprehension quiz than a no-AI control (50% vs. 67%; Cohen's d=0.738, p=0.01) — **"the equivalent of nearly two letter grades"** ([ai-assistance-coding-skills](../sources/ai-assistance-coding-skills.md)).
+- **Largest sub-score gap was on debugging** — the skill most relevant for human oversight of AI-written code ([ai-assistance-coding-skills](../sources/ai-assistance-coding-skills.md)).
+- **Mediated by interaction style.** All low-scoring (cluster avg <40%) clusters delegated code generation or debugging to AI; all high-scoring (cluster avg ≥65%) clusters used AI to *build understanding* (conceptual queries with independent debugging; explanation requests; generation-then-comprehension). The same tool produces different learning outcomes depending on how it is used ([ai-assistance-coding-skills](../sources/ai-assistance-coding-skills.md)).
+- **Domain split with the productivity literature.** The same paper resolves apparent tension with Anthropic's earlier 80%-task-time-reduction observational result: "AI both accelerates productivity on well-developed skills and hinders the acquisition of new ones" ([ai-assistance-coding-skills](../sources/ai-assistance-coding-skills.md)).
+- **What this does and does not address.** It closes the *short-term* gap between user-named concern and direct measurement in a coding context. It does **not** validate the broader long-term skill-loss claim — the authors flag that the quiz "measured comprehension shortly after the coding task" and that whether immediate-quiz performance predicts longer-term skill development is "an important question this study does not resolve" ([ai-assistance-coding-skills](../sources/ai-assistance-coding-skills.md)).
+
 ## Sources
 
 - [What 81,000 People Want from AI](../sources/81k-interviews.md)
+- [How AI assistance impacts the formation of coding skills](../sources/ai-assistance-coding-skills.md)
 
 ## Related
 
