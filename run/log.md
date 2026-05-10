@@ -1015,3 +1015,12 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T23:00:00Z] step-3 | saved raw/2022-06-17-softmax-linear-units.md
 [2026-05-10T23:08:00Z] step-4 | wrote source page; updated topics/interpretability.md, concepts/superposition.md, concepts/privileged-basis.md, sources/toy-models-of-superposition.md, sources/language-models-mostly-know-what-they-know.md, sources/red-teaming-..., index.md, wiki log
 [2026-05-10T23:11:10Z] step-5 | tasks.md updated
+[2026-05-10T23:11:35Z] step-6 | committed 9b4433c
+[2026-05-10T23:11:35Z] step-7 | done Softmax Linear Units
+
+[2026-05-10T23:11:50Z] step-0 | setup ok
+[2026-05-10T23:11:50Z] step-1 | picked 2022-05-21 Scaling Laws and Interpretability of Learning from Repeated Data
+[2026-05-10T23:11:50Z] step-2 | slug=scaling-laws-and-interpretability-of-learning-from-repeated-data
+[2026-05-10T23:14:00Z] step-3 | saved raw/2022-05-21-scaling-laws-and-interpretability-of-learning-from-repeated-data.md
+[2026-05-10T23:30:00Z] step-4 | wrote source page; updated concepts/double-descent.md, topics/interpretability.md, sources/softmax-linear-units.md, sources/superposition-memorization-and-double-descent.md, index.md, wiki log
+[2026-05-10T23:30:30Z] step-5 | tasks.md updated
