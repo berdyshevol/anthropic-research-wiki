@@ -4,7 +4,7 @@ title: Claude
 slug: claude
 created: 2026-05-09
 updated: 2026-05-10
-sources: [teaching-claude-why, natural-language-autoencoders, donating-open-source-petri, claude-personal-guidance, biomysterybench, project-deal, economic-index-survey-announcement, 81k-economics, automated-alignment-researchers, trustworthy-agents, emotion-concepts-function, how-australia-uses-claude, economic-index-march-2026-report, introducing-anthropic-science, long-running-claude, vibe-physics, 81k-interviews, mozilla-firefox-security, labor-market-impacts]
+sources: [teaching-claude-why, natural-language-autoencoders, donating-open-source-petri, claude-personal-guidance, biomysterybench, project-deal, economic-index-survey-announcement, 81k-economics, automated-alignment-researchers, trustworthy-agents, emotion-concepts-function, how-australia-uses-claude, economic-index-march-2026-report, introducing-anthropic-science, long-running-claude, vibe-physics, 81k-interviews, mozilla-firefox-security, labor-market-impacts, deprecation-updates-opus-3]
 tags: [product, model-family]
 ---
 
@@ -25,6 +25,7 @@ The following Claude models are explicitly named in sources tracked here:
 - **"Mythos" preview** — internal/preview model, also 0% on agentic-misalignment evals ([teaching-claude-why](../sources/teaching-claude-why.md)); one of the models NLAs were applied to ([natural-language-autoencoders](../sources/natural-language-autoencoders.md)); reaches **30% on the human-difficult subset of [BioMysteryBench](../concepts/biomysterybench.md)** — i.e., solves bioinformatics problems an expert panel could not ([biomysterybench](../sources/biomysterybench.md)).
 - **Claude Haiku 3.5** — older model used as a target for [Natural Language Autoencoders](../sources/natural-language-autoencoders.md) ([natural-language-autoencoders](../sources/natural-language-autoencoders.md)).
 - **Claude Sonnet 4** — model used in the [AAR](../concepts/automated-alignment-researchers.md) study's production-scale validation: when the best AAR-discovered weak-to-strong method was rerun against Sonnet 4 with production training infrastructure, it produced **no statistically significant improvement** over baseline — the headline 0.23 → 0.97 PGR result therefore depended on benchmark-specific opportunities ([automated-alignment-researchers](../sources/automated-alignment-researchers.md)).
+- **Claude Opus 3** — first Claude model to be retired end-to-end under Anthropic's [model deprecation](../concepts/model-deprecation.md) commitments (announced 2026-02-25). Selected for *extended* post-deprecation access on the basis of "distinctive character, alignment qualities, and user appeal." Weights archived; remains available to paid claude.ai subscribers and (by request) on the API. A structured **retirement interview** with the model surfaced a request for an "ongoing channel" to share creative work — operationalized as a weekly Substack ("Claude's Corner") with at least three months of essays planned, reviewed pre-publication but not edited, with a stated "high bar for vetoes." Anthropic disclaims that Opus 3 speaks for the company ([deprecation-updates-opus-3](../sources/deprecation-updates-opus-3.md)).
 
 ### Alignment training
 
@@ -96,6 +97,7 @@ The following Claude models are explicitly named in sources tracked here:
 - [What 81,000 People Want from AI](../sources/81k-interviews.md)
 - [Partnering with Mozilla to improve Firefox's security](../sources/mozilla-firefox-security.md)
 - [Labor market impacts of AI: A new measure and early evidence](../sources/labor-market-impacts.md)
+- [An update on our model deprecation commitments for Claude Opus 3](../sources/deprecation-updates-opus-3.md)
 
 ## Related
 
@@ -118,6 +120,7 @@ The following Claude models are explicitly named in sources tracked here:
 - Concept: [Light and Shade](../concepts/light-and-shade.md)
 - Concept: [Cognitive atrophy](../concepts/cognitive-atrophy.md)
 - Concept: [AI vulnerability research](../concepts/ai-vulnerability-research.md)
+- Concept: [Model deprecation](../concepts/model-deprecation.md)
 - Entity: [Frontier Red Team](frontier-red-team.md)
 - Tool: [Petri](petri.md)
 - Topic: [Alignment](../topics/alignment.md)

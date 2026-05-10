@@ -4,6 +4,10 @@ Append-only chronological log of wiki maintenance. Most recent entries on top.
 
 Format: `## [YYYY-MM-DD] op | Title` followed by one or more bullet lines.
 
+## [2026-02-25] ingest | An update on our model deprecation commitments for Claude Opus 3
+- Created: sources/deprecation-updates-opus-3.md, concepts/model-deprecation.md
+- Updated: topics/alignment.md (frontmatter sources, new "Model lifecycle and welfare" section between scaling-research and tooling, new sources entry, new related concept), entities/claude.md (frontmatter sources, new Claude Opus 3 model entry under Model versions referenced, new source listing, model-deprecation in Related), index.md (new source in reverse-chron, new model-deprecation concept alphabetically, refreshed Alignment topic one-liner)
+
 ## [2026-03-05] ingest | Labor market impacts of AI: A new measure and early evidence
 - Created: sources/labor-market-impacts.md
 - Updated: concepts/observed-exposure.md (frontmatter sources put labor-market-impacts first as defining source, "Definitional source" section, full empirical-anchors block from the paper, subjective–objective relationships block, limitations block, new sources entry), topics/economic-research.md (frontmatter sources, "Massenkoff and McCrory now ingested" paragraph with objective-outcome findings and subjective–objective gap framing, new top-of-list sources entry), entities/anthropic-economic-index.md (frontmatter sources, new "First ingested objective-outcome paper" Published-Findings bullet, new source listing), entities/claude.md (frontmatter sources, new "No corresponding objective unemployment signal yet" Behavior-in-real-usage bullet adjacent to the 81k-economics bullet, new source listing), sources/81k-economics.md (Methods exposure-construct line now links labor-market-impacts; Connections "pending ingest" reference resolved with subjective–objective gap framing), index.md (new source in reverse-chron, refreshed Observed-exposure concept one-liner, refreshed Economic Research topic one-liner)

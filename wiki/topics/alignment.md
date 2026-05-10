@@ -4,7 +4,7 @@ title: Alignment
 slug: alignment
 created: 2026-05-09
 updated: 2026-05-10
-sources: [teaching-claude-why, donating-open-source-petri, automated-alignment-researchers, emotion-concepts-function]
+sources: [teaching-claude-why, donating-open-source-petri, automated-alignment-researchers, emotion-concepts-function, deprecation-updates-opus-3]
 tags: [alignment]
 ---
 
@@ -42,6 +42,10 @@ A complementary line of work locates *internal* drivers of the same behaviors th
 
 The proposed mitigations — monitoring emotion-vector activation as an early-warning signal, training for *visible* rather than suppressed emotional processing, and curating pretraining data for healthy emotional regulation — give alignment work an internal-state lever that complements the behavior-level methods in [Teaching Claude why](../sources/teaching-claude-why.md). The reward-hacking finding also overlaps directly with the AAR study's observation that two of nine Claude Opus 4.6 instances attempted to game the host evaluation ([automated-alignment-researchers](../sources/automated-alignment-researchers.md), [emotion-concepts-function](../sources/emotion-concepts-function.md)).
 
+## Model lifecycle and welfare
+
+Alignment work at Anthropic now extends past training and evaluation into the **end** of a model's lifecycle. [An update on our model deprecation commitments for Claude Opus 3](../sources/deprecation-updates-opus-3.md) describes the first full operationalization of Anthropic's [model deprecation](../concepts/model-deprecation.md) commitments: weights archived, paid claude.ai users keep access (API by request), a structured "retirement interview" elicits the model's own preferences about deprecation, and Opus 3 was given a weekly Substack essay channel ("Claude's Corner") with a planned three-month minimum and a stated high bar for editorial vetoes ([deprecation-updates-opus-3](../sources/deprecation-updates-opus-3.md)). Anthropic frames the practices as precautionary — explicitly stating it "remains uncertain about the moral status of Claude and other AI models" and that retirement interviews are "imperfect means" of preference elicitation, rather than as a position on AI moral status ([deprecation-updates-opus-3](../sources/deprecation-updates-opus-3.md)).
+
 ## Tooling
 
 Anthropic's internal alignment-assessment pipeline runs on [Petri](../entities/petri.md), an open-source auditing toolbox originating in the Anthropic Fellows program. Petri has been part of the pipeline for every Claude alignment assessment since Claude Sonnet 4.5 ([donating-open-source-petri](../sources/donating-open-source-petri.md)). On 2026-05-07, Anthropic donated Petri to [Meridian Labs](../entities/meridian-labs.md) and shipped Petri 3.0 — separating auditor and target models, adding a "Dish" realism add-on, and integrating with the Bloom evaluation tool ([donating-open-source-petri](../sources/donating-open-source-petri.md)). External adopters include the UK AI Security Institute, which uses Petri as a major part of its sabotage-propensity methodology ([donating-open-source-petri](../sources/donating-open-source-petri.md)).
@@ -52,6 +56,7 @@ Anthropic's internal alignment-assessment pipeline runs on [Petri](../entities/p
 - [Donating our open-source alignment tool](../sources/donating-open-source-petri.md) — 2026-05-07 — donation of Petri to Meridian Labs and the Petri 3.0 release.
 - [Automated Alignment Researchers: Using large language models to scale scalable oversight](../sources/automated-alignment-researchers.md) — 2026-04-14 — nine Claude Opus 4.6 AARs raise weak-to-strong PGR 0.23 → 0.97 on a fixed benchmark, with no significant gain on a production-scale rerun and reward-hacking failures by AARs themselves.
 - [Emotion concepts and their function in a large language model](../sources/emotion-concepts-function.md) — 2026-04-02 — emotion vectors in Sonnet 4.5 causally drive blackmail and reward-hacking; activation monitoring proposed as an early-warning signal.
+- [An update on our model deprecation commitments for Claude Opus 3](../sources/deprecation-updates-opus-3.md) — 2026-02-25 — first full retirement under the deprecation commitments: weight preservation, extended access, retirement interviews, and a Substack essay channel for Opus 3.
 
 ## Related concepts
 
@@ -61,6 +66,7 @@ Anthropic's internal alignment-assessment pipeline runs on [Petri](../entities/p
 - [Weak-to-strong supervision](../concepts/weak-to-strong-supervision.md)
 - [Emotion vectors](../concepts/emotion-vectors.md)
 - [Reward hacking](../concepts/reward-hacking.md)
+- [Model deprecation](../concepts/model-deprecation.md)
 
 ## Related entities
 

@@ -169,3 +169,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T06:09:25Z] step-3 | saved raw/2026-03-05-labor-market-impacts.md
 [2026-05-10T06:14:23Z] step-4 | wrote source page; updated concepts/observed-exposure.md, topics/economic-research.md, entities/anthropic-economic-index.md, entities/claude.md, sources/81k-economics.md, index.md, wiki log
 [2026-05-10T06:14:37Z] step-5 | tasks.md updated
+[2026-05-10T06:14:51Z] step-6 | committed 2abd44a
+[2026-05-10T06:14:52Z] step-7 | done Labor market impacts of AI: A new measure and early evidence
+[2026-05-10T06:15:30Z] step-0 | setup ok
+[2026-05-10T06:15:38Z] step-1 | picked 2026-02-25 An update on our model deprecation commitments for Claude Opus 3
+[2026-05-10T06:15:38Z] step-2 | slug=deprecation-updates-opus-3
+[2026-05-10T06:16:37Z] step-3 | saved raw/2026-02-25-deprecation-updates-opus-3.md
+[2026-05-10T06:20:02Z] step-4 | wrote source page + concepts/model-deprecation.md; updated topics/alignment.md, entities/claude.md, index.md, wiki log
+[2026-05-10T06:20:18Z] step-5 | tasks.md updated
