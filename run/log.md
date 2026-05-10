@@ -972,3 +972,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T22:19:30Z] step-3 | saved raw/2022-12-15-constitutional-ai-harmlessness-from-ai-feedback.md
 [2026-05-10T22:24:08Z] step-4 | wrote source page; updated concepts/constitutional-ai.md, topics/alignment.md, index.md, wiki log
 [2026-05-10T22:24:30Z] step-5 | tasks.md updated
+[2026-05-10T22:24:50Z] step-6 | committed e724323
+[2026-05-10T22:24:51Z] step-7 | done Constitutional AI: Harmlessness from AI Feedback
+[2026-05-10T22:25:19Z] step-0 | setup ok
+[2026-05-10T22:25:19Z] step-1 | picked 2022-11-04 Measuring Progress on Scalable Oversight for Large Language Models
+[2026-05-10T22:25:19Z] step-2 | slug=measuring-progress-on-scalable-oversight-for-large-language-models
+[2026-05-10T22:26:21Z] step-3 | saved raw/2022-11-04-measuring-progress-on-scalable-oversight-for-large-language-models.md
+[2026-05-10T22:31:57Z] step-4 | wrote source page; updated concepts/scalable-oversight.md, topics/alignment.md, index.md, wiki log
+[2026-05-10T22:32:10Z] step-5 | tasks.md updated
