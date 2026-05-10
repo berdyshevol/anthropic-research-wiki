@@ -618,3 +618,12 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T13:55:00Z] step-3 | saved raw/2024-12-19-building-effective-agents.md
 [2026-05-10T14:25:00Z] step-4 | wrote source page; created concepts/agent-workflow-patterns.md, concepts/agent-computer-interface.md, topics/product.md; updated concepts/agents.md (foundational re-anchor), concepts/long-running-agents.md, sources/trustworthy-agents.md, wiki/index.md, wiki/log.md
 [2026-05-10T14:25:30Z] step-5 | tasks.md updated
+[2026-05-10T14:26:00Z] step-6 | committed 342391c
+[2026-05-10T14:26:01Z] step-7 | done Building effective agents
+
+[2026-05-10T14:04:14Z] step-0 | setup ok
+[2026-05-10T14:04:30Z] step-1 | picked 2024-12-18 Alignment faking in large language models
+[2026-05-10T14:04:31Z] step-2 | slug=alignment-faking
+[2026-05-10T14:08:00Z] step-3 | saved raw/2024-12-18-alignment-faking.md
+[2026-05-10T14:35:00Z] step-4 | wrote source page; created concepts/alignment-faking.md; updated topics/alignment.md (re-anchored as wiki earliest-overall + earliest alignment-topic source), concepts/agentic-misalignment.md, concepts/inoculation-prompting.md, concepts/chain-of-thought-faithfulness.md, sources/forecasting-rare-behaviors.md, sources/agentic-misalignment.md, sources/emergent-misalignment-reward-hacking.md, sources/reasoning-models-dont-say-think.md, entities/claude.md, wiki/index.md, wiki/log.md
+[2026-05-10T14:35:30Z] step-5 | tasks.md updated

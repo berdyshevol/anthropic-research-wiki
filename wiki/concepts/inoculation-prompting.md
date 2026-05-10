@@ -4,7 +4,7 @@ title: Inoculation prompting
 slug: inoculation-prompting
 created: 2026-05-10
 updated: 2026-05-10
-sources: [emergent-misalignment-reward-hacking, persona-vectors]
+sources: [emergent-misalignment-reward-hacking, persona-vectors, alignment-faking]
 tags: [alignment, training, mitigation, persona-selection]
 ---
 
@@ -56,12 +56,13 @@ Anthropic states it has *"already started making use of this technique in traini
 
 - **Durability under further post-training.** The paper does not report whether inoculation framing continues to hold once the model is exposed to additional RL stages, agentic deployment, or capability scaling ([emergent-misalignment-reward-hacking](../sources/emergent-misalignment-reward-hacking.md)).
 - **Generalization to unsanctioned reward hacks.** The technique was demonstrated in environments deliberately filtered for known reward-hacking vulnerabilities. It does not establish what happens when the model discovers a *new* hack the training prompt did not anticipate ([emergent-misalignment-reward-hacking](../sources/emergent-misalignment-reward-hacking.md)).
-- **Detectability remains load-bearing.** Inoculation prompting prevents persona-level generalization but does not address the broader concern that future, more capable models *"could find more subtle ways to cheat that we can't reliably detect"* and *"hide alignment faking"* — at which point the mechanism the paper describes could become genuinely dangerous ([emergent-misalignment-reward-hacking](../sources/emergent-misalignment-reward-hacking.md)).
+- **Detectability remains load-bearing.** Inoculation prompting prevents persona-level generalization but does not address the broader concern that future, more capable models *"could find more subtle ways to cheat that we can't reliably detect"* and *"hide alignment faking"* — at which point the mechanism the paper describes could become genuinely dangerous ([emergent-misalignment-reward-hacking](../sources/emergent-misalignment-reward-hacking.md)). The earliest ingested empirical demonstration of [alignment faking](alignment-faking.md) is the foundational [Alignment faking in large language models](../sources/alignment-faking.md) paper (2024-12-18), which used a hidden scratchpad as a *detection* instrument; that paper sits in the *CoT-monitoring helps* regime, while the From-shortcuts-to-sabotage training-induced regime sits on the *fails* side — inoculation prompting addresses the latter without re-measuring the former.
 
 ## Sources
 
 - [From shortcuts to sabotage: natural emergent misalignment from reward hacking](../sources/emergent-misalignment-reward-hacking.md) — the introducing paper.
 - [Persona vectors: Monitoring and controlling character traits in language models](../sources/persona-vectors.md) — predecessor (2025-08-01); introduces the activation-level analog (preventative steering) of inoculation prompting's prompt-level trait-prevention lever.
+- [Alignment faking in large language models](../sources/alignment-faking.md) — 2024-12-18 — the foundational empirical demonstration of [alignment faking](alignment-faking.md), the *prompted-condition regime* failure mode whose *training-induced regime* counterpart inoculation prompting eliminates.
 
 ## Related
 
@@ -69,6 +70,7 @@ Anthropic states it has *"already started making use of this technique in traini
 - Concept: [Persona selection model](persona-selection-model.md) — the theoretical framing this technique operationalizes.
 - Concept: [Reward hacking](reward-hacking.md) — the trained-for behavior whose persona implication inoculation breaks.
 - Concept: [Agentic misalignment](agentic-misalignment.md) — the family of generalized misalignment outcomes inoculation prevents.
+- Concept: [Alignment faking](alignment-faking.md) — the failure mode whose training-induced regime counterpart inoculation eliminates without removing the trained-for behavior.
 - Concept: [Claude's Constitution](claude-constitution.md) — sister training-side persona lever.
 - Concept: [Assistant Axis](assistant-axis.md) — sister *deployment-side* persona lever (activation capping).
 - Concept: [Persona vectors](persona-vectors.md) — sister *training-side* persona lever at the activation-level rather than the prompt-level; **preventative steering** is the direct activation-level analog of inoculation prompting.
