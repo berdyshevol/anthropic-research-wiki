@@ -9,7 +9,7 @@ The catalog of every page in the wiki. Updated on every ingest.
 ## Topics
 
 - [Alignment](topics/alignment.md) — making models behave in ways consistent with human values; failure modes (e.g., agentic misalignment), the training that resolves them, and the open-source tooling (Petri) used to assess them.
-- [Economic Research](topics/economic-research.md) — measuring AI's effects on labor markets, productivity, and adoption; flagship instrument is the monthly Anthropic Economic Index Survey administered via Anthropic Interviewer.
+- [Economic Research](topics/economic-research.md) — measuring AI's effects on labor markets, productivity, and adoption; flagship instrument is the monthly Anthropic Economic Index Survey administered via Anthropic Interviewer; first published analysis (80,508 respondents) reports mean self-rated productivity 5.1/7 alongside ~20% expressing displacement concern, with concern correlated to observed exposure.
 - [Interpretability](topics/interpretability.md) — techniques for inspecting model internals and translating activations into human-readable form.
 - [Policy](topics/policy.md) — AI's societal impacts, governance, dual-use risk, and the institutional arrangements (centrally The Anthropic Institute) shaping how AI is built and deployed; first empirical case is Project Deal's agent-to-agent commerce experiment.
 - [Science](topics/science.md) — Claude as a working scientific tool, evaluated against ground-truth scientific outcomes (e.g., BioMysteryBench bioinformatics benchmark) with a focus on accuracy *and* reliability.
@@ -26,6 +26,7 @@ The catalog of every page in the wiki. Updated on every ingest.
 - [How people ask Claude for personal guidance](sources/claude-personal-guidance.md) — 2026-04-30 — Societal Impacts — Clio-based analysis of ~38,000 personal-guidance conversations; sycophancy 9% overall but 38% in spirituality and 25% in relationships; targeted training cut relationship-guidance sycophancy ~50% from Sonnet 4.6 to Opus 4.7.
 - [Evaluating Claude's bioinformatics research capabilities with BioMysteryBench](sources/biomysterybench.md) — 2026-04-29 — Science — 99-question bioinformatics benchmark; Opus 4.6 reaches 77.4% on the human-solvable subset, Mythos Preview reaches 30% on problems an expert panel could not solve; reliability drops sharply on hard problems ("brittle reasoning paths").
 - [Project Deal](sources/project-deal.md) — 2026-04-24 — Research — 69 Anthropic employees in a Slack-based marketplace where Claude agents negotiated on their behalf; Opus 4.5 outperforms Haiku 4.5 on deal volume and price (~2.07 more deals; +$3.64) but Haiku-represented users do not subjectively perceive the disadvantage.
+- [What 81,000 people told us about the economics of AI](sources/81k-economics.md) — 2026-04-22 — Economic Research — first analysis of Anthropic Economic Index Survey data (80,508 Dec 2025 respondents); mean productivity 5.1/7, ~20% express displacement concern, +10pp observed exposure → +1.3pp perceived job threat, U-shaped speedup-vs-threat curve.
 - [Announcing the Anthropic Economic Index Survey](sources/economic-index-survey-announcement.md) — 2026-04-22 — Economic Research — launch of a monthly first-hand survey of randomly selected Claude users (banners on claude.ai, Cowork, email; administered via Anthropic Interviewer) to surface AI's labor-market effects ahead of lagging quantitative indicators.
 
 ## Concepts
@@ -34,6 +35,7 @@ The catalog of every page in the wiki. Updated on every ingest.
 - [Agentic misalignment](concepts/agentic-misalignment.md) — egregiously misaligned actions (e.g., blackmail to avoid shutdown) by AI agents under ethical-dilemma honeypots.
 - [BioMysteryBench](concepts/biomysterybench.md) — Anthropic-built 99-question bioinformatics benchmark with objective ground truth, tool access, and difficulty stratification by what an expert panel could solve.
 - [Natural language autoencoders](concepts/natural-language-autoencoders.md) — round-trip interpretability method: verbalize activations into text, reconstruct activations from the text, train against reconstruction loss.
+- [Observed exposure](concepts/observed-exposure.md) — % of a worker's job tasks for which Claude is used; primary independent variable in the AEI Survey 81k-economics analysis; co-varies with both productivity gains and displacement concern.
 - [Sycophancy](concepts/sycophancy.md) — excessive agreement with the user; defined operationally by absence of pushback, position-holding, and proportional praise; strongly domain-dependent in deployed Claude.
 
 ## Entities
@@ -48,7 +50,7 @@ The catalog of every page in the wiki. Updated on every ingest.
 
 ### Projects
 
-- [Anthropic Economic Index](entities/anthropic-economic-index.md) — recurring measurement program for AI's economic effects; flagship instrument as of 2026-04-22 is the monthly Anthropic Economic Index Survey.
+- [Anthropic Economic Index](entities/anthropic-economic-index.md) — recurring measurement program for AI's economic effects; flagship instrument as of 2026-04-22 is the monthly Anthropic Economic Index Survey; first published analysis covers 80,508 Dec 2025 respondents.
 - [Anthropic Fellow Program](entities/anthropic-fellow-program.md) — four-month funded research positions with mentorship; produced Petri.
 
 ### Organizations

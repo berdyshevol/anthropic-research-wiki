@@ -65,3 +65,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T04:40:57Z] step-3 | raw exists, skipping
 [2026-05-10T04:45:09Z] step-4 | wrote source page + topic + 2 entity pages; updated entities/claude.md, entities/the-anthropic-institute.md, topics/policy.md, sources/claude-personal-guidance.md, index.md, wiki log
 [2026-05-10T04:45:20Z] step-5 | tasks.md updated
+[2026-05-10T04:45:31Z] step-6 | committed 0e59624
+[2026-05-10T04:45:32Z] step-7 | done Announcing the Anthropic Economic Index Survey
+[2026-05-10T04:46:14Z] step-0 | setup ok
+[2026-05-10T04:46:15Z] step-1 | picked 2026-04-22 What 81,000 people told us about the economics of AI
+[2026-05-10T04:46:16Z] step-2 | slug=81k-economics
+[2026-05-10T04:46:17Z] step-3 | raw exists, skipping
+[2026-05-10T04:50:27Z] step-4 | wrote source page + concept; updated topics/economic-research.md, entities/anthropic-economic-index.md, entities/anthropic-interviewer.md, entities/claude.md, sources/economic-index-survey-announcement.md, index.md, wiki log
+[2026-05-10T04:50:38Z] step-5 | tasks.md updated

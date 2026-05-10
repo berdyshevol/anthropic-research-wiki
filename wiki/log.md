@@ -4,6 +4,10 @@ Append-only chronological log of wiki maintenance. Most recent entries on top.
 
 Format: `## [YYYY-MM-DD] op | Title` followed by one or more bullet lines.
 
+## [2026-05-10] ingest | What 81,000 people told us about the economics of AI
+- Created: sources/81k-economics.md, concepts/observed-exposure.md
+- Updated: topics/economic-research.md (added new source + first survey-based findings + observed-exposure links), entities/anthropic-economic-index.md (new "Published findings" section, 80,508-respondent analysis, observed-exposure related link, new source), entities/anthropic-interviewer.md (Survey-administration analysis count, new source), entities/claude.md (new productivity/displacement bullet under "Behavior in real usage", new source, observed-exposure related link), sources/economic-index-survey-announcement.md (Connections: companion analysis link 81k-economics), index.md (new source, new concept, refreshed Economic Research topic + AEI entity one-liners)
+
 ## [2026-05-10] ingest | Announcing the Anthropic Economic Index Survey
 - Created: sources/economic-index-survey-announcement.md, topics/economic-research.md, entities/anthropic-economic-index.md, entities/anthropic-interviewer.md
 - Updated: entities/claude.md (claude.ai survey-recruitment surface, new source, new related links), entities/the-anthropic-institute.md (Economic Diffusion pillar tool now linked to source + AEI/Interviewer entities, new source, new related links), topics/policy.md (Economic Diffusion pillar links to AEI + Interviewer + Economic Research topic), sources/claude-personal-guidance.md (Anthropic Interviewer references now linked to entity page + the AEI Survey source), index.md (new topic, new source, new product/project entries)

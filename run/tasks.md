@@ -22,7 +22,7 @@ The agent (see [process_link.md](process_link.md)) picks the topmost `[ ]` entry
 - [x] 2026-04-29 | Science | Evaluating Claude's bioinformatics research capabilities with BioMysteryBench | https://www.anthropic.com/research/Evaluating-Claude-For-Bioinformatics-With-BioMysteryBench
 - [x] 2026-04-24 | Research | Project Deal | https://www.anthropic.com/features/project-deal
 - [x] 2026-04-22 | Economic Research | Announcing the Anthropic Economic Index Survey | https://www.anthropic.com/research/economic-index-survey-announcement
-- [ ] 2026-04-22 | Economic Research | What 81,000 people told us about the economics of AI | https://www.anthropic.com/research/81k-economics
+- [x] 2026-04-22 | Economic Research | What 81,000 people told us about the economics of AI | https://www.anthropic.com/research/81k-economics
 - [ ] 2026-04-14 | Alignment | Automated Alignment Researchers: Using large language models to scale scalable oversight | https://www.anthropic.com/research/automated-alignment-researchers
 - [ ] 2026-04-09 | Policy | Trustworthy agents in practice | https://www.anthropic.com/research/trustworthy-agents
 - [ ] 2026-04-02 | Interpretability | Emotion concepts and their function in a large language model | https://www.anthropic.com/research/emotion-concepts-function

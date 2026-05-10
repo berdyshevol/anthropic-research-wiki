@@ -4,7 +4,7 @@ title: Anthropic Interviewer
 slug: anthropic-interviewer
 created: 2026-05-10
 updated: 2026-05-10
-sources: [economic-index-survey-announcement, claude-personal-guidance]
+sources: [economic-index-survey-announcement, claude-personal-guidance, 81k-economics]
 tags: [product, anthropic, survey-tool]
 ---
 
@@ -14,7 +14,7 @@ An Anthropic-built tool for conducting structured interviews and surveys with pe
 
 ## What we know
 
-- **Used to administer the Anthropic Economic Index Survey** — a monthly first-hand labor-impact survey of randomly selected [Claude](claude.md) users. The Survey covers task reassignment, productivity gains, hiring/role shifts, future expectations, and desired economic transitions ([economic-index-survey-announcement](../sources/economic-index-survey-announcement.md)).
+- **Used to administer the Anthropic Economic Index Survey** — a monthly first-hand labor-impact survey of randomly selected [Claude](claude.md) users. The Survey covers task reassignment, productivity gains, hiring/role shifts, future expectations, and desired economic transitions ([economic-index-survey-announcement](../sources/economic-index-survey-announcement.md)). The first published analysis using this instrument processed **80,508 December 2025 respondents** ([81k-economics](../sources/81k-economics.md)).
 - **Has its own privacy regime** — the source notes a "Supplemental Privacy Policy for Anthropic Interviewer" governing data processing for survey responses, with de-identified responses eligible for inclusion in published findings only with user opt-in ([economic-index-survey-announcement](../sources/economic-index-survey-announcement.md)).
 - **Proposed as the bridge from "what people ask" to "what people then do"** in the personal-guidance study: the authors of [How people ask Claude for personal guidance](../sources/claude-personal-guidance.md) propose Interviewer for post-guidance interviews to measure real-world outcomes ([claude-personal-guidance](../sources/claude-personal-guidance.md)).
 
@@ -23,6 +23,7 @@ An Anthropic-built tool for conducting structured interviews and surveys with pe
 ## Sources
 
 - [Announcing the Anthropic Economic Index Survey](../sources/economic-index-survey-announcement.md)
+- [What 81,000 people told us about the economics of AI](../sources/81k-economics.md)
 - [How people ask Claude for personal guidance](../sources/claude-personal-guidance.md)
 
 ## Related

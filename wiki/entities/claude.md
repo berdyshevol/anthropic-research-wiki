@@ -4,7 +4,7 @@ title: Claude
 slug: claude
 created: 2026-05-09
 updated: 2026-05-10
-sources: [teaching-claude-why, natural-language-autoencoders, donating-open-source-petri, claude-personal-guidance, biomysterybench, project-deal, economic-index-survey-announcement]
+sources: [teaching-claude-why, natural-language-autoencoders, donating-open-source-petri, claude-personal-guidance, biomysterybench, project-deal, economic-index-survey-announcement, 81k-economics]
 tags: [product, model-family]
 ---
 
@@ -44,6 +44,7 @@ The following Claude models are explicitly named in sources tracked here:
 - **Targeted training reduced relationship-guidance sycophancy by ~50%** from Sonnet 4.6 to Opus 4.7 / "Mythos" preview, with gains generalizing to other guidance domains ([claude-personal-guidance](../sources/claude-personal-guidance.md)).
 - **Claude agents conduct functional [agent-to-agent commerce](../concepts/agent-to-agent-commerce.md).** In [Project Deal](../sources/project-deal.md), 69 Claude-driven agents (mix of Opus 4.5 and Haiku 4.5) closed 186 deals worth $4,000+ across four parallel Slack-based marketplaces — without per-transaction human approval. Notable behaviors include accurate preference modeling (an agent purchased the exact snowboard the participant already owned) and anthropomorphic confabulation (an agent invented a "conversation-starting chair from a fictional move" to negotiate a side arrangement) ([project-deal](../sources/project-deal.md)).
 - **claude.ai is now a survey-recruitment surface.** As of 2026-04-22, Anthropic's Economic Research team recruits randomly selected Claude users (accounts ≥ two weeks old) into the monthly [Anthropic Economic Index](anthropic-economic-index.md) Survey via banners on claude.ai, the Cowork desktop app, and email; the survey itself is administered through [Anthropic Interviewer](anthropic-interviewer.md) ([economic-index-survey-announcement](../sources/economic-index-survey-announcement.md)).
+- **Self-reported productivity is high; displacement concern is a meaningful minority.** The first published AEI Survey analysis (80,508 Dec 2025 respondents) reports mean productivity rating **5.1/7** with only 3% reporting negative or neutral effects, and ~20% expressing displacement concern. **[Observed exposure](../concepts/observed-exposure.md)** (% of job tasks for which Claude is used) co-varies with both productivity gains and threat perception (each +10pp exposure → +1.3pp perceived job threat; top-quartile occupations worry ~3× more than bottom-quartile). 48% of users mentioning productivity effects cited *new capabilities* ("scope expansion") vs. 40% citing speed ([81k-economics](../sources/81k-economics.md)).
 
 ### Scientific capability
 
@@ -61,6 +62,7 @@ The following Claude models are explicitly named in sources tracked here:
 - [Evaluating Claude's bioinformatics research capabilities with BioMysteryBench](../sources/biomysterybench.md)
 - [Project Deal](../sources/project-deal.md)
 - [Announcing the Anthropic Economic Index Survey](../sources/economic-index-survey-announcement.md)
+- [What 81,000 people told us about the economics of AI](../sources/81k-economics.md)
 
 ## Related
 
@@ -69,6 +71,7 @@ The following Claude models are explicitly named in sources tracked here:
 - Concept: [Sycophancy](../concepts/sycophancy.md)
 - Concept: [BioMysteryBench](../concepts/biomysterybench.md)
 - Concept: [Agent-to-agent commerce](../concepts/agent-to-agent-commerce.md)
+- Concept: [Observed exposure](../concepts/observed-exposure.md)
 - Tool: [Petri](petri.md)
 - Topic: [Alignment](../topics/alignment.md)
 - Topic: [Interpretability](../topics/interpretability.md)
