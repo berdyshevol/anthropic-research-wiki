@@ -964,3 +964,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T22:09:37Z] step-3 | saved raw/2022-12-19-discovering-language-model-behaviors-with-model-written-evaluations.md
 [2026-05-10T22:17:04Z] step-4 | wrote source page + 2 new concepts + 7 page updates
 [2026-05-10T22:17:20Z] step-5 | tasks.md updated
+[2026-05-10T22:17:35Z] step-6 | committed fd8c91a
+[2026-05-10T22:17:35Z] step-7 | done Discovering Language Model Behaviors with Model-Written Evaluations
+[2026-05-10T22:18:10Z] step-0 | setup ok
+[2026-05-10T22:18:11Z] step-1 | picked 2022-12-15 Constitutional AI: Harmlessness from AI Feedback
+[2026-05-10T22:18:12Z] step-2 | slug=constitutional-ai-harmlessness-from-ai-feedback
+[2026-05-10T22:19:30Z] step-3 | saved raw/2022-12-15-constitutional-ai-harmlessness-from-ai-feedback.md
+[2026-05-10T22:24:08Z] step-4 | wrote source page; updated concepts/constitutional-ai.md, topics/alignment.md, index.md, wiki log
+[2026-05-10T22:24:30Z] step-5 | tasks.md updated
