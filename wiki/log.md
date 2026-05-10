@@ -4,6 +4,10 @@ Append-only chronological log of wiki maintenance. Most recent entries on top.
 
 Format: `## [YYYY-MM-DD] op | Title` followed by one or more bullet lines.
 
+## [2026-05-10] ingest | Trustworthy agents in practice
+- Created: sources/trustworthy-agents.md, concepts/agents.md, concepts/prompt-injection.md
+- Updated: topics/policy.md (new "Engineering side: trustworthy agents" section, source list, related concepts), entities/claude.md (self-check-calibration + Plan Mode bullets under "Behavior in real usage", new source, agents/prompt-injection in Related), index.md (new source, two new concepts, refreshed Policy topic one-liner)
+
 ## [2026-05-10] ingest | Automated Alignment Researchers: Using large language models to scale scalable oversight
 - Created: sources/automated-alignment-researchers.md, concepts/scalable-oversight.md, concepts/automated-alignment-researchers.md, concepts/weak-to-strong-supervision.md
 - Updated: topics/alignment.md (new "Scaling alignment research itself" section, source list, related concepts), entities/claude.md (Opus 4.6 as AAR worker, Sonnet 4 production-scale-no-gain note, AAR-as-worker bullet under Alignment training, new source, related concepts), index.md (new source, three new concepts, refreshed Alignment topic one-liner)

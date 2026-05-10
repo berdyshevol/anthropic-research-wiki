@@ -4,7 +4,7 @@ title: Policy
 slug: policy
 created: 2026-05-10
 updated: 2026-05-10
-sources: [anthropic-institute-agenda, project-deal]
+sources: [anthropic-institute-agenda, project-deal, trustworthy-agents]
 tags: [policy]
 ---
 
@@ -23,14 +23,29 @@ As of 2026-05, Anthropic's policy-adjacent research is being consolidated under 
 
 The agenda is described as "a living agenda, rather than a fixed one," and TAI's outputs are framed as "important inputs" to Anthropic's Long-Term Benefit Trust (LTBT) ([anthropic-institute-agenda](../sources/anthropic-institute-agenda.md)).
 
+## Engineering side: trustworthy agents
+
+The policy framing has an engineering counterpart in [Trustworthy agents in practice](../sources/trustworthy-agents.md), which treats AI [agents](../concepts/agents.md) as "a new frontier for governance" and lays out a five-principle framework (humans in control, value alignment, secured interactions, transparency, privacy) plus a **four-layer model of agent architecture** — model + harness + tools + environment — under the rule that "agent behavior depends on all four layers working together" ([trustworthy-agents](../sources/trustworthy-agents.md)). On security, the source flatly states that "**no single line of defense is enough to guarantee protection**" against [prompt injection](../concepts/prompt-injection.md), motivating multi-layer defenses ([trustworthy-agents](../sources/trustworthy-agents.md)).
+
+At the ecosystem level, the source proposes three moves to make agent governance tractable across vendors ([trustworthy-agents](../sources/trustworthy-agents.md)):
+
+1. **Standardized benchmarks** for prompt-injection resistance and uncertainty surfacing, with NIST's Center for AI Standards and Innovation (CAISI) as coordinator.
+2. **Industry-wide evidence sharing** on agent usage and failure modes — the agent-behavior analog of what the [Anthropic Economic Index](../entities/anthropic-economic-index.md) does for labor-market signals.
+3. **Open standards** such as the **Model Context Protocol**, which Anthropic donated to the Linux Foundation's Agentic AI Foundation as a way to embed security into shared infrastructure rather than concentrating it in any single vendor's stack.
+
+This complements [The Anthropic Institute](../entities/the-anthropic-institute.md)'s "AI Systems in the Wild" pillar, where **autonomous agent governance** and **norms for agent-to-agent interaction** are named research directions ([anthropic-institute-agenda](../sources/anthropic-institute-agenda.md)) — the engineering source provides Anthropic's current product-side answer to those policy questions.
+
 ## Sources contributing to this topic
 
 - [Focus areas for The Anthropic Institute](../sources/anthropic-institute-agenda.md) — 2026-05-07 — TAI's four-pillar research agenda.
 - [Project Deal](../sources/project-deal.md) — 2026-04-24 — 69-employee marketplace experiment in agent-to-agent commerce; Opus-vs-Haiku capability gap is real but imperceptible to users.
+- [Trustworthy agents in practice](../sources/trustworthy-agents.md) — 2026-04-09 — five-principle, four-layer (model/harness/tools/environment) framework for engineering trustworthy agents; ecosystem recommendations for benchmarks, evidence sharing, and open standards (MCP).
 
 ## Related concepts
 
+- [AI agents](../concepts/agents.md)
 - [Agent-to-agent commerce](../concepts/agent-to-agent-commerce.md)
+- [Prompt injection](../concepts/prompt-injection.md)
 
 ## Related entities
 

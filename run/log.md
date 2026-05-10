@@ -81,3 +81,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T04:51:21Z] step-3 | raw exists, skipping
 [2026-05-10T04:56:46Z] step-4 | wrote source page + 3 concepts (scalable-oversight, automated-alignment-researchers, weak-to-strong-supervision); updated topics/alignment.md, entities/claude.md, index.md, wiki log
 [2026-05-10T04:56:57Z] step-5 | tasks.md updated
+[2026-05-10T04:57:05Z] step-6 | committed 0cbdaf0
+[2026-05-10T04:57:06Z] step-7 | done Automated Alignment Researchers: Using large language models to scale scalable oversight
+[2026-05-10T04:57:36Z] step-0 | setup ok
+[2026-05-10T04:57:37Z] step-1 | picked 2026-04-09 Trustworthy agents in practice
+[2026-05-10T04:57:38Z] step-2 | slug=trustworthy-agents
+[2026-05-10T04:57:39Z] step-3 | raw exists, skipping
+[2026-05-10T05:02:14Z] step-4 | wrote source page + 2 concepts (agents, prompt-injection); updated topics/policy.md, entities/claude.md, index.md, wiki log
+[2026-05-10T05:02:23Z] step-5 | tasks.md updated
