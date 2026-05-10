@@ -692,3 +692,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T16:05:00Z] step-3 | saved raw/2024-10-01-circuits-updates-sept-2024.md
 [2026-05-10T16:25:00Z] step-4 | wrote source page + new concept (successor-heads); updated topics/interpretability.md, concepts/sparse-autoencoders.md, index.md, wiki log
 [2026-05-10T16:25:30Z] step-5 | tasks.md updated
+[2026-05-10T16:26:00Z] step-6 | committed a48da67
+[2026-05-10T16:26:01Z] step-7 | done Circuits Updates – September 2024
+[2026-05-10T15:48:21Z] step-0 | setup ok
+[2026-05-10T15:48:30Z] step-1 | picked 2024-09-06 Circuits Updates – August 2024
+[2026-05-10T15:48:31Z] step-2 | slug=circuits-updates-august-2024
+[2026-05-10T15:52:00Z] step-3 | saved raw/2024-09-06-circuits-updates-august-2024.md
+[2026-05-10T16:25:00Z] step-4 | wrote source page + new concept (sae-evals); updated concepts/sparse-autoencoders.md, topics/interpretability.md, index.md, wiki log
+[2026-05-10T16:25:30Z] step-5 | tasks.md updated
