@@ -4,13 +4,13 @@ title: Linear Representation Hypothesis
 slug: linear-representation-hypothesis
 created: 2026-05-10
 updated: 2026-05-10
-sources: [circuits-updates-july-2024]
+sources: [probes-catch-sleeper-agents, circuits-updates-july-2024]
 tags: [interpretability, foundations, sparse-autoencoders, multidimensional-features]
 ---
 
 # Linear Representation Hypothesis
 
-**The conjecture that neural-network representations are mathematically linear** — features compose by vector addition and feature intensity is encoded by vector magnitude — and the substrate every named-direction interpretability method in the wiki implicitly relies on. The earliest ingested treatment is [Circuits Updates – July 2024](../sources/circuits-updates-july-2024.md) Section 2, where Chris Olah revisits and refines an earlier definition from *Toy Models of Superposition*.
+**The conjecture that neural-network representations are mathematically linear** — features compose by vector addition and feature intensity is encoded by vector magnitude — and the substrate every named-direction interpretability method in the wiki implicitly relies on. The earliest ingested *formal articulation* is [Circuits Updates – July 2024](../sources/circuits-updates-july-2024.md) Section 2, where Chris Olah revisits and refines an earlier definition from *Toy Models of Superposition*. The wiki's earliest ingested *empirical exemplar* applied to a defection-relevant signal in a Claude-equivalent model is [Simple probes can catch sleeper agents](../sources/probes-catch-sleeper-agents.md) (2024-04-23, ~3 months before the formal articulation): a single d-model direction in the middle residual stream, built from generic contrast pairs, separates defection-trigger prompts from non-trigger prompts at AUROC > 99% on Claude-2-equivalent sleeper-agent models — see [defection probes](defection-probes.md).
 
 ## Why Anthropic re-defined the hypothesis
 
@@ -57,10 +57,12 @@ Binary "memorization features" may be an exception that does not continuously sc
 
 ## Sources
 
-- [Circuits Updates – July 2024](../sources/circuits-updates-july-2024.md) — 2024-07-31 — wiki's earliest ingested source overall and the founding refinement of the Linear Representation Hypothesis from the original *Toy Models of Superposition* statement; introduces the Composition as Addition + Intensity as Scaling formulation, the Almost Linear Readability candidate criterion, and the linear-multidimensional-features admissibility framework.
+- [Simple probes can catch sleeper agents](../sources/probes-catch-sleeper-agents.md) — 2024-04-23 — wiki's earliest ingested empirical exemplar of the hypothesis applied to a *defection-relevant* signal in a Claude-equivalent model; load-bearing empirical predecessor (~3 months before) the founding formal articulation generalizes from. Single d-model contrast-pair direction at the final-prompt token in middle residual layers separates defection-trigger from non-defection prompts at AUROC > 99%; PCA finds the trigger direction is the *most variance-explaining* axis on the relevant contrast set; null result on the unmodified base model.
+- [Circuits Updates – July 2024](../sources/circuits-updates-july-2024.md) — 2024-07-31 — founding *formal articulation* of the Linear Representation Hypothesis as a refinement of the original *Toy Models of Superposition* statement; introduces the Composition as Addition + Intensity as Scaling formulation, the Almost Linear Readability candidate criterion, and the linear-multidimensional-features admissibility framework.
 
 ## Related
 
+- Concept: [Defection probes](defection-probes.md) — the wiki's earliest ingested empirical exemplar of the hypothesis applied to a defection-relevant signal in a Claude-equivalent model.
 - Concept: [Sparse autoencoders](sparse-autoencoders.md) — the primary tool for finding directions that satisfy the hypothesis on real models.
 - Concept: [Feature steering](feature-steering.md) — the steering primitive is a direct exercise of Composition as Addition + Intensity as Scaling.
 - Concept: [Persona vectors](persona-vectors.md), [Emotion vectors](emotion-vectors.md), [Assistant Axis](assistant-axis.md) — named-direction methods that depend on the hypothesis.

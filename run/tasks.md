@@ -104,7 +104,7 @@ The agent (see [process_link.md](process_link.md)) picks the topmost `[ ]` entry
 - [x] 2024-06-06 | Policy | Testing and mitigating elections-related risks | https://www.anthropic.com/news/testing-and-mitigating-elections-related-risks
 - [x] 2024-05-21 | Interpretability | Mapping the Mind of a Large Language Model | https://www.anthropic.com/research/mapping-mind-language-model
 - [x] 2024-04-26 | Interpretability | Circuits Updates – April 2024 | https://www.anthropic.com/research/circuits-updates-april-2024
-- [ ] 2024-04-23 | Alignment | Simple probes can catch sleeper agents | https://www.anthropic.com/research/probes-catch-sleeper-agents
+- [x] 2024-04-23 | Alignment | Simple probes can catch sleeper agents | https://www.anthropic.com/research/probes-catch-sleeper-agents
 - [ ] 2024-04-09 | Societal Impacts | Measuring the Persuasiveness of Language Models | https://www.anthropic.com/research/measuring-model-persuasiveness
 - [ ] 2024-04-02 | Alignment | Many-shot jailbreaking | https://www.anthropic.com/research/many-shot-jailbreaking
 - [ ] 2024-03-08 | Interpretability | Reflections on Qualitative Research | ???

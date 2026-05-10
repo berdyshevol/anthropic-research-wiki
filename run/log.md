@@ -764,3 +764,12 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T17:32:30Z] step-3 | saved raw/2024-04-26-circuits-updates-april-2024.md
 [2026-05-10T17:55:00Z] step-4 | wrote source page; updated topics/interpretability.md (re-anchored as wiki earliest), concepts/sparse-autoencoders.md (re-anchored as wiki earliest SAE source), sources/circuits-updates-june-2024.md (April update as direct predecessor; cited-by-name framing), sources/mapping-mind-language-model.md (demoted from earliest overall to second-earliest), index.md (Interpretability topic one-liner re-anchored, Mapping the Mind demoted, new April source list entry, Sparse autoencoders concept one-liner re-anchored), wiki log entry
 [2026-05-10T17:55:30Z] step-5 | tasks.md updated
+[2026-05-10T17:56:00Z] step-6 | committed 0e45a2a
+[2026-05-10T17:56:01Z] step-7 | done Circuits Updates – April 2024
+
+[2026-05-10T17:43:18Z] step-0 | setup ok
+[2026-05-10T17:43:18Z] step-1 | picked 2024-04-23 Simple probes can catch sleeper agents
+[2026-05-10T17:43:18Z] step-2 | slug=probes-catch-sleeper-agents
+[2026-05-10T17:43:18Z] step-3 | saved raw/2024-04-23-probes-catch-sleeper-agents.md
+[2026-05-10T18:18:25Z] step-4 | wrote source page + new defection-probes concept page; updated linear-representation-hypothesis (new earliest empirical exemplar), entities/claude.md (new Claude 2 bullet), topics/alignment.md (re-anchored as wiki earliest alignment-topic source), index.md (Alignment topic one-liner re-anchored + new Sources bottom entry + new Defection probes concept entry), wiki log entry
+[2026-05-10T18:18:30Z] step-5 | tasks.md updated
