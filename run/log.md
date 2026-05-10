@@ -564,3 +564,12 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T12:53:08Z] step-3 | saved raw/2025-03-13-auditing-hidden-objectives.md
 [2026-05-10T13:02:50Z] step-4 | wrote source page + concepts/alignment-audits.md; updated topics/alignment.md, topics/interpretability.md, concepts/sycophancy.md, concepts/persona-selection-model.md, concepts/natural-language-autoencoders.md, entities/petri.md, entities/claude.md, index.md, wiki log
 [2026-05-10T13:03:03Z] step-5 | tasks.md updated
+[2026-05-10T13:03:16Z] step-6 | committed 9a404e1
+[2026-05-10T13:03:17Z] step-7 | done Auditing language models for hidden objectives
+
+[2026-05-10T13:03:59Z] step-0 | setup ok
+[2026-05-10T13:04:00Z] step-1 | picked 2025-02-25 Forecasting rare language model behaviors
+[2026-05-10T13:04:01Z] step-2 | slug=forecasting-rare-behaviors
+[2026-05-10T13:05:30Z] step-3 | saved raw/2025-02-25-forecasting-rare-behaviors.md
+[2026-05-10T13:18:00Z] step-4 | wrote source page + concepts/rare-behavior-forecasting.md; updated topics/alignment.md, concepts/agentic-misalignment.md, entities/claude.md, index.md, wiki log
+[2026-05-10T13:18:30Z] step-5 | tasks.md updated
