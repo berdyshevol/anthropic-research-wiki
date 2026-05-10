@@ -195,3 +195,7 @@ Format: `## [YYYY-MM-DD] op | Title` followed by one or more bullet lines.
 ## [2026-05-09] ingest | Teaching Claude why
 - Created: sources/teaching-claude-why.md, topics/alignment.md, concepts/agentic-misalignment.md, entities/claude.md
 - Updated: index.md (added topic, source, concept, entity entries)
+
+## [2025-09-15] ingest (alias) | Anthropic Economic Index: Tracking AI's role in the US and global economy
+- Created: sources/anthropic-economic-index-september-2025-report.md (alias of canonical sources/economic-index-geography.md; second URL Anthropic publishes the same Sep 15 2025 report under)
+- Updated: sources/economic-index-geography.md (alias note + authors backfill from new fetch), index.md (alias source entry inserted at 2025-09-15 reverse-chron position)

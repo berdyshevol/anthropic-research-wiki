@@ -403,3 +403,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T10:01:30Z] step-3 | saved raw/2025-09-15-economic-index-geography.md
 [2026-05-10T10:08:00Z] step-4 | wrote source page; updated entities/anthropic-economic-index.md, concepts/anthropic-ai-usage-index.md, topics/economic-research.md, sources/anthropic-economic-index-january-2026-report.md, index.md, wiki log
 [2026-05-10T10:08:30Z] step-5 | tasks.md updated
+[2026-05-10T10:09:00Z] step-6 | committed 82c1b73
+[2026-05-10T10:09:01Z] step-7 | done Anthropic Economic Index report: Uneven geographic and enterprise AI adoption
+[2026-05-10T10:09:11Z] step-0 | setup ok
+[2026-05-10T10:09:30Z] step-1 | picked 2025-09-15 Anthropic Economic Index: Tracking AI's role in the US and global economy
+[2026-05-10T10:09:35Z] step-2 | slug=anthropic-economic-index-september-2025-report
+[2026-05-10T10:11:30Z] step-3 | saved raw/2025-09-15-anthropic-economic-index-september-2025-report.md
+[2026-05-10T10:13:00Z] step-4 | wrote alias source page; updated sources/economic-index-geography.md, index.md, wiki log (no concept/entity/topic edits — full synthesis already integrated under canonical slug on prior task)
+[2026-05-10T10:13:10Z] step-5 | tasks.md updated

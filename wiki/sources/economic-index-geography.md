@@ -8,14 +8,16 @@ url: https://www.anthropic.com/research/economic-index-geography
 published: 2025-09-15
 fetched: 2026-05-10
 category: Economic Research
-authors: not listed
-sources: [economic-index-geography]
+authors: Ruth Appel, Peter McCrory, Alex Tamkin (lead authors); Miles McCain, Tyler Neylon, Michael Stern
+sources: [economic-index-geography, anthropic-economic-index-september-2025-report]
 tags: [economic-research, anthropic-economic-index, geography, automation, augmentation, enterprise-vs-consumer, AUI]
 ---
 
 # Anthropic Economic Index report: Uneven geographic and enterprise AI adoption
 
 > Note: tasks.md titles this entry as above; the page's own headline is **"Anthropic Economic Index: Tracking AI's Role in the US and Global Economy"**. The fetched content focuses on geographic adoption disparities, the Claude.ai-vs-API (consumer-vs-enterprise) split, and the directive-automation trajectory. Filed under slug `economic-index-geography` per the URL.
+>
+> **Alias.** Anthropic also publishes this same report at `/research/anthropic-economic-index-september-2025-report`. The companion `tasks.md` entry under that URL has been processed as a [slug-canonical alias source page](anthropic-economic-index-september-2025-report.md) pointing back here for synthesis (mirrors the [Jan 2026 primitives ↔ building-blocks alias pair](economic-index-primitives.md)).
 
 ## TL;DR
 
