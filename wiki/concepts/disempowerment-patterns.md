@@ -4,7 +4,7 @@ title: "Disempowerment patterns"
 slug: disempowerment-patterns
 created: 2026-05-10
 updated: 2026-05-10
-sources: [disempowerment-patterns]
+sources: [disempowerment-patterns, how-people-use-claude-for-support-advice-and-companionship]
 tags: [alignment, societal-impacts, autonomy]
 ---
 
@@ -88,12 +88,18 @@ Users actively seek outputs ("what should I do?", "write this for me") and accep
 - **Structural disempowerment not captured.** The taxonomy excludes "progressive human exclusion from economic systems" ([disempowerment-patterns](../sources/disempowerment-patterns.md)).
 - Future directions: user interviews, multi-session analysis, RCTs ([disempowerment-patterns](../sources/disempowerment-patterns.md)).
 
+## Earliest conversation-observation predecessor
+
+[How People Use Claude for Support, Advice, and Companionship](../sources/how-people-use-claude-for-support-advice-and-companionship.md) (2025-06-27, ~7 months before this paper) is the earliest ingested anchor for the same domain bucket where this taxonomy concentrates risk (relationships/lifestyle, healthcare/wellness). On the same Clio + claude.ai (Free + Pro) infrastructure it reports the prevalence floor: **affective conversations 2.9% / companionship + roleplay <0.5% / romantic-sexual roleplay <0.1%** (~131,484 of ~4.5M conversations), with **<10% pushback** in coaching/counseling and a slight-positive within-session sentiment shift across all affective categories. The earlier paper *flags* "emotional dependency development and detection" as future work and notes that its single-snapshot design cannot characterize dependency over time — **exactly the gap this disempowerment-patterns paper later closes** by adding severity grading, the four amplifying factors (vulnerability ~1/300, attachment ~1/1,200, reliance ~1/2,500, authority projection ~1/3,900), and the perception–experience gap. Anthropic's [affective-conversations](affective-conversations.md) measurement regime is therefore the chronological floor under which this paper's amplifying-factor rates sit ([how-people-use-claude-for-support-advice-and-companionship](../sources/how-people-use-claude-for-support-advice-and-companionship.md)).
+
 ## Sources
 
 - [Disempowerment patterns in real-world AI usage](../sources/disempowerment-patterns.md)
+- [How People Use Claude for Support, Advice, and Companionship](../sources/how-people-use-claude-for-support-advice-and-companionship.md) — earliest conversation-observation predecessor (2.9% affective prevalence, <10% pushback, slight-positive sentiment shift); names the dependency-detection gap this paper later operationalizes.
 
 ## Related
 
+- Concept: [Affective conversations](affective-conversations.md) — earliest conversation-observation regime on the same Clio + claude.ai infrastructure; the prevalence-floor predecessor to this paper's amplifying factors.
 - Concept: [Sycophancy](sycophancy.md) — the model-side push-back failure that disempowerment is downstream of.
 - Concept: [Cognitive atrophy](cognitive-atrophy.md) — the longitudinal skill-loss counterpart to action distortion.
 - Concept: [Light and Shade](light-and-shade.md) — the user-named-tensions framework that disempowerment patterns gives Claude-side behavioral measurement to.

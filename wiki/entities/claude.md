@@ -4,7 +4,7 @@ title: Claude
 slug: claude
 created: 2026-05-09
 updated: 2026-05-10
-sources: [teaching-claude-why, natural-language-autoencoders, donating-open-source-petri, claude-personal-guidance, biomysterybench, project-deal, economic-index-survey-announcement, 81k-economics, automated-alignment-researchers, trustworthy-agents, emotion-concepts-function, how-australia-uses-claude, economic-index-march-2026-report, introducing-anthropic-science, long-running-claude, vibe-physics, 81k-interviews, mozilla-firefox-security, labor-market-impacts, deprecation-updates-opus-3, persona-selection-model, ai-fluency-index, measuring-agent-autonomy, india-brief-economic-index, ai-assistance-coding-skills, claude-new-constitution, anthropic-economic-index-january-2026-report, next-generation-constitutional-classifiers, bloom, project-vend-2, anthropic-interviewer, how-ai-is-transforming-work-at-anthropic, estimating-productivity-gains, prompt-injection-defenses, emergent-misalignment-reward-hacking, project-fetch-robot-dog, deprecation-commitments, introspection, economic-policy-responses, petri-open-source-auditing, building-ai-cyber-defenders, anthropic-education-report-how-educators-use-claude, end-subset-conversations, persona-vectors]
+sources: [teaching-claude-why, natural-language-autoencoders, donating-open-source-petri, claude-personal-guidance, biomysterybench, project-deal, economic-index-survey-announcement, 81k-economics, automated-alignment-researchers, trustworthy-agents, emotion-concepts-function, how-australia-uses-claude, economic-index-march-2026-report, introducing-anthropic-science, long-running-claude, vibe-physics, 81k-interviews, mozilla-firefox-security, labor-market-impacts, deprecation-updates-opus-3, persona-selection-model, ai-fluency-index, measuring-agent-autonomy, india-brief-economic-index, ai-assistance-coding-skills, claude-new-constitution, anthropic-economic-index-january-2026-report, next-generation-constitutional-classifiers, bloom, project-vend-2, anthropic-interviewer, how-ai-is-transforming-work-at-anthropic, estimating-productivity-gains, prompt-injection-defenses, emergent-misalignment-reward-hacking, project-fetch-robot-dog, deprecation-commitments, introspection, economic-policy-responses, petri-open-source-auditing, building-ai-cyber-defenders, anthropic-education-report-how-educators-use-claude, end-subset-conversations, persona-vectors, how-people-use-claude-for-support-advice-and-companionship]
 tags: [product, model-family]
 ---
 
@@ -47,6 +47,7 @@ The following Claude models are explicitly named in sources tracked here:
 
 ### Behavior in real usage
 
+- **Earliest ingested measurement of how Claude is *emotionally* used.** [How People Use Claude for Support, Advice, and Companionship](../sources/how-people-use-claude-for-support-advice-and-companionship.md) (2025-06-27, ~10 months before the personal-guidance paper) measures [affective conversations](../concepts/affective-conversations.md) on a ~4.5M-conversation Free + Pro Claude.ai sample via Clio. **Affective conversations are 2.9% of all conversations; companionship + roleplay <0.5%; romantic/sexual roleplay <0.1%** (131,484 conversations after content-creation and short-roleplay exclusions). Claude pushes back in **<10%** of coaching/counseling conversations — primarily for safety (dangerous weight loss, self-harm, requests for professional therapy/medical diagnosis, sexually explicit content), with frequent referral to professionals. Within-session expressed user sentiment shifts **slightly more positive** from first three to last three user messages across all affective categories — explicitly caveated as a measurement of expressed language, not validated psychological state. External partner: **ThroughLine** (online crisis-support provider) for mental-health safeguards and referral testing. The earliest chronological floor under the [Light-and-Shade](../concepts/light-and-shade.md) Emotional-Support-vs-Dependency tension and the [disempowerment-patterns](../concepts/disempowerment-patterns.md) attachment / reliance amplifying factors ([how-people-use-claude-for-support-advice-and-companionship](../sources/how-people-use-claude-for-support-advice-and-companionship.md)).
 - **Personal guidance is ~6% of claude.ai conversations** as of March–April 2026, with health/wellness, professional/career, relationships, and personal finance covering 76% of those conversations ([claude-personal-guidance](../sources/claude-personal-guidance.md)).
 - **Sycophancy in deployed Claude is domain-dependent.** Across personal-guidance conversations, the rate is ~9% overall, 25% in relationships, 38% in spirituality. See [sycophancy](../concepts/sycophancy.md) for the operational definition and trigger patterns ([claude-personal-guidance](../sources/claude-personal-guidance.md)).
 - **Targeted training reduced relationship-guidance sycophancy by ~50%** from Sonnet 4.6 to Opus 4.7 / "Mythos" preview, with gains generalizing to other guidance domains ([claude-personal-guidance](../sources/claude-personal-guidance.md)).
@@ -116,6 +117,7 @@ The following Claude models are explicitly named in sources tracked here:
 - [Natural Language Autoencoders: Turning Claude's Thoughts into Text](../sources/natural-language-autoencoders.md)
 - [Donating our open-source alignment tool](../sources/donating-open-source-petri.md)
 - [How people ask Claude for personal guidance](../sources/claude-personal-guidance.md)
+- [How People Use Claude for Support, Advice, and Companionship](../sources/how-people-use-claude-for-support-advice-and-companionship.md)
 - [Evaluating Claude's bioinformatics research capabilities with BioMysteryBench](../sources/biomysterybench.md)
 - [Project Deal](../sources/project-deal.md)
 - [Announcing the Anthropic Economic Index Survey](../sources/economic-index-survey-announcement.md)
@@ -162,6 +164,7 @@ The following Claude models are explicitly named in sources tracked here:
 - Concept: [Agentic misalignment](../concepts/agentic-misalignment.md)
 - Concept: [Natural Language Autoencoders](../concepts/natural-language-autoencoders.md)
 - Concept: [Sycophancy](../concepts/sycophancy.md)
+- Concept: [Affective conversations](../concepts/affective-conversations.md)
 - Concept: [BioMysteryBench](../concepts/biomysterybench.md)
 - Concept: [Agent-to-agent commerce](../concepts/agent-to-agent-commerce.md)
 - Concept: [Observed exposure](../concepts/observed-exposure.md)

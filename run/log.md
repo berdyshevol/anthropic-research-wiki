@@ -438,3 +438,12 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T10:29:30Z] step-3 | saved raw/2025-08-01-persona-vectors.md
 [2026-05-10T10:37:51Z] step-4 | wrote source page + concepts/persona-vectors.md; updated topics/interpretability.md, concepts/emotion-vectors.md, concepts/assistant-axis.md, concepts/persona-selection-model.md, concepts/inoculation-prompting.md, concepts/sycophancy.md, entities/anthropic-fellow-program.md, entities/claude.md, index.md, wiki log
 [2026-05-10T10:38:04Z] step-5 | tasks.md updated
+[2026-05-10T10:38:21Z] step-6 | committed d73d20a
+[2026-05-10T10:38:22Z] step-7 | done Persona vectors: Monitoring and controlling character traits in language models
+
+[2026-05-10T10:39:00Z] step-0 | setup ok
+[2026-05-10T10:39:01Z] step-1 | picked 2025-06-27 How people use Claude for support, advice, and companionship
+[2026-05-10T10:39:02Z] step-2 | slug=how-people-use-claude-for-support-advice-and-companionship
+[2026-05-10T10:42:30Z] step-3 | saved raw/2025-06-27-how-people-use-claude-for-support-advice-and-companionship.md
+[2026-05-10T11:00:30Z] step-4 | wrote source page + concepts/affective-conversations.md; updated topics/societal-impacts.md, concepts/sycophancy.md, concepts/light-and-shade.md, concepts/disempowerment-patterns.md, entities/claude.md, sources/claude-personal-guidance.md, sources/disempowerment-patterns.md, sources/81k-interviews.md, index.md, wiki log
+[2026-05-10T11:00:35Z] step-5 | tasks.md updated
