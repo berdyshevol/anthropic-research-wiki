@@ -492,3 +492,12 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T11:29:48Z] step-3 | saved raw/2025-05-29-open-source-circuit-tracing.md
 [2026-05-10T11:34:18Z] step-4 | wrote source page + concepts/circuit-tracing.md + entities/neuronpedia.md; updated topics/interpretability.md, entities/anthropic-fellow-program.md, sources/assistant-axis.md, index.md, wiki log
 [2026-05-10T11:34:33Z] step-5 | tasks.md updated
+[2026-05-10T11:34:45Z] step-6 | committed e05be9d
+[2026-05-10T11:34:46Z] step-7 | done Open-sourcing circuit tracing tools
+
+[2026-05-10T11:35:33Z] step-0 | setup ok
+[2026-05-10T11:35:34Z] step-1 | picked 2025-04-28 Anthropic Economic Index: AI's impact on software development
+[2026-05-10T11:35:35Z] step-2 | slug=impact-software-development
+[2026-05-10T11:37:13Z] step-3 | saved raw/2025-04-28-impact-software-development.md
+[2026-05-10T11:42:07Z] step-4 | wrote source page; updated entities/anthropic-economic-index.md, topics/economic-research.md, index.md, wiki log (now earliest ingested AEI report)
+[2026-05-10T11:42:27Z] step-5 | tasks.md updated
