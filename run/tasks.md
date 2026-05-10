@@ -37,7 +37,7 @@ The agent (see [process_link.md](process_link.md)) picks the topmost `[ ]` entry
 - [x] 2026-03-05 | Economic Research | Labor market impacts of AI: A new measure and early evidence | https://www.anthropic.com/research/labor-market-impacts
 - [x] 2026-02-25 | Alignment | An update on our model deprecation commitments for Claude Opus 3 | https://www.anthropic.com/research/deprecation-updates-opus-3
 - [x] 2026-02-23 | Alignment | The persona selection model | https://www.anthropic.com/research/persona-selection-model
-- [ ] 2026-02-23 | Announcements | Anthropic Education Report: The AI Fluency Index | https://www.anthropic.com/research/AI-fluency-index
+- [x] 2026-02-23 | Announcements | Anthropic Education Report: The AI Fluency Index | https://www.anthropic.com/research/AI-fluency-index
 - [ ] 2026-02-18 | Societal Impacts | Measuring AI agent autonomy in practice | https://www.anthropic.com/research/measuring-agent-autonomy
 - [ ] 2026-02-16 | Economic Research | India Country Brief: The Anthropic Economic Index | https://www.anthropic.com/research/india-brief-economic-index
 - [ ] 2026-01-29 | Alignment | How AI assistance impacts the formation of coding skills | https://www.anthropic.com/research/AI-assistance-coding-skills

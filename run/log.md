@@ -185,3 +185,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T06:22:13Z] step-3 | saved raw/2026-02-23-persona-selection-model.md
 [2026-05-10T06:27:29Z] step-4 | wrote source page + concepts/persona-selection-model.md; updated topics/alignment.md, concepts/agentic-misalignment.md, concepts/reward-hacking.md, entities/claude.md, index.md, wiki log
 [2026-05-10T06:27:44Z] step-5 | tasks.md updated
+[2026-05-10T06:27:56Z] step-6 | committed b99a317
+[2026-05-10T06:27:57Z] step-7 | done The persona selection model
+[2026-05-10T06:28:34Z] step-0 | setup ok
+[2026-05-10T06:28:35Z] step-1 | picked 2026-02-23 Anthropic Education Report: The AI Fluency Index
+[2026-05-10T06:28:36Z] step-2 | slug=ai-fluency-index
+[2026-05-10T06:30:00Z] step-3 | saved raw/2026-02-23-ai-fluency-index.md
+[2026-05-10T06:42:00Z] step-4 | wrote source page + concepts/ai-fluency.md; updated topics/societal-impacts.md, entities/claude.md, concepts/sycophancy.md, index.md, wiki log
+[2026-05-10T06:42:10Z] step-5 | tasks.md updated
