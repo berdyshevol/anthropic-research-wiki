@@ -161,3 +161,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T06:01:30Z] step-3 | saved raw/2026-03-06-mozilla-firefox-security.md
 [2026-05-10T06:05:00Z] step-4 | wrote source page + 1 concept (ai-vulnerability-research) + 1 entity (frontier-red-team); updated topics/policy.md, entities/claude.md, entities/the-anthropic-institute.md, sources/anthropic-institute-agenda.md, index.md, wiki log
 [2026-05-10T06:05:30Z] step-5 | tasks.md updated
+[2026-05-10T06:06:00Z] step-6 | committed 834dd01
+[2026-05-10T06:06:01Z] step-7 | done Partnering with Mozilla to improve Firefox's security
+[2026-05-10T06:08:05Z] step-0 | setup ok
+[2026-05-10T06:08:06Z] step-1 | picked 2026-03-05 Labor market impacts of AI: A new measure and early evidence
+[2026-05-10T06:08:07Z] step-2 | slug=labor-market-impacts
+[2026-05-10T06:09:25Z] step-3 | saved raw/2026-03-05-labor-market-impacts.md
+[2026-05-10T06:14:23Z] step-4 | wrote source page; updated concepts/observed-exposure.md, topics/economic-research.md, entities/anthropic-economic-index.md, entities/claude.md, sources/81k-economics.md, index.md, wiki log
+[2026-05-10T06:14:37Z] step-5 | tasks.md updated

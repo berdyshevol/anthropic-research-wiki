@@ -4,23 +4,45 @@ title: Observed exposure
 slug: observed-exposure
 created: 2026-05-10
 updated: 2026-05-10
-sources: [81k-economics]
+sources: [labor-market-impacts, 81k-economics]
 tags: [economic-research, metric, labor-market]
 ---
 
 # Observed exposure
 
-A worker-level metric: **the percentage of a respondent's job tasks for which [Claude](../entities/claude.md) is used**. Distinct from prior "AI exposure" measures, which typically estimated *potential* exposure from job-description text; observed exposure is grounded in actual reported usage ([81k-economics](../sources/81k-economics.md)).
+A worker- and occupation-level metric: **the share of a job's tasks for which [Claude](../entities/claude.md) is actually used**, weighted by theoretical capability, work-related usage frequency, automation/augmentation pattern, and task share within the occupation. Distinct from prior "AI exposure" measures, which estimated *potential* exposure from job-description text alone; observed exposure grounds the measure in real Claude.ai usage data ([labor-market-impacts](../sources/labor-market-impacts.md)).
 
 ## What we know
 
-- **Source of the metric.** Originally defined in **Massenkoff and McCrory (2026)** — the "Labor market impacts of AI: A new measure and early evidence" paper (still pending ingest as of 2026-05-10). The [What 81,000 people told us about the economics of AI](../sources/81k-economics.md) report adopts the metric and uses it as the primary independent variable for cross-cuts of survey data ([81k-economics](../sources/81k-economics.md)).
-- **Behaves linearly with displacement concern.** In the 80,508-respondent AEI Survey analysis, each +10 percentage-point increase in observed exposure corresponds to a **+1.3 percentage-point** increase in perceived job threat. Top-quartile exposure occupations express displacement worry roughly **3× more often** than bottom-quartile occupations ([81k-economics](../sources/81k-economics.md)).
+### Definitional source
+
+- **Defined in Massenkoff and McCrory (2026), [Labor market impacts of AI: A new measure and early evidence](../sources/labor-market-impacts.md).** The paper combines three data sources: O*NET task inventories for ~800 US occupations, Claude.ai usage data from the [Anthropic Economic Index](../entities/anthropic-economic-index.md), and Eloundou et al. (2023) theoretical capability scores (the β metric) ([labor-market-impacts](../sources/labor-market-impacts.md)).
+- **Adopted by the AEI Survey 81k-economics analysis.** [What 81,000 people told us about the economics of AI](../sources/81k-economics.md) uses observed exposure as the primary independent variable for cross-cuts of survey data ([81k-economics](../sources/81k-economics.md)).
+
+### Empirical anchors from the defining paper
+
+- **Theoretical-vs-observed gap is large.** Computer & Math: theoretical exposure 94%, observed 33%. ~30% of workers have *zero* coverage in the Claude.ai sample (cooks, mechanics, lifeguards, bartenders) ([labor-market-impacts](../sources/labor-market-impacts.md)).
+- **Usage concentrates where theory predicts.** 97% of work-related Claude usage is in tasks with β ≥ 0.5; only 3% in β = 0 tasks; 68% in β = 1 tasks ([labor-market-impacts](../sources/labor-market-impacts.md)).
+- **Top-line occupations.** Computer Programmers 75%; Data Entry Keyers 67%; Customer Service Representatives high.
+- **Tracks BLS projections in a way theoretical β alone does not.** A +10pp increase in observed exposure corresponds to a −0.6pp change in BLS-projected 2024–2034 employment growth ([labor-market-impacts](../sources/labor-market-impacts.md)).
+- **Demographic profile of high-exposure occupations (Aug–Oct 2022, pre-ChatGPT).** +16pp female; +11pp white; ~2× Asian share; +47% mean earnings; graduate-degree share 17.4% vs. 4.5% ([labor-market-impacts](../sources/labor-market-impacts.md)).
+
+### Subjective–objective relationships
+
+- **Behaves linearly with subjective displacement concern.** In the 80,508-respondent AEI Survey analysis, each +10 percentage-point increase in observed exposure corresponds to a **+1.3 percentage-point** increase in perceived job threat. Top-quartile exposure occupations express displacement worry roughly **3× more often** than bottom-quartile occupations ([81k-economics](../sources/81k-economics.md)).
 - **Co-varies with reported productivity gains.** High-exposure occupations (software developers, management, computer/math) also report the largest self-rated productivity improvements; low-exposure occupations (legal, scientific) report the mildest gains ([81k-economics](../sources/81k-economics.md)).
+- **No corresponding objective-unemployment signal yet.** Difference-in-differences on CPS unemployment 2016–2026 shows the high- vs. low-exposure unemployment gap is statistically indistinguishable from zero post-ChatGPT; tentative ~14% relative reduction in job-finding rates for workers aged 22–25 in exposed occupations ("barely statistically significant") ([labor-market-impacts](../sources/labor-market-impacts.md)). The subjective concern in the survey precedes (and may diverge from) the objective signal in CPS.
+
+### Limitations
+
+- Single-platform usage data; observed exposure is currently built only from Claude.ai conversations.
+- Underlying theoretical capability scores are from early-2023 LLMs; current models exceed them.
+- Threshold at which exposure causes labor-market harm is not yet identified — the paper's top-quartile cut is exploratory ([labor-market-impacts](../sources/labor-market-impacts.md)).
 
 ## Sources
 
-- [What 81,000 people told us about the economics of AI](../sources/81k-economics.md)
+- [Labor market impacts of AI: A new measure and early evidence](../sources/labor-market-impacts.md) — defining source for the metric.
+- [What 81,000 people told us about the economics of AI](../sources/81k-economics.md) — first downstream application.
 
 ## Related
 

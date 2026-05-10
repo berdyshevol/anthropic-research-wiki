@@ -4,7 +4,7 @@ title: Economic Research
 slug: economic-research
 created: 2026-05-10
 updated: 2026-05-10
-sources: [economic-index-survey-announcement, 81k-economics, how-australia-uses-claude, economic-index-march-2026-report]
+sources: [economic-index-survey-announcement, 81k-economics, how-australia-uses-claude, economic-index-march-2026-report, labor-market-impacts]
 tags: [economic-research]
 ---
 
@@ -27,7 +27,7 @@ The first published analysis using the new survey instrument is [What 81,000 peo
 - **Career stage matters.** Early-career workers report higher displacement concern and lower personal-benefit capture (60% vs. 80% for senior professionals) ([81k-economics](../sources/81k-economics.md)).
 - **Productivity-vs-threat relationship is U-shaped on speedup.** Workers reporting *slowdowns* (often creative professionals) feared both personal friction and field-wide displacement, alongside the rest of the distribution where threat perception rises with speedup ([81k-economics](../sources/81k-economics.md)).
 
-Earlier Anthropic Economic Index reports going back to February 2025 are still pending ingest, and the Massenkoff and McCrory (2026) labor-market-impacts paper that defines [observed exposure](../concepts/observed-exposure.md) is also pending.
+Earlier Anthropic Economic Index reports going back to February 2025 are still pending ingest. The Massenkoff and McCrory (2026) [Labor market impacts of AI: A new measure and early evidence](../sources/labor-market-impacts.md) paper that defines [observed exposure](../concepts/observed-exposure.md) is **now ingested** and supplies the first objective-outcome counterpart to the survey-based [81k-economics](../sources/81k-economics.md) findings: difference-in-differences on CPS unemployment 2016–2026 shows the high- vs. low-exposure unemployment gap is statistically indistinguishable from zero since November 2022 (framework can detect ~1pp differential as a "ballpark estimate"), and observed exposure tracks BLS-projected occupational growth in a way Eloundou et al.'s theoretical β does not (+10pp observed exposure → −0.6pp BLS-projected 2024–2034 employment growth). A tentative young-worker channel — workers aged 22–25 in high-exposure occupations show ~14% relative drop in job-finding rate post-ChatGPT, "barely statistically significant" — is the only candidate displacement signal in the paper. The combined picture is a **subjective–objective gap**: the AEI Survey shows ~20% of respondents express displacement concern with concern rising sharply with exposure, while CPS labor-market data over the same window shows no detectable unemployment divergence ([labor-market-impacts](../sources/labor-market-impacts.md), [81k-economics](../sources/81k-economics.md)).
 
 ### A second AEI measurement stream: country briefs from Claude.ai conversation samples
 
@@ -54,6 +54,7 @@ The Australia brief and Learning Curves report together set the conversation-der
 
 ## Sources contributing to this topic
 
+- [Labor market impacts of AI: A new measure and early evidence](../sources/labor-market-impacts.md) — 2026-03-05 — defines [observed exposure](../concepts/observed-exposure.md) and supplies the first objective-outcome cut: no detectable post-ChatGPT divergence in unemployment between high- and low-exposure CPS workers (~1pp ballpark detectability), but a tentative ~14% relative reduction in job-finding rates for workers aged 22–25 in high-exposure occupations.
 - [Anthropic Economic Index report: Learning curves](../sources/economic-index-march-2026-report.md) — 2026-03-24 — second ingested conversation-derived AEI report; introduces tenure-success correlation (≥6mo users +10pp success), model-selection-by-task evidence (Opus +4pp coding / −7pp tutoring), and a Nov 2025 → Feb 2026 diversification trend (top-10 task share 24% → 19%; personal use 35% → 42%).
 - [How Australia Uses Claude: Findings from the Anthropic Economic Index](../sources/how-australia-uses-claude.md) — 2026-03-31 — first ingested AEI country brief; introduces the Anthropic AI Usage Index and shows that within-country adoption tracks workforce composition rather than aggregate state income.
 - [What 81,000 people told us about the economics of AI](../sources/81k-economics.md) — 2026-04-22 — first published analysis using Anthropic Economic Index Survey data; 80,508 respondents on productivity, displacement concern, and observed-exposure cross-cuts.
