@@ -791,3 +791,13 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T18:34:00Z] step-3 | saved raw/2024-04-02-many-shot-jailbreaking.md
 [2026-05-10T18:50:00Z] step-4 | wrote source page + new many-shot-jailbreaking concept page; updated topics/alignment.md (re-anchored as wiki's new earliest alignment-topic source AND new earliest overall; demoted probes-catch-sleeper-agents to second-earliest alignment-topic; new Sources contributing entry at floor; new Related-concepts entry at top); concepts/constitutional-classifiers.md (added per-attack predecessor framing + new earliest Sources entry + Related link); entities/claude.md (re-anchored Claude 2.0 as earliest test-subject mention + new earliest Sources entry + demoted measuring-model-persuasiveness from earliest-overall + new Related-concepts link); index.md (re-anchored Alignment topic blurb; demoted measuring-model-persuasiveness from earliest-overall + probes-catch-sleeper-agents from earliest-alignment-topic; new source entry at chronological floor; new Many-shot jailbreaking concept entry alphabetically); wiki log entry
 [2026-05-10T18:50:30Z] step-5 | tasks.md updated
+[2026-05-10T18:51:00Z] step-6 | committed c757d46
+[2026-05-10T18:51:01Z] step-7 | done Many-shot jailbreaking
+
+[2026-05-10T18:43:39Z] step-0 | setup ok
+[2026-05-10T18:43:40Z] step-1 | picked 2024-03-08 Reflections on Qualitative Research
+[2026-05-10T18:44:30Z] step-2 | resolved missing URL: https://www.anthropic.com/research/transformer-circuits
+[2026-05-10T18:44:31Z] step-2 | slug=transformer-circuits
+[2026-05-10T18:48:00Z] step-3 | saved raw/2024-03-08-transformer-circuits.md
+[2026-05-10T19:05:00Z] step-4 | wrote source page transformer-circuits.md + new qualitative-interpretability concept page; updated topics/interpretability.md (re-anchored as topic's + wiki's earliest chronological source — the only methodological-essay source in the topic; demoted circuits-updates-april-2024 to "earliest methods/results anchor"; new sources-contributing entry; new Related-concepts entry; frontmatter sources + updated date), index.md (re-anchored Interpretability topic blurb; demoted Many-shot jailbreaking from "wiki's new earliest source overall" in Alignment topic blurb and source list; demoted circuits-updates-april-2024 from "earliest Interpretability-topic source" to "earliest methods/results Interpretability-topic source"; new transformer-circuits source entry at chronological floor; new Qualitative interpretability concept entry alphabetically), wiki log entry
+[2026-05-10T19:05:30Z] step-5 | tasks.md updated
