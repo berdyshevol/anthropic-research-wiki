@@ -859,3 +859,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T19:57:00Z] step-3 | saved raw/2023-10-05-towards-monosemanticity-decomposing-language-models-with-dictionary-learning.md
 [2026-05-10T20:10:00Z] step-4 | wrote source page + co-earliest-pair re-anchor; updated sources/decomposing-language-models-into-understandable-components.md (frontmatter sources + Connections link), concepts/sparse-autoencoders.md (frontmatter sources + opening paragraph re-anchored as co-earliest pair + new Sources-list entry + April-2024 demotion), topics/interpretability.md (frontmatter sources + Where-Anthropic's-thinking-stands co-earliest re-anchor + new Sources-contributing entry + pending-ingest line cleared), index.md (Interpretability blurb pending-ingest line cleared + Sparse-autoencoders concept entry co-earliest re-anchor + new Sources-list entry at chronological floor + announcement-sibling entry demoted), wiki/log.md
 [2026-05-10T20:00:50Z] step-5 | tasks.md updated
+[2026-05-10T20:01:30Z] step-6 | committed 55363d4
+[2026-05-10T20:01:30Z] step-7 | done Towards Monosemanticity: Decomposing Language Models With Dictionary Learning
+[2026-05-10T20:01:31Z] step-0 | setup ok
+[2026-05-10T20:01:31Z] step-1 | picked 2023-10-04 Challenges in evaluating AI systems
+[2026-05-10T20:01:31Z] step-2 | slug=evaluating-ai-systems
+[2026-05-10T20:01:32Z] step-3 | saved raw/2023-10-04-evaluating-ai-systems.md
+[2026-05-10T20:17:18Z] step-4 | wrote source page + new concept eval-challenges; chronological-floor re-anchor (new wiki-earliest source overall, predating 2023-10-05 sibling pair by 1 day); updated topics/policy.md (re-anchored as new earliest), topics/evaluations.md (cross-topic anchor; qualitative-survey companion layer), concepts/eval-methodology.md (cross-link), concepts/constitutional-ai.md (earliest-chronological-reference citation), topics/interpretability.md + topics/alignment.md + concepts/sparse-autoencoders.md (floor demotions), sources/towards-monosemanticity + decomposing + CCAI + sycophancy + specific-vs-general (TL;DR floor demotions), index.md (new source entry at floor + topic blurb re-anchor + new concept entry), wiki log
+[2026-05-10T20:17:30Z] step-5 | tasks.md updated

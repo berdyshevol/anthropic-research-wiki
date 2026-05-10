@@ -17,6 +17,14 @@ comparing model-evaluation results, introduced in
 between models on a benchmark frequently fall within the noise floor of
 random question selection, and naive reporting hides this.
 
+This is the **statistical-quantitative** layer of evaluation methodology.
+The chronologically prior **qualitative-survey** layer — Anthropic's
+seven-class taxonomy of structural difficulties in AI evaluation, framed as
+a governance bottleneck — was introduced ~13 months earlier in
+[Challenges in Evaluating AI Systems](../sources/evaluating-ai-systems.md)
+(2023-10-04, the wiki's earliest ingested source overall) and lives at
+[Eval challenges](eval-challenges.md).
+
 ## The five recommendations
 
 1. **Use the Central Limit Theorem.** Report the standard error of the mean
@@ -54,6 +62,9 @@ random question selection, and naive reporting hides this.
 
 ## Related
 
+- [Eval challenges](eval-challenges.md) — the qualitative-survey companion
+  layer; chronologically prior (2023-10-04, ~13 months before this concept's
+  founding source).
 - [Evaluations](../topics/evaluations.md) — topic page.
 - [UK AI Security Institute](../entities/uk-ai-security-institute.md) —
   maintainer of the Inspect framework cited in recommendation 3.

@@ -4,21 +4,46 @@ title: Evaluations
 slug: evaluations
 created: 2026-05-10
 updated: 2026-05-10
-sources: [statistical-approach-to-model-evals]
+sources: [evaluating-ai-systems, statistical-approach-to-model-evals]
 tags: [evaluations, methodology, benchmarks]
 ---
 
 # Evaluations
 
 Methods, benchmarks, and statistical practices for measuring what frontier
-language models can and cannot do. New topic, opened by the wiki's first
-ingested *Evaluations*-category source — Anthropic's
+language models can and cannot do. The topic's chronologically earliest
+ingested source is now [Challenges in Evaluating AI Systems](../sources/evaluating-ai-systems.md)
+(2023-10-04, Ganguli / Schiefer / Favaro / Clark) — filed under
+[Policy](policy.md) but functionally the **qualitative-survey** companion
+layer to the topic's **statistical-quantitative** layer in
 [A Statistical Approach to Model Evaluations](../sources/statistical-approach-to-model-evals.md)
-(2024-11-19).
+(2024-11-19, ~13 months later). The topic now has both layers anchored:
+qualitative taxonomy of *what makes evaluations hard* in
+[Eval challenges](../concepts/eval-challenges.md), and statistical
+recommendations for *how to report eval results* in [Eval methodology](../concepts/eval-methodology.md).
 
 ## Where the topic stands
 
-Anthropic's first published statement on this topic is methodological rather
+The chronologically earliest ingested source on this topic is the
+**qualitative methodological survey** [Challenges in Evaluating AI Systems](../sources/evaluating-ai-systems.md)
+(2023-10-04), the wiki's **earliest ingested source overall** and the
+founding article-side anchor for evaluation as a governance bottleneck. It
+introduces a seven-class taxonomy of structural difficulties — multiple-
+choice benchmark pathologies (MMLU data leakage, ~5% formatting variance);
+social-bias measurement nuance (BBQ refusal-as-false-positive, ~1 engineer-
+week to implement); third-party-framework tradeoffs (BIG-bench engineering
+overhead, HELM / [Claude](../entities/claude.md) Human-Assistant-format
+incompatibility); human-evaluation expense and inconsistency, with the
+wiki's earliest ingested explicit statement of the **helpfulness vs.
+harmlessness tension**; "more art than science" national-security red-
+teaming; model-generated-evaluation bias inheritance; and third-party-audit
+collaboration tensions (Anthropic worked with the **Alignment Research
+Center (ARC)**) — and four policy recommendations including NIST-coordinated
+**AI safety leaderboards** modeled on **FRVT** and **legal safe harbors**
+for CBRN risk evaluations ([evaluating-ai-systems](../sources/evaluating-ai-systems.md)).
+See [Eval challenges](../concepts/eval-challenges.md).
+
+Anthropic's next ingested statement on this topic is **statistical** rather
 than benchmark-introducing: it argues that observed performance differences
 between models on benchmarks frequently fall within the noise floor of
 random question selection, and that researchers should adopt five
@@ -48,15 +73,34 @@ recommendations here apply across all of them.
 
 ## Sources
 
+- [Challenges in Evaluating AI Systems](../sources/evaluating-ai-systems.md)
+  — 2023-10-04 — Policy — Ganguli / Schiefer / Favaro / Clark —
+  **chronologically earliest ingested source on this topic AND wiki's
+  earliest ingested source overall** (filed under [Policy](policy.md), but
+  functionally the qualitative-survey companion layer to this topic's
+  statistical-quantitative layer in
+  [statistical-approach-to-model-evals](../sources/statistical-approach-to-model-evals.md)).
+  Seven-class taxonomy of evaluation difficulty + four policy
+  recommendations (fund evaluation science; prioritize implementing
+  existing high-quality evals; NIST-coordinated AI safety leaderboards
+  modeled on FRVT; legal safe harbors for CBRN risk evals). See [Eval
+  challenges](../concepts/eval-challenges.md).
 - [A Statistical Approach to Model Evaluations](../sources/statistical-approach-to-model-evals.md)
-  — 2024-11-19 — five statistical recommendations for reporting eval
-  results: CLT/SEM, clustered standard errors, within-question variance
-  reduction, paired-difference testing, power analysis.
+  — 2024-11-19 — Evaluations — five statistical recommendations for
+  reporting eval results: CLT/SEM, clustered standard errors, within-
+  question variance reduction, paired-difference testing, power analysis.
+  Statistical-quantitative companion to the qualitative-survey layer in
+  [evaluating-ai-systems](../sources/evaluating-ai-systems.md) (2023-10-04,
+  ~13 months earlier).
 
 ## Related concepts
 
+- [Eval challenges](../concepts/eval-challenges.md) — the qualitative
+  seven-class taxonomy of evaluation difficulty introduced by the
+  chronologically earliest source on this topic.
 - [Eval methodology](../concepts/eval-methodology.md) — the bundle of five
-  statistical practices introduced by the founding source.
+  statistical practices introduced by the topic's *Evaluations*-categorized
+  founding source.
 
 ## Cross-topic touchpoints
 

@@ -17,7 +17,7 @@ tags: [alignment, sycophancy, rlhf, preference-models]
 
 Anthropic paper published 2023-10-23. Companion arXiv preprint **2310.13548** (32 pages, 20 figures; submitted October 2023, last revised May 2025).
 
-This is the **wiki's new earliest ingested alignment-topic source AND new earliest ingested source overall** — predating the prior overall and alignment-topic floor [Specific versus General Principles for Constitutional AI](specific-versus-general-principles-for-constitutional-ai.md) (2023-10-24) by **one day**.
+This is the **wiki's earliest ingested alignment-topic source** — no longer the wiki's earliest ingested source overall (that is now [Challenges in Evaluating AI Systems](evaluating-ai-systems.md), 2023-10-04, Policy, ~19 days earlier; predated by the 2023-10-05 Interpretability sibling pair [Decomposing Language Models Into Understandable Components](decomposing-language-models-into-understandable-components.md) and [Towards Monosemanticity](towards-monosemanticity-decomposing-language-models-with-dictionary-learning.md) by ~18 days; predated by [Collective Constitutional AI](collective-constitutional-ai-aligning-a-language-model-with-public-input.md), 2023-10-17, Policy, by 6 days). Predates the next-earliest alignment-topic source [Specific versus General Principles for Constitutional AI](specific-versus-general-principles-for-constitutional-ai.md) (2023-10-24) by **one day**.
 
 ## TL;DR
 
