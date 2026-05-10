@@ -867,3 +867,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T20:01:32Z] step-3 | saved raw/2023-10-04-evaluating-ai-systems.md
 [2026-05-10T20:17:18Z] step-4 | wrote source page + new concept eval-challenges; chronological-floor re-anchor (new wiki-earliest source overall, predating 2023-10-05 sibling pair by 1 day); updated topics/policy.md (re-anchored as new earliest), topics/evaluations.md (cross-topic anchor; qualitative-survey companion layer), concepts/eval-methodology.md (cross-link), concepts/constitutional-ai.md (earliest-chronological-reference citation), topics/interpretability.md + topics/alignment.md + concepts/sparse-autoencoders.md (floor demotions), sources/towards-monosemanticity + decomposing + CCAI + sycophancy + specific-vs-general (TL;DR floor demotions), index.md (new source entry at floor + topic blurb re-anchor + new concept entry), wiki log
 [2026-05-10T20:17:30Z] step-5 | tasks.md updated
+[2026-05-10T20:17:45Z] step-6 | committed 178f205
+[2026-05-10T20:17:45Z] step-7 | done Challenges in evaluating AI systems
+[2026-05-10T20:18:25Z] step-0 | setup ok
+[2026-05-10T20:18:25Z] step-1 | picked 2023-08-08 Tracing Model Outputs to the Training Data
+[2026-05-10T20:18:30Z] step-2 | slug=influence-functions
+[2026-05-10T20:19:30Z] step-3 | saved raw/2023-08-08-influence-functions.md
+[2026-05-10T20:25:00Z] step-4 | wrote source page + concept + 2 topic updates + index update + wiki/log.md
+[2026-05-10T20:25:30Z] step-5 | tasks.md updated
