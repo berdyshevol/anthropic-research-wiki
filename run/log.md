@@ -652,3 +652,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T14:46:00Z] step-3 | saved raw/2024-10-30-swe-bench-sonnet.md
 [2026-05-10T14:55:30Z] step-4 | wrote source page; updated topics/product.md, concepts/agent-computer-interface.md, concepts/agents.md, sources/building-effective-agents.md, entities/claude.md, index.md, wiki log
 [2026-05-10T14:56:00Z] step-5 | tasks.md updated
+[2026-05-10T14:56:30Z] step-6 | committed 3b9d799
+[2026-05-10T14:56:31Z] step-7 | done Raising the bar on SWE-bench Verified with Claude 3.5 Sonnet
+[2026-05-10T14:52:42Z] step-0 | setup ok
+[2026-05-10T14:52:43Z] step-1 | picked 2024-10-25 Evaluating feature steering: A case study in mitigating social biases
+[2026-05-10T14:52:44Z] step-2 | slug=evaluating-feature-steering
+[2026-05-10T14:53:30Z] step-3 | saved raw/2024-10-25-evaluating-feature-steering.md
+[2026-05-10T15:06:20Z] step-4 | wrote source page + 2 concept pages; updated topics/societal-impacts.md, topics/interpretability.md, concepts/persona-vectors.md, entities/claude.md, index.md, wiki log
+[2026-05-10T15:06:35Z] step-5 | tasks.md updated

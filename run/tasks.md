@@ -90,7 +90,7 @@ The agent (see [process_link.md](process_link.md)) picks the topmost `[ ]` entry
 - [x] 2024-12-12 | Societal Impacts | Clio: A system for privacy-preserving insights into real-world AI use | https://www.anthropic.com/research/clio
 - [x] 2024-11-19 | Evaluations | A statistical approach to model evaluations | https://www.anthropic.com/research/statistical-approach-to-model-evals
 - [x] 2024-10-30 | Product | Raising the bar on SWE-bench Verified with Claude 3.5 Sonnet | https://www.anthropic.com/research/swe-bench-sonnet
-- [ ] 2024-10-25 | Societal Impacts | Evaluating feature steering: A case study in mitigating social biases | https://www.anthropic.com/research/evaluating-feature-steering
+- [x] 2024-10-25 | Societal Impacts | Evaluating feature steering: A case study in mitigating social biases | https://www.anthropic.com/research/evaluating-feature-steering
 - [ ] 2024-10-22 | Announcements | Developing a computer use model | https://www.anthropic.com/news/developing-computer-use
 - [ ] 2024-10-18 | Alignment | Sabotage evaluations for frontier models | https://www.anthropic.com/research/sabotage-evaluations
 - [ ] 2024-10-16 | Interpretability | Using dictionary learning features as classifiers | https://www.anthropic.com/research/features-as-classifiers
