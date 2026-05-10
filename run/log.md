@@ -1033,3 +1033,12 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T23:21:30Z] step-3 | saved raw/2022-04-12-training-a-helpful-and-harmless-assistant-with-reinforcement-learning-from-human-feedback.md
 [2026-05-10T23:29:15Z] step-4 | wrote source page + new concepts/rlhf.md; updated topics/alignment.md, sources/red-teaming-..., sources/constitutional-ai-..., index.md, wiki log
 [2026-05-10T23:29:30Z] step-5 | tasks.md updated
+[2026-05-10T23:29:50Z] step-6 | committed 7dfc1ef
+[2026-05-10T23:29:50Z] step-7 | done Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback
+
+[2026-05-10T23:35:00Z] step-0 | setup ok
+[2026-05-10T23:35:00Z] step-1 | picked 2022-03-08 In-context Learning and Induction Heads
+[2026-05-10T23:35:00Z] step-2 | slug=in-context-learning-and-induction-heads
+[2026-05-10T23:38:00Z] step-3 | saved raw/2022-03-08-in-context-learning-and-induction-heads.md
+[2026-05-10T23:55:00Z] step-4 | wrote source page + new concepts/induction-heads.md; updated topics/interpretability.md, sources/scaling-laws-..., sources/interpretability-dreams.md, index.md, wiki log
+[2026-05-10T23:55:30Z] step-5 | tasks.md updated
