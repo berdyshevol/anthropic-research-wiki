@@ -97,3 +97,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T05:04:05Z] step-3 | saved raw/2026-04-02-emotion-concepts-function.md
 [2026-05-10T05:09:57Z] step-4 | wrote source page + 2 concepts (emotion-vectors, reward-hacking); updated topics/interpretability.md, topics/alignment.md, entities/claude.md, concepts/agentic-misalignment.md, index.md, wiki log
 [2026-05-10T05:10:09Z] step-5 | tasks.md updated
+[2026-05-10T05:10:29Z] step-6 | committed b269075
+[2026-05-10T05:10:30Z] step-7 | done Emotion concepts and their function in a large language model
+[2026-05-10T05:11:03Z] step-0 | setup ok
+[2026-05-10T05:11:04Z] step-1 | picked 2026-03-31 How Australia Uses Claude: Findings from the Anthropic Economic Index
+[2026-05-10T05:11:05Z] step-2 | slug=how-australia-uses-claude
+[2026-05-10T05:12:44Z] step-3 | saved raw/2026-03-31-how-australia-uses-claude.md
+[2026-05-10T05:18:11Z] step-4 | wrote source page + 1 concept (anthropic-ai-usage-index); updated topics/economic-research.md, entities/anthropic-economic-index.md, entities/claude.md, sources/economic-index-survey-announcement.md, index.md, wiki log
+[2026-05-10T05:18:27Z] step-5 | tasks.md updated

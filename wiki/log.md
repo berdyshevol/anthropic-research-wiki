@@ -4,6 +4,10 @@ Append-only chronological log of wiki maintenance. Most recent entries on top.
 
 Format: `## [YYYY-MM-DD] op | Title` followed by one or more bullet lines.
 
+## [2026-05-10] ingest | How Australia Uses Claude: Findings from the Anthropic Economic Index
+- Created: sources/how-australia-uses-claude.md, concepts/anthropic-ai-usage-index.md
+- Updated: topics/economic-research.md (new "Country briefs from Claude.ai conversation samples" section, source list, related concepts), entities/anthropic-economic-index.md (two-streams Components rewrite, Australia brief findings, new source, AUI in Related), entities/claude.md (per-capita-adoption bullet under "Behavior in real usage", new source, AUI in Related), sources/economic-index-survey-announcement.md (Connections: forward-link to Australia brief and AUI concept), index.md (new source, new AUI concept, refreshed Economic Research topic + AEI entity one-liners)
+
 ## [2026-05-10] ingest | Emotion concepts and their function in a large language model
 - Created: sources/emotion-concepts-function.md, concepts/emotion-vectors.md, concepts/reward-hacking.md
 - Updated: topics/interpretability.md (new sibling-method comparison NLA vs. emotion-vector, source list, related concepts), topics/alignment.md (new "Internal mechanisms behind misalignment" section, source list, related concepts), entities/claude.md (Sonnet 4.5 emotion-vector findings, new "Functional emotion representations" bullet under interpretability, new source, related concepts), concepts/agentic-misalignment.md (new internal-mechanism bullet, second source, related concepts), index.md (new source, two new concepts, refreshed Interpretability topic one-liner)

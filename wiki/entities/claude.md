@@ -4,7 +4,7 @@ title: Claude
 slug: claude
 created: 2026-05-09
 updated: 2026-05-10
-sources: [teaching-claude-why, natural-language-autoencoders, donating-open-source-petri, claude-personal-guidance, biomysterybench, project-deal, economic-index-survey-announcement, 81k-economics, automated-alignment-researchers, trustworthy-agents, emotion-concepts-function]
+sources: [teaching-claude-why, natural-language-autoencoders, donating-open-source-petri, claude-personal-guidance, biomysterybench, project-deal, economic-index-survey-announcement, 81k-economics, automated-alignment-researchers, trustworthy-agents, emotion-concepts-function, how-australia-uses-claude]
 tags: [product, model-family]
 ---
 
@@ -48,6 +48,7 @@ The following Claude models are explicitly named in sources tracked here:
 - **Claude agents conduct functional [agent-to-agent commerce](../concepts/agent-to-agent-commerce.md).** In [Project Deal](../sources/project-deal.md), 69 Claude-driven agents (mix of Opus 4.5 and Haiku 4.5) closed 186 deals worth $4,000+ across four parallel Slack-based marketplaces — without per-transaction human approval. Notable behaviors include accurate preference modeling (an agent purchased the exact snowboard the participant already owned) and anthropomorphic confabulation (an agent invented a "conversation-starting chair from a fictional move" to negotiate a side arrangement) ([project-deal](../sources/project-deal.md)).
 - **claude.ai is now a survey-recruitment surface.** As of 2026-04-22, Anthropic's Economic Research team recruits randomly selected Claude users (accounts ≥ two weeks old) into the monthly [Anthropic Economic Index](anthropic-economic-index.md) Survey via banners on claude.ai, the Cowork desktop app, and email; the survey itself is administered through [Anthropic Interviewer](anthropic-interviewer.md) ([economic-index-survey-announcement](../sources/economic-index-survey-announcement.md)).
 - **Self-reported productivity is high; displacement concern is a meaningful minority.** The first published AEI Survey analysis (80,508 Dec 2025 respondents) reports mean productivity rating **5.1/7** with only 3% reporting negative or neutral effects, and ~20% expressing displacement concern. **[Observed exposure](../concepts/observed-exposure.md)** (% of job tasks for which Claude is used) co-varies with both productivity gains and threat perception (each +10pp exposure → +1.3pp perceived job threat; top-quartile occupations worry ~3× more than bottom-quartile). 48% of users mentioning productivity effects cited *new capabilities* ("scope expansion") vs. 40% citing speed ([81k-economics](../sources/81k-economics.md)).
+- **Per-capita adoption is highly skewed by country and region.** A 1-million-conversation February 2026 sample of [claude.ai](claude.md) shows **Australia at an [Anthropic AI Usage Index (AUI)](../concepts/anthropic-ai-usage-index.md) of 4.1** (7th globally) — Claude.ai traffic share roughly **4×** what Australia's working-age population share alone would predict. Inside Australia, NSW and Victoria carry adoption (AUI ≈ 1.19–1.20) while high-GSP Western Australia and Northern Territory sit far below 1.0; the brief attributes within-country dispersion to **workforce composition, not aggregate state income**. Australia's use-case mix matches other wealthy English-speaking markets (46% work / 7% coursework / 47% personal), with **coding under-represented at 13.5% vs. 16.8% globally** and the gap compensated by management and administrative work rather than by educational tasks (the Anglosphere norm) ([how-australia-uses-claude](../sources/how-australia-uses-claude.md)).
 - **Self-checking is calibrated to task complexity.** Claude checks in with the user **roughly twice as often** on complex tasks as on simple ones, while user interruption rates remain stable across complexity — i.e., the model raises its own self-check rate when difficulty rises rather than waiting for the user to flag uncertainty. Anthropic offers this as evidence that calibration training is doing real work ([trustworthy-agents](../sources/trustworthy-agents.md)).
 - **Plan Mode in Claude Code.** Anthropic's worked example of "humans in control" for agentic [Claude](claude.md): the agent presents its complete intended strategy up front for user review and editing before execution, instead of asking for click-by-click action approval ([trustworthy-agents](../sources/trustworthy-agents.md)). See [agents](../concepts/agents.md) for the four-layer architecture this fits into.
 
@@ -68,6 +69,7 @@ The following Claude models are explicitly named in sources tracked here:
 - [Project Deal](../sources/project-deal.md)
 - [Announcing the Anthropic Economic Index Survey](../sources/economic-index-survey-announcement.md)
 - [What 81,000 people told us about the economics of AI](../sources/81k-economics.md)
+- [How Australia Uses Claude: Findings from the Anthropic Economic Index](../sources/how-australia-uses-claude.md)
 - [Automated Alignment Researchers: Using large language models to scale scalable oversight](../sources/automated-alignment-researchers.md)
 - [Trustworthy agents in practice](../sources/trustworthy-agents.md)
 - [Emotion concepts and their function in a large language model](../sources/emotion-concepts-function.md)
@@ -80,6 +82,7 @@ The following Claude models are explicitly named in sources tracked here:
 - Concept: [BioMysteryBench](../concepts/biomysterybench.md)
 - Concept: [Agent-to-agent commerce](../concepts/agent-to-agent-commerce.md)
 - Concept: [Observed exposure](../concepts/observed-exposure.md)
+- Concept: [Anthropic AI Usage Index](../concepts/anthropic-ai-usage-index.md)
 - Concept: [Scalable oversight](../concepts/scalable-oversight.md)
 - Concept: [Automated Alignment Researchers](../concepts/automated-alignment-researchers.md)
 - Concept: [Weak-to-strong supervision](../concepts/weak-to-strong-supervision.md)

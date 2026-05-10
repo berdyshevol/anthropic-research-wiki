@@ -4,7 +4,7 @@ title: Anthropic Economic Index
 slug: anthropic-economic-index
 created: 2026-05-10
 updated: 2026-05-10
-sources: [economic-index-survey-announcement, anthropic-institute-agenda, 81k-economics]
+sources: [economic-index-survey-announcement, anthropic-institute-agenda, 81k-economics, how-australia-uses-claude]
 tags: [program, economic-research, anthropic]
 ---
 
@@ -16,13 +16,18 @@ A recurring measurement program (abbreviated **AEI**) run by Anthropic's Economi
 
 ### Components
 
-- **Anthropic Economic Index Survey.** A monthly first-hand survey of randomly selected [Claude](claude.md) users (accounts ≥ two weeks old), recruited via banners on [claude.ai](claude.md), the Cowork desktop app, and email; administered via [Anthropic Interviewer](anthropic-interviewer.md). Question domains: current work changes and task reassignment, observed productivity gains, hiring/role shifts, future expectations, desired economic transitions ([economic-index-survey-announcement](../sources/economic-index-survey-announcement.md)). Launched 2026-04-22.
+The AEI program runs **two complementary measurement streams**:
 
-> Background (not from sources): Earlier AEI reports going back to February 2025 (still in `tasks.md`, not yet ingested) appear to rely on conversation-derived measurements rather than a structured survey. The April 2026 announcement is the first ingested source describing AEI methodology.
+1. **Anthropic Economic Index Survey.** A monthly first-hand survey of randomly selected [Claude](claude.md) users (accounts ≥ two weeks old), recruited via banners on [claude.ai](claude.md), the Cowork desktop app, and email; administered via [Anthropic Interviewer](anthropic-interviewer.md). Question domains: current work changes and task reassignment, observed productivity gains, hiring/role shifts, future expectations, desired economic transitions ([economic-index-survey-announcement](../sources/economic-index-survey-announcement.md)). Launched 2026-04-22.
+
+2. **Country/region briefs from Claude.ai conversation samples.** Sampled Claude.ai conversations classified by O*NET task taxonomy and request-cluster categories. The headline metric is the [Anthropic AI Usage Index (AUI)](../concepts/anthropic-ai-usage-index.md): per-capita Claude.ai usage relative to working-age population. The first ingested example is the [How Australia Uses Claude](../sources/how-australia-uses-claude.md) brief (2026-03-31), built on a 1-million-conversation February 2026 sample.
+
+> Background (not from sources): Earlier AEI reports going back to February 2025 (still in `tasks.md`, not yet ingested) appear to rely on conversation-derived measurements similar to the Australia brief. The April 2026 survey announcement is the first ingested source describing the survey-based methodology, and the Australia brief is the first ingested source describing the conversation-derived methodology.
 
 ### Published findings
 
 - **First survey-based analysis: 80,508 respondents (Dec 2025).** [What 81,000 people told us about the economics of AI](../sources/81k-economics.md) reports mean self-rated productivity of 5.1/7 with only 3% reporting negative or neutral effects, alongside ~20% of respondents expressing displacement concern. Concern correlates with [observed exposure](../concepts/observed-exposure.md) (% of job tasks using Claude): each +10pp in exposure → +1.3pp in perceived job threat; the relationship between speedup and perceived threat is U-shaped ([81k-economics](../sources/81k-economics.md)).
+- **First ingested country brief: Australia.** [How Australia Uses Claude](../sources/how-australia-uses-claude.md) (Feb 2026 sample, 1M conversations) reports Australia at **AUI ≈ 4.1** — 7th globally and roughly 4× per-capita adoption — with a use-case mix typical of wealthy English-speaking economies (46% work / 7% coursework / 47% personal). Within Australia, NSW and Victoria carry adoption (AUI ~1.19–1.20) and high-GSP WA/NT lag — workforce composition, not aggregate state income, explains the dispersion. Coding share is 13.5% vs. 16.8% globally; Australia compensates with management/administrative work where Anglosphere peers compensate with educational tasks ([how-australia-uses-claude](../sources/how-australia-uses-claude.md)).
 
 ### Stated rationale
 
@@ -38,12 +43,14 @@ A recurring measurement program (abbreviated **AEI**) run by Anthropic's Economi
 
 - [Announcing the Anthropic Economic Index Survey](../sources/economic-index-survey-announcement.md)
 - [What 81,000 people told us about the economics of AI](../sources/81k-economics.md)
+- [How Australia Uses Claude: Findings from the Anthropic Economic Index](../sources/how-australia-uses-claude.md)
 - [Focus areas for The Anthropic Institute](../sources/anthropic-institute-agenda.md)
 
 ## Related
 
 - Topic: [Economic Research](../topics/economic-research.md)
 - Topic: [Policy](../topics/policy.md)
+- Concept: [Anthropic AI Usage Index](../concepts/anthropic-ai-usage-index.md)
 - Concept: [Observed exposure](../concepts/observed-exposure.md)
 - Entity: [The Anthropic Institute](the-anthropic-institute.md)
 - Entity: [Anthropic Interviewer](anthropic-interviewer.md)
