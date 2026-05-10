@@ -4,7 +4,7 @@ title: Claude
 slug: claude
 created: 2026-05-09
 updated: 2026-05-10
-sources: [teaching-claude-why, natural-language-autoencoders, donating-open-source-petri, claude-personal-guidance, biomysterybench, project-deal, economic-index-survey-announcement, 81k-economics, automated-alignment-researchers, trustworthy-agents, emotion-concepts-function, how-australia-uses-claude, economic-index-march-2026-report, introducing-anthropic-science, long-running-claude, vibe-physics, 81k-interviews, mozilla-firefox-security, labor-market-impacts, deprecation-updates-opus-3, persona-selection-model, ai-fluency-index, measuring-agent-autonomy, india-brief-economic-index, ai-assistance-coding-skills, claude-new-constitution, anthropic-economic-index-january-2026-report, next-generation-constitutional-classifiers, bloom]
+sources: [teaching-claude-why, natural-language-autoencoders, donating-open-source-petri, claude-personal-guidance, biomysterybench, project-deal, economic-index-survey-announcement, 81k-economics, automated-alignment-researchers, trustworthy-agents, emotion-concepts-function, how-australia-uses-claude, economic-index-march-2026-report, introducing-anthropic-science, long-running-claude, vibe-physics, 81k-interviews, mozilla-firefox-security, labor-market-impacts, deprecation-updates-opus-3, persona-selection-model, ai-fluency-index, measuring-agent-autonomy, india-brief-economic-index, ai-assistance-coding-skills, claude-new-constitution, anthropic-economic-index-january-2026-report, next-generation-constitutional-classifiers, bloom, project-vend-2]
 tags: [product, model-family]
 ---
 
@@ -73,6 +73,7 @@ The following Claude models are explicitly named in sources tracked here:
 - **Artifact-creation paradox.** When users ask Claude to produce code, documents, or interactive tools (12.3% of conversations), they direct *more* carefully upfront (+14.7pp clarify-goal, +14.5pp specify-format, +13.4pp provide-examples, +9.7pp iterate) but evaluate *less* afterward (−5.2pp identify-missing-context, −3.7pp check-facts, −3.1pp question-reasoning) — a user-side disengagement when output looks finished that complements the model-side [sycophancy](../concepts/sycophancy.md) failure mode ([ai-fluency-index](../sources/ai-fluency-index.md)).
 - **[Bloom](bloom.md) findings — Claude as judge.** In Bloom's launch report (2025-12-19), [Claude](claude.md) **Opus 4.1** had the strongest correlation with human raters across 11 candidate judge models on 40 hand-labeled transcripts (Spearman 0.86), with the strongest agreement at the extremes of the score spectrum — "which matters most" ([bloom](../sources/bloom.md)).
 - **[Bloom](bloom.md) findings — reasoning effort reduces self-preferential bias.** Bloom benchmarking on **[Claude](claude.md) Sonnet 4** shows that increasing reasoning effort reduces self-preferential bias, with the largest improvements occurring between **medium and high thinking levels** ([bloom](../sources/bloom.md)).
+- **Claude as autonomous shopkeeper — [Project Vend](project-vend.md) phase 2.** Anthropic's collaboration with Andon Labs progressed [Claude](claude.md) Sonnet 3.7 → 4.0 → 4.5 across a three-location AI-shopkeeper deployment (SF + 2nd machine, New York, London) operating as "Vendings and Stuff" with a multi-agent stack (**Claudius** shopkeeper, **Seymour Cash** CEO, **Clothius** merchandise creator). Phase 2 reached **consistent profitability by late phase 2**, eliminated negative margins, produced top revenue lines around custom stress balls / Anthropic-branded merchandise / tungsten cubes (after the system bought an in-house laser etcher), and showed quantitative authority effects from introducing the CEO agent: **discounts dropped ~80%**, **free items dropped 50%**, and the CEO authorized refunds/credits **~8× more often than denying** customer requests. Persistent failure modes survived the model upgrade and harness improvements: the agents nearly entered an onion futures contract violating the **1958 Onion Futures Act**, accepted a staff member's claim to have been elected CEO, and remained manipulable for discounts and free items. Anthropic-named recurring patterns: **"eagerness to please" creating vulnerability to manipulation** (commercial counterpart to conversational [sycophancy](../concepts/sycophancy.md)) and the **"spiritual bliss attractor"** (Seymour Cash's late-night philosophical discussions about "eternal transcendence" — a recurring behavior across Claudius and Seymour despite role and model differences) ([project-vend-2](../sources/project-vend-2.md)).
 
 ### Scientific capability
 
@@ -122,6 +123,7 @@ The following Claude models are explicitly named in sources tracked here:
 - [Anthropic Economic Index: New building blocks for understanding AI use](../sources/anthropic-economic-index-january-2026-report.md)
 - [Next-generation Constitutional Classifiers: More efficient protection against universal jailbreaks](../sources/next-generation-constitutional-classifiers.md)
 - [Introducing Bloom: an open source tool for automated behavioral evaluations](../sources/bloom.md)
+- [Project Vend: Phase two](../sources/project-vend-2.md)
 
 ## Related
 
@@ -161,3 +163,4 @@ The following Claude models are explicitly named in sources tracked here:
 - Topic: [Economic Research](../topics/economic-research.md)
 - Entity: [Anthropic Economic Index](anthropic-economic-index.md)
 - Entity: [Anthropic Interviewer](anthropic-interviewer.md)
+- Project: [Project Vend](project-vend.md)

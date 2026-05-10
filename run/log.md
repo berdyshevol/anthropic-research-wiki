@@ -279,3 +279,12 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T07:59:30Z] step-3 | saved raw/2025-12-19-bloom.md
 [2026-05-10T08:05:05Z] step-4 | wrote source page + entities/bloom.md; updated entities/petri.md, entities/claude.md, topics/alignment.md, sources/donating-open-source-petri.md, index.md, wiki log
 [2026-05-10T08:05:28Z] step-5 | tasks.md updated
+[2026-05-10T08:05:55Z] step-6 | committed 8e6b6ce
+[2026-05-10T08:05:56Z] step-7 | done Introducing Bloom: an open source tool for automated behavioral evaluations
+
+[2026-05-10T08:08:00Z] step-0 | setup ok
+[2026-05-10T08:08:01Z] step-1 | picked 2025-12-18 Project Vend: Phase two
+[2026-05-10T08:08:02Z] step-2 | slug=project-vend-2
+[2026-05-10T08:08:03Z] step-3 | raw exists, skipping
+[2026-05-10T08:18:30Z] step-4 | wrote source page + entities/project-vend.md; updated topics/policy.md, entities/claude.md, concepts/agents.md, index.md, wiki log
+[2026-05-10T08:18:35Z] step-5 | tasks.md updated
