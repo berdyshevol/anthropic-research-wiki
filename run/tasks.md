@@ -71,7 +71,7 @@ The agent (see [process_link.md](process_link.md)) picks the topmost `[ ]` entry
 - [x] 2025-06-20 | Alignment | Agentic Misalignment: How LLMs could be insider threats | https://www.anthropic.com/research/agentic-misalignment
 - [x] 2025-06-18 | Announcements | Confidential Inference via Trusted Virtual Machines | https://www.anthropic.com/research/confidential-inference-trusted-vms
 - [x] 2025-06-16 | Alignment | SHADE-Arena: Evaluating sabotage and monitoring in LLM agents | https://www.anthropic.com/research/shade-arena-sabotage-monitoring
-- [ ] 2025-05-29 | Interpretability | Open-sourcing circuit tracing tools | https://www.anthropic.com/research/open-source-circuit-tracing
+- [x] 2025-05-29 | Interpretability | Open-sourcing circuit tracing tools | https://www.anthropic.com/research/open-source-circuit-tracing
 - [ ] 2025-04-28 | Societal Impacts | Anthropic Economic Index: AI's impact on software development | https://www.anthropic.com/research/impact-software-development
 - [ ] 2025-04-24 | Alignment | Exploring model welfare | https://www.anthropic.com/research/exploring-model-welfare
 - [ ] 2025-04-21 | Societal Impacts | Values in the wild: Discovering and analyzing values in real-world language model interactions | https://www.anthropic.com/research/values-wild

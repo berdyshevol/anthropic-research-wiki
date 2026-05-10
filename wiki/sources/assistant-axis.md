@@ -35,7 +35,7 @@ A mechanistic-interpretability study of how the **Assistant** persona is represe
 - **Causal experiments:** Activation **steering** along the axis — both push toward and away from Assistant — followed by behavior measurement (role-playing resistance, identity adoption, speech patterns) ([assistant-axis](../sources/assistant-axis.md)).
 - **Drift measurement:** Multi-turn conversation simulations across content types (coding, therapy-style, philosophical), with axis position tracked turn-by-turn and correlated against jailbreak-evaluation harmful-compliance rates ([assistant-axis](../sources/assistant-axis.md)).
 - **Activation capping:** Identify the typical activation range during normal Assistant behavior; clamp activations exceeding that range. Effect measured against a harmful-compliance benchmark and against capability benchmarks for the regression check ([assistant-axis](../sources/assistant-axis.md)).
-- **Collaborators:** MATS program, Anthropic Fellows program, Neuronpedia. An interactive **Research Demo** is hosted on Neuronpedia for visualizing Assistant Axis activations during conversations ([assistant-axis](../sources/assistant-axis.md)).
+- **Collaborators:** MATS program, [Anthropic Fellows program](../entities/anthropic-fellow-program.md), [Neuronpedia](../entities/neuronpedia.md). An interactive **Research Demo** is hosted on Neuronpedia for visualizing Assistant Axis activations during conversations ([assistant-axis](../sources/assistant-axis.md)).
 
 ## Findings
 

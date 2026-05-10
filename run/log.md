@@ -483,3 +483,12 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T11:21:00Z] step-3 | saved raw/2025-06-16-shade-arena-sabotage-monitoring.md
 [2026-05-10T11:27:27Z] step-4 | wrote source page + concepts/shade-arena.md; updated topics/alignment.md, concepts/agentic-misalignment.md, concepts/agents.md, entities/claude.md, index.md, wiki log
 [2026-05-10T11:27:44Z] step-5 | tasks.md updated
+[2026-05-10T11:27:58Z] step-6 | committed 3d92f9e
+[2026-05-10T11:27:59Z] step-7 | done SHADE-Arena: Evaluating sabotage and monitoring in LLM agents
+
+[2026-05-10T11:28:44Z] step-0 | setup ok
+[2026-05-10T11:28:45Z] step-1 | picked 2025-05-29 Open-sourcing circuit tracing tools
+[2026-05-10T11:28:46Z] step-2 | slug=open-source-circuit-tracing
+[2026-05-10T11:29:48Z] step-3 | saved raw/2025-05-29-open-source-circuit-tracing.md
+[2026-05-10T11:34:18Z] step-4 | wrote source page + concepts/circuit-tracing.md + entities/neuronpedia.md; updated topics/interpretability.md, entities/anthropic-fellow-program.md, sources/assistant-axis.md, index.md, wiki log
+[2026-05-10T11:34:33Z] step-5 | tasks.md updated
