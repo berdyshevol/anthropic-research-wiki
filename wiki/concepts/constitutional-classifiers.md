@@ -4,7 +4,7 @@ title: Constitutional Classifiers
 slug: constitutional-classifiers
 created: 2026-05-10
 updated: 2026-05-10
-sources: [next-generation-constitutional-classifiers]
+sources: [next-generation-constitutional-classifiers, prompt-injection-defenses]
 tags: [alignment, safeguards, jailbreaks, classifiers, interpretability]
 ---
 
@@ -58,6 +58,10 @@ Under certain jailbreaking approaches, GPQA Diamond performance dropped from **7
 
 ([next-generation-constitutional-classifiers](../sources/next-generation-constitutional-classifiers.md))
 
+### Adjacent deployment: prompt-injection scanning on the browser-agent surface
+
+[Mitigating the risk of prompt injections in browser use](../sources/prompt-injection-defenses.md) (2025-11-24) describes runtime classifiers that "scan all untrusted content" for injections across **hidden text, manipulated images, and deceptive UI elements** as the second of three defense layers behind the [Claude for Chrome](../entities/claude-for-chrome.md) extension's beta launch (alongside RL training of the model and scaled internal/external red-teaming). Anthropic does not explicitly identify these browser-side classifiers as the same architecture as Constitutional Classifiers++, but they sit in the same runtime-classifier family on the same model line; the post is the first ingested *agent-surface* deployment of Anthropic's runtime-classifier stack ([prompt-injection-defenses](../sources/prompt-injection-defenses.md)).
+
 ## Position in Anthropic's safeguard stack
 
 Constitutional Classifiers are a runtime monitoring layer: they sit *outside* the model's training pipeline and *outside* its output generation, looking at inputs/outputs and (now) activations. They are a complement to alignment training (which targets the model's own dispositions) and to model-internal interventions like activation capping.
@@ -72,6 +76,7 @@ Constitutional Classifiers++ is the second ingested example of converting a name
 ## Sources
 
 - [Next-generation Constitutional Classifiers: More efficient protection against universal jailbreaks](../sources/next-generation-constitutional-classifiers.md) — 2026-01-09 — second-generation system; ~1% compute overhead, 0.05% harmless refusal, no universal jailbreak in 1,700h red-teaming.
+- [Mitigating the risk of prompt injections in browser use](../sources/prompt-injection-defenses.md) — 2025-11-24 — first ingested *agent-surface* deployment of runtime classifiers from the Constitutional Classifiers family; scans untrusted browser content across hidden-text / manipulated-image / deceptive-UI attack families as one of three defense layers behind Claude for Chrome's 1% Best-of-N ASR.
 
 ## Related
 

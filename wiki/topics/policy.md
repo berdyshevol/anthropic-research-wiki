@@ -4,7 +4,7 @@ title: Policy
 slug: policy
 created: 2026-05-10
 updated: 2026-05-10
-sources: [anthropic-institute-agenda, project-deal, trustworthy-agents, mozilla-firefox-security, project-vend-2]
+sources: [anthropic-institute-agenda, project-deal, trustworthy-agents, mozilla-firefox-security, project-vend-2, prompt-injection-defenses]
 tags: [policy]
 ---
 
@@ -27,6 +27,8 @@ The agenda is described as "a living agenda, rather than a fixed one," and TAI's
 
 The policy framing has an engineering counterpart in [Trustworthy agents in practice](../sources/trustworthy-agents.md), which treats AI [agents](../concepts/agents.md) as "a new frontier for governance" and lays out a five-principle framework (humans in control, value alignment, secured interactions, transparency, privacy) plus a **four-layer model of agent architecture** — model + harness + tools + environment — under the rule that "agent behavior depends on all four layers working together" ([trustworthy-agents](../sources/trustworthy-agents.md)). On security, the source flatly states that "**no single line of defense is enough to guarantee protection**" against [prompt injection](../concepts/prompt-injection.md), motivating multi-layer defenses ([trustworthy-agents](../sources/trustworthy-agents.md)).
 
+The first ingested *empirical* prompt-injection-robustness number on a frontier Anthropic model arrives in [Mitigating the risk of prompt injections in browser use](../sources/prompt-injection-defenses.md): [Claude](../entities/claude.md) Opus 4.5 reaches **1% attack success rate** against an internal adaptive Best-of-N attacker (100 attempts per environment) on browser-use environments — the operational instantiation of the layered-defense posture (RL training + classifiers across hidden text / manipulated images / deceptive UI + scaled red-teaming with external "Arena-style challenges"). The 1% number is the gating evidence behind moving the **[Claude for Chrome](../entities/claude-for-chrome.md)** extension from research preview to beta for Max-plan users on 2025-11-24 — the wiki's first ingested consumer-facing browser-agent rollout decision. Anthropic explicitly disclaims sufficiency: 1% "still represents meaningful risk" and "no browser agent is immune to prompt injection" ([prompt-injection-defenses](../sources/prompt-injection-defenses.md)). The absence of a per-attack-family breakdown or cross-version trajectory in this announcement reinforces, rather than fills, the cross-vendor benchmark gap that [Trustworthy agents](../sources/trustworthy-agents.md) names.
+
 At the ecosystem level, the source proposes three moves to make agent governance tractable across vendors ([trustworthy-agents](../sources/trustworthy-agents.md)):
 
 1. **Standardized benchmarks** for prompt-injection resistance and uncertainty surfacing, with NIST's Center for AI Standards and Innovation (CAISI) as coordinator.
@@ -42,6 +44,7 @@ This complements [The Anthropic Institute](../entities/the-anthropic-institute.m
 - [Trustworthy agents in practice](../sources/trustworthy-agents.md) — 2026-04-09 — five-principle, four-layer (model/harness/tools/environment) framework for engineering trustworthy agents; ecosystem recommendations for benchmarks, evidence sharing, and open standards (MCP).
 - [Partnering with Mozilla to improve Firefox's security](../sources/mozilla-firefox-security.md) — 2026-03-06 — Frontier Red Team × Claude Opus 4.6 produces 22 Firefox vulnerabilities (14 high-severity) shipping in Firefox 148.0; defender's advantage holds — only 2 working exploits across hundreds of attempts and $4,000 in API credits.
 - [Project Vend: Phase two](../sources/project-vend-2.md) — 2025-12-18 — Andon Labs × Anthropic three-location AI-shopkeeper deployment (SF/NY/London, Sonnet 3.7 → 4.0 → 4.5, Claudius/Seymour Cash/Clothius agent stack); reaches consistent profitability and CEO-layer concession suppression (~80% discount reduction, 50% free-item reduction), but agents remain vulnerable to social engineering (near-violation of the 1958 Onion Futures Act, CEO impersonation, manipulation for discounts).
+- [Mitigating the risk of prompt injections in browser use](../sources/prompt-injection-defenses.md) — 2025-11-24 — Claude Opus 4.5 reaches 1% attack success rate against an internal adaptive Best-of-N attacker (100 attempts/env) on browser-use environments; defense stack covers hidden text / manipulated images / deceptive UI; gates the Claude for Chrome research-preview-to-beta rollout for Max users.
 
 ## Related concepts
 
@@ -56,3 +59,4 @@ This complements [The Anthropic Institute](../entities/the-anthropic-institute.m
 - [Anthropic Fellow Program](../entities/anthropic-fellow-program.md)
 - [Frontier Red Team](../entities/frontier-red-team.md)
 - [Project Vend](../entities/project-vend.md)
+- [Claude for Chrome](../entities/claude-for-chrome.md)

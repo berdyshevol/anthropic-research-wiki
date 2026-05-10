@@ -315,3 +315,12 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T08:38:00Z] step-3 | saved raw/2025-11-25-estimating-productivity-gains.md
 [2026-05-10T08:50:00Z] step-4 | wrote source page; updated topics/economic-research.md, entities/anthropic-economic-index.md, entities/claude.md, concepts/observed-exposure.md, sources/labor-market-impacts.md, sources/anthropic-economic-index-january-2026-report.md, sources/81k-economics.md, index.md, wiki log
 [2026-05-10T08:50:30Z] step-5 | tasks.md updated
+[2026-05-10T08:51:00Z] step-6 | committed 39024a4
+[2026-05-10T08:51:01Z] step-7 | done Estimating AI productivity gains from Claude conversations
+
+[2026-05-10T08:45:18Z] step-0 | setup ok
+[2026-05-10T08:45:25Z] step-1 | picked 2025-11-24 Mitigating the risk of prompt injections in browser use
+[2026-05-10T08:45:26Z] step-2 | slug=prompt-injection-defenses
+[2026-05-10T08:47:17Z] step-3 | saved raw/2025-11-24-prompt-injection-defenses.md
+[2026-05-10T08:53:58Z] step-4 | wrote source page + entities/claude-for-chrome.md; updated concepts/prompt-injection.md, concepts/agents.md, concepts/constitutional-classifiers.md, entities/claude.md, topics/policy.md, index.md, wiki log
+[2026-05-10T08:54:11Z] step-5 | tasks.md updated
