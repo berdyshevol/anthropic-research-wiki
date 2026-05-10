@@ -46,7 +46,7 @@ Clio is the **methodological floor under nearly every "how is Claude used" measu
 - **Business strategy and operations:** ~6%.
 - A long tail of thousands of smaller clusters (dream interpretation, soccer analysis, disaster preparedness, crossword hints, Dungeons & Dragons, strawberry-counting exercises, ...).
 - Spanish / Chinese / Japanese conversations show distinct topic distributions vs. the (mostly-English) baseline.
-- **2024 US General Election** and the **computer use** feature rollout were among the high-stakes events Clio helped monitor ([clio](../sources/clio.md)).
+- **2024 US General Election** and the **computer use** feature rollout were among the high-stakes events Clio helped monitor ([clio](../sources/clio.md)) — the 2024-US-election application sits downstream of the deployment-policy framework first described in [Testing and mitigating elections-related risks](../sources/testing-and-mitigating-elections-related-risks.md) (2024-06-06), where Clio is the population-level monitoring layer of the Swiss cheese stack alongside the per-conversation real-time fine-tuned-Claude policy classifier. See [Election integrity](election-integrity.md).
 
 ### How Clio is reused across the wiki
 

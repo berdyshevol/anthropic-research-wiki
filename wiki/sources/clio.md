@@ -66,7 +66,7 @@ Spanish, Chinese, and Japanese speakers show topic-distribution differences from
 - **Unauthorized Claude access resale** attempts identified.
 - **Language-based evasion** — violating content embedded in translation requests — caught by Clio after escaping standard classifiers.
 - **False positives in existing classifiers** identified by Clio: resume advice misflagged as personal-info misuse, security-related programming misflagged as hacking, combat statistics misflagged as harmful.
-- **High-stakes-event monitoring**, including the **2024 US General Election** and the rollout of new features such as **computer use**.
+- **High-stakes-event monitoring**, including the **2024 US General Election** and the rollout of new features such as **computer use**. The 2024-US-election application is downstream of the deployment-policy framework first described in [Testing and mitigating elections-related risks](testing-and-mitigating-elections-related-risks.md) (2024-06-06, ~6 months earlier — the wiki's earliest ingested source overall) — Clio supplies the population-level monitoring layer of that article's Swiss cheese stack, complementing the per-conversation real-time fine-tuned-Claude policy classifier and the TurboVote / European-Parliament redirects ([testing-and-mitigating-elections-related-risks](testing-and-mitigating-elections-related-risks.md)).
 
 ### Comparison with existing safety classifiers
 

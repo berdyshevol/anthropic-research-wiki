@@ -101,7 +101,7 @@ The agent (see [process_link.md](process_link.md)) picks the topmost `[ ]` entry
 - [x] 2024-06-17 | Alignment | Sycophancy to subterfuge: Investigating reward tampering in language models | https://www.anthropic.com/research/reward-tampering
 - [x] 2024-06-13 | Interpretability | The engineering challenges of scaling interpretability | https://www.anthropic.com/research/engineering-challenges-interpretability
 - [x] 2024-06-08 | Alignment | Claude's Character | https://www.anthropic.com/research/claude-character
-- [ ] 2024-06-06 | Policy | Testing and mitigating elections-related risks | https://www.anthropic.com/news/testing-and-mitigating-elections-related-risks
+- [x] 2024-06-06 | Policy | Testing and mitigating elections-related risks | https://www.anthropic.com/news/testing-and-mitigating-elections-related-risks
 - [ ] 2024-05-21 | Interpretability | Mapping the Mind of a Large Language Model | https://www.anthropic.com/research/mapping-mind-language-model
 - [ ] 2024-04-26 | Interpretability | Circuits Updates – April 2024 | https://www.anthropic.com/research/circuits-updates-april-2024
 - [ ] 2024-04-23 | Alignment | Simple probes can catch sleeper agents | https://www.anthropic.com/research/probes-catch-sleeper-agents

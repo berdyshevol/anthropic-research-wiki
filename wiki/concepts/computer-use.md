@@ -27,7 +27,7 @@ The release was framed as "a significant breakthrough in AI progress" while expl
 ### Safety posture at launch
 
 - **ASL-2 maintained** under Anthropic's [Responsible Scaling](../topics/policy.md) framework ([developing-computer-use](../sources/developing-computer-use.md)).
-- **Three named risks**: [prompt injection](prompt-injection.md), intentional misuse, election-related activities (the third monitored with preventive nudges) ([developing-computer-use](../sources/developing-computer-use.md)).
+- **Three named risks**: [prompt injection](prompt-injection.md), intentional misuse, [election-related activities](election-integrity.md) (the third monitored with preventive nudges) ([developing-computer-use](../sources/developing-computer-use.md)). The third risk inherits the deployment-policy scaffolding (PVT, Usage Policy update, fine-tuned-Claude policy classifier, regional redirects) first described in [Testing and mitigating elections-related risks](../sources/testing-and-mitigating-elections-related-risks.md) (2024-06-06, ~4.5 months earlier).
 - **Defense stack**: classifiers + abuse detection systems + a public **reference implementation on GitHub** for developers building on top of the API ([developing-computer-use](../sources/developing-computer-use.md)). The same three-layer posture (model-side training + classifiers + developer guidance) is the predecessor of the layered-defense framing later formalized in [Trustworthy agents in practice](../sources/trustworthy-agents.md) and operationalized at 1% Best-of-N ASR on Claude Opus 4.5 in [Mitigating the risk of prompt injections in browser use](../sources/prompt-injection-defenses.md).
 
 ### How later sources extend the baseline

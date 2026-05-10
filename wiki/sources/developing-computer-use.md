@@ -48,7 +48,7 @@ Anthropic announcement (2024-10-22) introducing **computer use** as a public-bet
 
 ### Safety posture
 - **ASL-2 confirmed** under Anthropic's pre-deployment Responsible Scaling assessment ([developing-computer-use](../sources/developing-computer-use.md)).
-- **Three named risk categories:** [prompt injection](../concepts/prompt-injection.md), intentional misuse, election-related activities (the third monitored with preventive nudges) ([developing-computer-use](../sources/developing-computer-use.md)).
+- **Three named risk categories:** [prompt injection](../concepts/prompt-injection.md), intentional misuse, [election-related activities](../concepts/election-integrity.md) (the third monitored with preventive nudges) ([developing-computer-use](../sources/developing-computer-use.md)). The election-related-activities risk category is downstream of the deployment-policy framework first described in [Testing and mitigating elections-related risks](testing-and-mitigating-elections-related-risks.md) (2024-06-06, ~4.5 months earlier — the wiki's earliest ingested source overall) — the PVT methodology, Usage Policy update, real-time fine-tuned-Claude policy classifier, and TurboVote / European-Parliament redirects in that article are the policy-and-enforcement scaffolding the "preventive nudges" mitigation here inherits.
 - **Defense stack:** classifiers + abuse detection + a public reference implementation on GitHub for developers building on top of the API ([developing-computer-use](../sources/developing-computer-use.md)).
 
 ## Open questions / limitations

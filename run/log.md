@@ -740,3 +740,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T16:43:00Z] step-3 | saved raw/2024-06-08-claude-character.md
 [2026-05-10T17:35:00Z] step-4 | wrote source page + new character-training concept page; updated topics/alignment.md (re-anchored as wiki earliest), concepts/sycophancy.md (new earliest-description bullet), concepts/claude-constitution.md, concepts/persona-selection-model.md, concepts/assistant-axis.md, entities/claude.md (re-anchored as wiki earliest Claude source; new Claude 3 family entry), index.md (re-anchored alignment topic + earliest source claims; new concept entry), wiki log
 [2026-05-10T17:35:30Z] step-5 | tasks.md updated
+[2026-05-10T17:36:00Z] step-6 | committed aa1cb5c
+[2026-05-10T17:36:01Z] step-7 | done Claude's Character
+[2026-05-10T16:54:30Z] step-0 | setup ok
+[2026-05-10T16:54:42Z] step-1 | picked 2024-06-06 Testing and mitigating elections-related risks
+[2026-05-10T16:54:42Z] step-2 | slug=testing-and-mitigating-elections-related-risks
+[2026-05-10T16:56:10Z] step-3 | saved raw/2024-06-06-testing-and-mitigating-elections-related-risks.md
+[2026-05-10T17:06:30Z] step-4 | wrote source page + 2 new concepts (PVT, election-integrity) + 7 cross-ref updates (claude-character, clio source/concept, developing-computer-use source, computer-use concept, policy topic, index, log)
+[2026-05-10T17:06:30Z] step-5 | tasks.md updated
