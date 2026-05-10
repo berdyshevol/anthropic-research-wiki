@@ -376,3 +376,12 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T09:37:00Z] step-3 | saved raw/2025-10-09-small-samples-poison.md
 [2026-05-10T09:48:00Z] step-4 | wrote source page + concept + entity; updated topics/alignment.md, sources/donating-open-source-petri.md, index.md, wiki log
 [2026-05-10T09:48:05Z] step-5 | tasks.md updated
+[2026-05-10T09:48:30Z] step-6 | committed 335b63a
+[2026-05-10T09:48:31Z] step-7 | done A small number of samples can poison LLMs of any size
+
+[2026-05-10T09:42:06Z] step-0 | setup ok
+[2026-05-10T09:42:07Z] step-1 | picked 2025-10-06 Petri: An open-source auditing tool to accelerate AI safety research
+[2026-05-10T09:42:08Z] step-2 | slug=petri-open-source-auditing
+[2026-05-10T09:43:03Z] step-3 | saved raw/2025-10-06-petri-open-source-auditing.md
+[2026-05-10T09:49:31Z] step-4 | wrote source page; updated entities/petri.md, entities/anthropic-fellow-program.md, entities/claude.md, entities/uk-ai-security-institute.md, topics/alignment.md, sources/donating-open-source-petri.md, index.md, wiki log
+[2026-05-10T09:49:43Z] step-5 | tasks.md updated

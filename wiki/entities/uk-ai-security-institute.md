@@ -4,7 +4,7 @@ title: UK AI Security Institute
 slug: uk-ai-security-institute
 created: 2026-05-10
 updated: 2026-05-10
-sources: [donating-open-source-petri, small-samples-poison]
+sources: [donating-open-source-petri, small-samples-poison, petri-open-source-auditing]
 tags: [organization, government, ai-safety, evaluations]
 ---
 
@@ -16,7 +16,7 @@ UK government body (commonly abbreviated **UK AISI**) focused on AI safety evalu
 
 ### As an external user of Anthropic alignment tooling
 
-UK AISI uses [Petri](petri.md) — Anthropic's open-source alignment-testing toolbox — as a "major part" of its methodology for assessing **sabotage propensity** in AI research contexts. This is the only third-party institutional adopter of Petri specifically named in the [Petri donation announcement](../sources/donating-open-source-petri.md) ([donating-open-source-petri](../sources/donating-open-source-petri.md)).
+UK AISI uses [Petri](petri.md) — Anthropic's open-source alignment-auditing toolbox — as a "major part" of its methodology for assessing **sabotage propensity** in AI research contexts. This is the only third-party institutional adopter of Petri specifically named in the [Petri donation announcement](../sources/donating-open-source-petri.md) ([donating-open-source-petri](../sources/donating-open-source-petri.md)). The relationship was already in place at Petri's **public launch** on 2025-10-06: the launch paper names UK AISI's testing of Claude Sonnet 4.5 as one of the four publicly-named uses of Petri (alongside the Claude 4 System Card, the Claude Sonnet 4.5 System Card, and head-to-head OpenAI–Anthropic comparisons) ([petri-open-source-auditing](../sources/petri-open-source-auditing.md)).
 
 ### As a research collaborator
 
@@ -30,6 +30,7 @@ In both ingested cases, UK AISI sits **adjacent to** Anthropic's safety-research
 
 ## Sources
 
+- [Petri: An open-source auditing tool to accelerate AI safety research](../sources/petri-open-source-auditing.md) — UK AISI named at Petri's launch as one of the four publicly-named uses (testing Claude Sonnet 4.5).
 - [Donating our open-source alignment tool](../sources/donating-open-source-petri.md) — UK AISI as the named external integrator of Petri for sabotage-propensity assessment.
 - [A small number of samples can poison LLMs of any size](../sources/small-samples-poison.md) — UK AISI as co-author on the data-poisoning result.
 

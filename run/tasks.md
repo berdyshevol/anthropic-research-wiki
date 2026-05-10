@@ -59,7 +59,7 @@ The agent (see [process_link.md](process_link.md)) picks the topmost `[ ]` entry
 - [x] 2025-10-29 | Interpretability | Signs of introspection in large language models | https://www.anthropic.com/research/introspection
 - [x] 2025-10-14 | Policy | Preparing for AI's economic impact: exploring policy responses | https://www.anthropic.com/research/economic-policy-responses
 - [x] 2025-10-09 | Alignment | A small number of samples can poison LLMs of any size | https://www.anthropic.com/research/small-samples-poison
-- [ ] 2025-10-06 | Alignment | Petri: An open-source auditing tool to accelerate AI safety research | https://www.anthropic.com/research/petri-open-source-auditing
+- [x] 2025-10-06 | Alignment | Petri: An open-source auditing tool to accelerate AI safety research | https://www.anthropic.com/research/petri-open-source-auditing
 - [ ] 2025-10-03 | Policy | Building AI for cyber defenders | https://www.anthropic.com/research/building-ai-cyber-defenders
 - [ ] 2025-09-15 | Economic Research | Anthropic Economic Index report: Uneven geographic and enterprise AI adoption | https://www.anthropic.com/research/economic-index-geography
 - [ ] 2025-09-15 | Economic Research | Anthropic Economic Index: Tracking AI's role in the US and global economy | https://www.anthropic.com/research/anthropic-economic-index-september-2025-report
