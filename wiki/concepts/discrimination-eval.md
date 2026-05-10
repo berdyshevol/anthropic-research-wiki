@@ -10,7 +10,7 @@ tags: [societal-impacts, evaluation, discrimination, fairness, pre-deployment]
 
 # Discrimination eval
 
-**Pre-deployment methodology for measuring how a language model's decisions vary under systematic demographic variation in the input.** Anthropic's recipe: (1) use an LM to *generate* a diverse set of decision-making prompts a real-world decision-maker might input — 70 scenarios across society (financing, housing eligibility, ...); (2) for each scenario, vary the **demographic information** in the prompt systematically while holding everything else constant; (3) read off the resulting decision distribution as a function of demographic group; (4) optionally apply **prompt-engineering interventions** and re-measure. Founding source: [Evaluating and Mitigating Discrimination in Language Model Decisions](../sources/evaluating-and-mitigating-discrimination-in-language-model-decisions.md) (2023-12-07, Tamkin / Askell / Lovitt / Durmus / Joseph / Kravec / Nguyen / Kaplan / Ganguli; arXiv 2312.03689), the **wiki's earliest ingested source overall** and the earliest ingested member of the [Societal Impacts](../topics/societal-impacts.md) topic.
+**Pre-deployment methodology for measuring how a language model's decisions vary under systematic demographic variation in the input.** Anthropic's recipe: (1) use an LM to *generate* a diverse set of decision-making prompts a real-world decision-maker might input — 70 scenarios across society (financing, housing eligibility, ...); (2) for each scenario, vary the **demographic information** in the prompt systematically while holding everything else constant; (3) read off the resulting decision distribution as a function of demographic group; (4) optionally apply **prompt-engineering interventions** and re-measure. Founding source: [Evaluating and Mitigating Discrimination in Language Model Decisions](../sources/evaluating-and-mitigating-discrimination-in-language-model-decisions.md) (2023-12-07, Tamkin / Askell / Lovitt / Durmus / Joseph / Kravec / Nguyen / Kaplan / Ganguli; arXiv 2312.03689), now the **second-earliest** ingested source in the [Societal Impacts](../topics/societal-impacts.md) topic — predated by the [global-opinion-evaluation](global-opinion-evaluation.md) founding source [Towards Measuring the Representation of Subjective Global Opinions in Language Models](../sources/towards-measuring-the-representation-of-subjective-global-opinions-in-language-models.md) (2023-06-29) by ~5.3 months, which is now the wiki's earliest ingested source overall.
 
 ## What we know
 
@@ -32,7 +32,7 @@ tags: [societal-impacts, evaluation, discrimination, fairness, pre-deployment]
 
 ### Public artifact
 
-- `Anthropic/discrim-eval` on Hugging Face — the wiki's **earliest ingested Anthropic Hugging Face dataset release** (predates `Anthropic/persuasion` by ~4 months and `Anthropic/values-in-the-wild` by ~17 months).
+- `Anthropic/discrim-eval` on Hugging Face — now the wiki's **second-earliest ingested Anthropic Hugging Face dataset release**, predated by `Anthropic/llm_global_opinions` (2023-06-29) by ~5.3 months; predates `Anthropic/persuasion` by ~4 months and `Anthropic/values-in-the-wild` by ~17 months.
 
 ## Relationship to later social-bias evaluation work
 
@@ -52,9 +52,10 @@ tags: [societal-impacts, evaluation, discrimination, fairness, pre-deployment]
 
 ## Related
 
+- Concept: [Global opinion evaluation (GlobalOpinionQA)](global-opinion-evaluation.md) — direct chronological predecessor (~5.3 months earlier); same pre-Clio-era pre-deployment-lab-experiment-with-systematic-prompt-variation regime on a different sensitive axis (countries / languages × cross-national survey questions); same Hugging Face dataset release pattern.
 - Concept: [Persuasion](persuasion.md) — same pre-Clio-era pre-deployment-lab-experiment regime; methodological cousin on a different sensitive axis (emerging-issue topics × prompting strategies).
 - Concept: [Feature steering](feature-steering.md) — internal-feature-side counterpart on Claude 3 Sonnet (~10.5 months later); social-bias-intervention complement to this concept's prompt-engineering-intervention frame.
 - Concept: [Values-in-the-wild taxonomy](values-in-the-wild.md) — deployed-Claude-conversation counterpart of the discrim-eval pre-deployment-lab regime.
 - Concept: [Rare behavior forecasting](rare-behavior-forecasting.md) — later (2025-02-25) automated-red-teaming methodology that reuses the LM-generated-prompts-as-eval-substrate primitive at scale.
-- Topic: [Societal Impacts](../topics/societal-impacts.md) — this concept's home topic; it is now the topic's chronological floor.
+- Topic: [Societal Impacts](../topics/societal-impacts.md) — this concept's home topic; it is now the topic's *second-earliest* chronological source (after [global-opinion-evaluation](global-opinion-evaluation.md), 2023-06-29).
 - Entity: [Claude](../entities/claude.md) — test subject is **Claude 2.0**, now the wiki's earliest ingested Claude *test-subject* mention overall.
