@@ -456,3 +456,12 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T10:55:30Z] step-3 | saved raw/2025-06-27-project-vend-1.md
 [2026-05-10T11:15:00Z] step-4 | wrote source page; updated entities/project-vend.md (full phase 1 + 2 rewrite), entities/claude.md, entities/frontier-red-team.md, sources/project-vend-2.md, topics/policy.md, index.md, wiki log
 [2026-05-10T11:15:30Z] step-5 | tasks.md updated
+[2026-05-10T11:16:00Z] step-6 | committed 3a58733
+[2026-05-10T11:16:01Z] step-7 | done Project Vend: Can Claude run a small shop? (And why does that matter?)
+
+[2026-05-10T11:02:55Z] step-0 | setup ok
+[2026-05-10T11:02:56Z] step-1 | picked 2025-06-20 Agentic Misalignment: How LLMs could be insider threats
+[2026-05-10T11:02:57Z] step-2 | slug=agentic-misalignment
+[2026-05-10T11:04:30Z] step-3 | saved raw/2025-06-20-agentic-misalignment.md
+[2026-05-10T11:18:00Z] step-4 | wrote source page; re-grounded concepts/agentic-misalignment.md as foundational source; updated topics/alignment.md, entities/claude.md, index.md, wiki log
+[2026-05-10T11:18:30Z] step-5 | tasks.md updated

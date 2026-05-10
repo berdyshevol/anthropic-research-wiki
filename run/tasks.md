@@ -68,7 +68,7 @@ The agent (see [process_link.md](process_link.md)) picks the topmost `[ ]` entry
 - [x] 2025-08-01 | Interpretability | Persona vectors: Monitoring and controlling character traits in language models | https://www.anthropic.com/research/persona-vectors
 - [x] 2025-06-27 | Societal Impacts | How people use Claude for support, advice, and companionship | https://www.anthropic.com/news/how-people-use-claude-for-support-advice-and-companionship
 - [x] 2025-06-27 | Frontier Red Team | Project Vend: Can Claude run a small shop? (And why does that matter?) | https://www.anthropic.com/research/project-vend-1
-- [ ] 2025-06-20 | Alignment | Agentic Misalignment: How LLMs could be insider threats | https://www.anthropic.com/research/agentic-misalignment
+- [x] 2025-06-20 | Alignment | Agentic Misalignment: How LLMs could be insider threats | https://www.anthropic.com/research/agentic-misalignment
 - [ ] 2025-06-18 | Announcements | Confidential Inference via Trusted Virtual Machines | https://www.anthropic.com/research/confidential-inference-trusted-vms
 - [ ] 2025-06-16 | Alignment | SHADE-Arena: Evaluating sabotage and monitoring in LLM agents | https://www.anthropic.com/research/shade-arena-sabotage-monitoring
 - [ ] 2025-05-29 | Interpretability | Open-sourcing circuit tracing tools | https://www.anthropic.com/research/open-source-circuit-tracing
