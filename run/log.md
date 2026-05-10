@@ -411,3 +411,12 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T10:11:30Z] step-3 | saved raw/2025-09-15-anthropic-economic-index-september-2025-report.md
 [2026-05-10T10:13:00Z] step-4 | wrote alias source page; updated sources/economic-index-geography.md, index.md, wiki log (no concept/entity/topic edits — full synthesis already integrated under canonical slug on prior task)
 [2026-05-10T10:13:10Z] step-5 | tasks.md updated
+[2026-05-10T10:13:30Z] step-6 | committed a886d1d
+[2026-05-10T10:13:31Z] step-7 | done Anthropic Economic Index: Tracking AI's role in the US and global economy
+
+[2026-05-10T10:14:30Z] step-0 | setup ok
+[2026-05-10T10:14:31Z] step-1 | picked 2025-08-27 Anthropic Education Report: How educators use Claude
+[2026-05-10T10:14:32Z] step-2 | slug=anthropic-education-report-how-educators-use-claude
+[2026-05-10T10:16:00Z] step-3 | saved raw/2025-08-27-anthropic-education-report-how-educators-use-claude.md
+[2026-05-10T10:30:00Z] step-4 | wrote source page; updated topics/societal-impacts.md, concepts/cognitive-atrophy.md, entities/claude.md, sources/ai-fluency-index.md, index.md, wiki log
+[2026-05-10T10:30:30Z] step-5 | tasks.md updated
