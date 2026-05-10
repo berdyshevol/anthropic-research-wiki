@@ -109,7 +109,7 @@ The agent (see [process_link.md](process_link.md)) picks the topmost `[ ]` entry
 - [x] 2024-04-02 | Alignment | Many-shot jailbreaking | https://www.anthropic.com/research/many-shot-jailbreaking
 - [x] 2024-03-08 | Interpretability | Reflections on Qualitative Research | https://www.anthropic.com/research/transformer-circuits
 - [x] 2024-01-14 | Alignment | Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training | https://www.anthropic.com/research/sleeper-agents-training-deceptive-llms-that-persist-through-safety-training
-- [ ] 2023-12-07 | Societal Impacts | Evaluating and Mitigating Discrimination in Language Model Decisions | https://www.anthropic.com/research/evaluating-and-mitigating-discrimination-in-language-model-decisions
+- [x] 2023-12-07 | Societal Impacts | Evaluating and Mitigating Discrimination in Language Model Decisions | https://www.anthropic.com/research/evaluating-and-mitigating-discrimination-in-language-model-decisions
 - [ ] 2023-10-24 | Alignment | Specific versus General Principles for Constitutional AI | https://www.anthropic.com/research/specific-versus-general-principles-for-constitutional-ai
 - [ ] 2023-10-23 | Alignment | Towards Understanding Sycophancy in Language Models | https://www.anthropic.com/research/towards-understanding-sycophancy-in-language-models
 - [ ] 2023-10-17 | Policy | Collective Constitutional AI: Aligning a Language Model with Public Input | https://www.anthropic.com/research/collective-constitutional-ai-aligning-a-language-model-with-public-input
