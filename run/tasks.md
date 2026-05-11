@@ -139,4 +139,4 @@ The agent (see [process_link.md](process_link.md)) picks the topmost `[ ]` entry
 - [x] 2022-03-08 | Interpretability | In-context Learning and Induction Heads | https://www.anthropic.com/research/in-context-learning-and-induction-heads
 - [x] 2022-02-15 | Societal Impacts | Predictability and Surprise in Large Generative Models | https://www.anthropic.com/research/predictability-and-surprise-in-large-generative-models
 - [x] 2021-12-22 | Interpretability | A Mathematical Framework for Transformer Circuits | https://www.anthropic.com/research/a-mathematical-framework-for-transformer-circuits
-- [ ] 2021-12-01 | Alignment | A General Language Assistant as a Laboratory for Alignment | https://www.anthropic.com/research/a-general-language-assistant-as-a-laboratory-for-alignment
+- [x] 2021-12-01 | Alignment | A General Language Assistant as a Laboratory for Alignment | https://www.anthropic.com/research/a-general-language-assistant-as-a-laboratory-for-alignment

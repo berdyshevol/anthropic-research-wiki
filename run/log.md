@@ -1058,3 +1058,11 @@ Format: `[YYYY-MM-DDTHH:MM:SSZ] step-N | detail`
 [2026-05-10T23:49:27Z] step-3 | saved raw/2021-12-22-a-mathematical-framework-for-transformer-circuits.md
 [2026-05-10T23:49:27Z] step-4 | wrote source page + 5 topic/concept/index/log updates (induction-heads concept, in-context-learning source, interpretability topic, index.md, wiki/log.md)
 [2026-05-10T23:49:27Z] step-5 | tasks.md updated
+[2026-05-10T23:49:27Z] step-6 | committed adb86be
+[2026-05-10T23:49:27Z] step-7 | done A Mathematical Framework for Transformer Circuits
+[2026-05-10T23:58:02Z] step-0 | setup ok
+[2026-05-10T23:58:02Z] step-1 | picked 2021-12-01 A General Language Assistant as a Laboratory for Alignment
+[2026-05-10T23:58:02Z] step-2 | slug=a-general-language-assistant-as-a-laboratory-for-alignment
+[2026-05-10T23:59:30Z] step-3 | saved raw/2021-12-01-a-general-language-assistant-as-a-laboratory-for-alignment.md
+[2026-05-11T00:08:00Z] step-4 | wrote source page + new concept hhh.md; updated topics/alignment.md, concepts/rlhf.md, sources/training-a-helpful-and-harmless-..., sources/red-teaming-..., index.md, wiki log
+[2026-05-11T00:09:00Z] step-5 | tasks.md updated
